@@ -489,3 +489,95 @@
 2026-11-23;sortie;fr.synergieloc/immobilier;juridique_administration;absent du registre, plus actif ou sans mot-clé
 2026-11-23;sortie;sh.nophi/nophish;commerce_paiement;absent du registre, plus actif ou sans mot-clé
 2026-11-23;sortie;sh.while/while;emploi_social;absent du registre, plus actif ou sans mot-clé
+2026-11-30;entree;app.eezly/nana;commerce_paiement;Commerce et paiement
+2026-11-30;nouvelle_version;app.mathapex/worksheets;autre;1.0.1 -> 1.0.2
+2026-11-30;nouvelle_version;app.trustydata/trustydata;entreprises_registres;1.6.0 -> 1.8.0
+2026-11-30;entree;be.dossierbel/public-resources;autre;Autre
+2026-11-30;nouvelle_version;com.altoviz/mcp;fiscalite_facturation;1.0.11 -> 1.0.14
+2026-11-30;nouvelle_version;com.casaprivat/casaprivat;commerce_paiement;1.0.0 -> 1.0.1
+2026-11-30;changement_categorie;com.casaprivat/casaprivat;commerce_paiement;autre -> commerce_paiement
+2026-11-30;entree;com.destockage-habitat/catalogue;commerce_paiement;Commerce et paiement
+2026-11-30;entree;com.dixipolis/dixipolis;autre;Autre
+2026-11-30;entree;com.el-hogar-inteligente/editorial;autre;Autre
+2026-11-30;entree;com.elockstore/catalogue-b2b;commerce_paiement;Commerce et paiement
+2026-11-30;entree;com.entangleeq/pay-transparency;autre;Autre
+2026-11-30;entree;com.fenuaspot/mcp;autre;Autre
+2026-11-30;entree;com.frenchaitrainerjobs/site;emploi_social;Emploi et social
+2026-11-30;entree;com.locataire-averti/recherche-logement;autre;Autre
+2026-11-30;nouvelle_version;com.mambabuilt/mcp-new-company-registrations-feed;entreprises_registres;1.0.1 -> 1.0.2
+2026-11-30;nouvelle_version;com.meilleurcodeparrainage/codes-parrainage;autre;1.1.1 -> 1.2.0
+2026-11-30;entree;com.millefeuille-nyc/bakery-orders;autre;Autre
+2026-11-30;entree;com.millefeuille-nyc/baking-classes;commerce_paiement;Commerce et paiement
+2026-11-30;entree;com.mr-bridge/france-map-mcp-server;geographie_territoire;Géographie et territoire
+2026-11-30;entree;com.nuuuuuut/bike-repair;transport_mobilite;Transport et mobilité
+2026-11-30;nouvelle_version;com.papeleoya/translations;commerce_paiement;1.0.0 -> 1.0.1
+2026-11-30;entree;com.stayflexhotel/day-use-hotels;commerce_paiement;Commerce et paiement
+2026-11-30;nouvelle_version;com.toiseai/toise;autre;1.1.0 -> 1.3.0
+2026-11-30;nouvelle_version;com.wpformation/wordpress;autre;0.5.0 -> 0.7.0
+2026-11-30;nouvelle_version;de.fakturai/erechnung;fiscalite_facturation;1.0.1 -> 1.0.2
+2026-11-30;entree;de.zugferdpruefer/zugferd-validator;fiscalite_facturation;Fiscalité et facturation
+2026-11-30;nouvelle_version;dev.invowerk/xrechnung-e-invoice-validator;fiscalite_facturation;1.0.2 -> 1.0.3
+2026-11-30;entree;dev.workers.verif-prime.verif-prime/verif-prime;entreprises_registres;Entreprises et registres
+2026-11-30;entree;eu.checkandvote/account;autre;Autre
+2026-11-30;entree;eu.checkandvote/open-data;donnees_publiques;Données publiques
+2026-11-30;entree;eu.harlington.acte/reaper;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;eu.leadsit/leadsit;entreprises_registres;1.1.0 -> 1.2.0
+2026-11-30;nouvelle_version;fr.boncourant/boncourant;autre;1.6.0 -> 1.7.0
+2026-11-30;entree;fr.cachetpostal/cachet;autre;Autre
+2026-11-30;entree;fr.check73/check;autre;Autre
+2026-11-30;entree;fr.clairedemarches/claire-demarches;juridique_administration;Juridique et administration
+2026-11-30;entree;fr.climdevis/devis-climatisation;commerce_paiement;Commerce et paiement
+2026-11-30;entree;fr.crh.mcp/baticontrol;juridique_administration;Juridique et administration
+2026-11-30;entree;fr.deedz/entreprises;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;fr.edivia/lexia-juris;juridique_administration;1.0.0 -> 1.12.0
+2026-11-30;nouvelle_version;fr.edivia/lexia-pro;geographie_territoire;1.0.0 -> 2.48.17
+2026-11-30;entree;fr.fint/comptabilite;fiscalite_facturation;Fiscalité et facturation
+2026-11-30;entree;fr.galienai/galienai;autre;Autre
+2026-11-30;entree;fr.getchef/getchef;commerce_paiement;Commerce et paiement
+2026-11-30;entree;fr.hoplien/hoplien;autre;Autre
+2026-11-30;entree;fr.karoto/data;autre;Autre
+2026-11-30;nouvelle_version;fr.miramo/mcp;juridique_administration;0.3.0 -> 0.5.0
+2026-11-30;entree;fr.nudger/nudger;commerce_paiement;Commerce et paiement
+2026-11-30;nouvelle_version;fr.ohmywind/sailing-planner;autre;1.11.0 -> 1.16.0
+2026-11-30;nouvelle_version;fr.omexis/invoice;fiscalite_facturation;1.2.61 -> 1.2.89
+2026-11-30;entree;fr.plumeai/formulaires;autre;Autre
+2026-11-30;entree;fr.prepexamencivique/examen-civique-practice;autre;Autre
+2026-11-30;nouvelle_version;fr.publicoffre/marches-publics;autre;3.31.0 -> 3.175.0
+2026-11-30;changement_categorie;fr.publicoffre/marches-publics;autre;entreprises_registres -> autre
+2026-11-30;entree;fr.regroupe-immo/regroupe-immo;commerce_paiement;Commerce et paiement
+2026-11-30;entree;fr.saasradar/saas-radar;autre;Autre
+2026-11-30;entree;fr.skitribu/skitribu;autre;Autre
+2026-11-30;entree;fr.vraisdeals/deals;commerce_paiement;Commerce et paiement
+2026-11-30;nouvelle_version;io.github.AnshumanAtrey/welcome-to-the-jungle-jobs-search;emploi_social;1.0.13 -> 1.0.15
+2026-11-30;entree;io.github.EtienneLescot/kerno;autre;Autre
+2026-11-30;entree;io.github.Keized/sncf-mcp;transport_mobilite;Transport et mobilité
+2026-11-30;nouvelle_version;io.github.Nutshell2000/agent-data-tools-company-check;entreprises_registres;1.344.0 -> 1.350.0
+2026-11-30;entree;io.github.Ozycore/xrechnung-mcp;fiscalite_facturation;Fiscalité et facturation
+2026-11-30;entree;io.github.Paracedz/traceurapp;autre;Autre
+2026-11-30;entree;io.github.TJLDC/roompano-mcp;autre;Autre
+2026-11-30;entree;io.github.adminglobalcostdata/france-company-data;entreprises_registres;Entreprises et registres
+2026-11-30;entree;io.github.adminglobalcostdata/france-local-statistics;geographie_territoire;Géographie et territoire
+2026-11-30;entree;io.github.adminglobalcostdata/france-public-procurement;autre;Autre
+2026-11-30;entree;io.github.adminglobalcostdata/product-safety-and-health-registries;sante;Santé
+2026-11-30;entree;io.github.bluetouff/polradar;autre;Autre
+2026-11-30;nouvelle_version;io.github.causa-prima-ai/scribo;fiscalite_facturation;1.0.0 -> 1.0.1
+2026-11-30;entree;io.github.datagoosedev/france-sirene-bodacc-mcp;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;io.github.manganate006/openlmnp;fiscalite_facturation;2.2.1 -> 2.3.0
+2026-11-30;entree;io.github.mrfentmen/french-drain-guide-mcp;autre;Autre
+2026-11-30;entree;io.github.mrfentmen/french-press-ratio-guide-mcp;autre;Autre
+2026-11-30;entree;io.github.mrfentmen/french-press-timer-mcp;autre;Autre
+2026-11-30;nouvelle_version;io.github.muchiny/mcp-legifrance;juridique_administration;1.4.1 -> 1.6.2
+2026-11-30;entree;io.github.proofhouse-ventures/global-company-registry;entreprises_registres;Entreprises et registres
+2026-11-30;entree;io.github.simon-ai-labs/invoice-service-api;fiscalite_facturation;Fiscalité et facturation
+2026-11-30;entree;io.github.spase-scu/company-registry-search;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;io.github.wenboteng/xrechnung-validator;fiscalite_facturation;0.2.0 -> 0.3.0
+2026-11-30;entree;io.github.whthpnd/eu-company-registries-impressum;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;io.github.zekinht0/vigilix-mcp;entreprises_registres;0.1.0 -> 0.3.0
+2026-11-30;nouvelle_version;nl.nltaxcalculator/salary-fr;fiscalite_facturation;2.1.0 -> 2.2.0
+2026-11-30;entree;paris.louerunhumain/missions;autre;Autre
+2026-11-30;entree;photo.street/catalogue;autre;Autre
+2026-11-30;entree;space.e-invoice/validation;fiscalite_facturation;Fiscalité et facturation
+2026-11-30;entree;uk.co.sisoco/company-monitoring-watchlist;entreprises_registres;Entreprises et registres
+2026-11-30;nouvelle_version;uk.co.sisoco/uk-companies-house-ownership;entreprises_registres;0.1.3 -> 0.1.4
+2026-11-30;sortie;fr.ctweb/check;autre;absent du registre, plus actif ou sans mot-clé
+2026-11-30;sortie;io.arxo/code-civil;juridique_administration;absent du registre, plus actif ou sans mot-clé

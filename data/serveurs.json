@@ -1,19 +1,19 @@
 {
     "source": "Registre MCP officiel, registry.modelcontextprotocol.io",
     "page": "https://registry.modelcontextprotocol.io",
-    "date_source": "2026-11-23",
-    "nombre": 360,
+    "date_source": "2026-11-30",
+    "nombre": 418,
     "nombres": {
-        "entreprises_registres": 55,
-        "emploi_social": 21,
-        "sante": 4,
-        "juridique_administration": 29,
-        "fiscalite_facturation": 44,
-        "transport_mobilite": 9,
-        "geographie_territoire": 12,
-        "donnees_publiques": 13,
-        "commerce_paiement": 39,
-        "autre": 134
+        "entreprises_registres": 63,
+        "emploi_social": 22,
+        "sante": 5,
+        "juridique_administration": 30,
+        "fiscalite_facturation": 49,
+        "transport_mobilite": 11,
+        "geographie_territoire": 14,
+        "donnees_publiques": 14,
+        "commerce_paiement": 50,
+        "autre": 160
     },
     "serveurs": [
         {
@@ -71,6 +71,24 @@
             "mis_a_jour_le": "2026-11-20"
         },
         {
+            "nom": "app.eezly/nana",
+            "titre": "Nana",
+            "description": "Real shelf prices, deals and grocery carts at major chains in Canada, the US, France and the UK.",
+            "version": "3.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://eezly.app",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://api.eezly.app/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
+        },
+        {
             "nom": "app.getandiamo/andiamo",
             "titre": "Andiamo",
             "description": "Plan door-to-door trips across French trains, buses, transit and flights.",
@@ -110,10 +128,10 @@
             "nom": "app.mathapex/worksheets",
             "titre": "MathApex Worksheets",
             "description": "Printable math worksheets for grades 1–4 with answer keys, in German, English, French and Spanish.",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "categorie": "autre",
             "depot": null,
-            "site": "https://www.mathapex.app/en/worksheets/generator/",
+            "site": "https://www.mathapex.app/en/ai-assistants/",
             "distant": [
                 {
                     "type": "streamable-http",
@@ -121,8 +139,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-20",
-            "mis_a_jour_le": "2026-11-20"
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
         },
         {
             "nom": "app.morya/morya",
@@ -199,8 +217,8 @@
         {
             "nom": "app.trustydata/trustydata",
             "titre": "TrustyData",
-            "description": "French address quality, geocoding, routing, company lookup & catchment stats (BAN, INSEE, OSM).",
-            "version": "1.6.0",
+            "description": "French addresses, routing, companies, catchment stats, email & phone checks (BAN, INSEE, OSM).",
+            "version": "1.8.0",
             "categorie": "entreprises_registres",
             "depot": "https://github.com/htristram/trustydata-mcp-server",
             "site": "https://trustydata.fr",
@@ -211,8 +229,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-27",
-            "mis_a_jour_le": "2026-10-27"
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
         },
         {
             "nom": "app.wishpool/france-logistics-mcp",
@@ -267,6 +285,24 @@
             "paquets": [],
             "publie_le": "2026-10-13",
             "mis_a_jour_le": "2026-10-13"
+        },
+        {
+            "nom": "be.dossierbel/public-resources",
+            "titre": "DossierBel",
+            "description": "Belgian immigration, visas and residence information in French, Dutch and Arabic.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": null,
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.dossierbel.be/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "bzh.mana/mana",
@@ -434,7 +470,7 @@
             "nom": "com.altoviz/mcp",
             "titre": "Altoviz MCP Server",
             "description": "Altoviz invoicing app for french small businesses",
-            "version": "1.0.11",
+            "version": "1.0.14",
             "categorie": "fiscalite_facturation",
             "depot": null,
             "site": "https://mcp.altoviz.com",
@@ -445,8 +481,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-18",
-            "mis_a_jour_le": "2026-11-18"
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "com.anglinglines/angling-lines",
@@ -577,9 +613,9 @@
         {
             "nom": "com.casaprivat/casaprivat",
             "titre": "CasaPrivat",
-            "description": "Find homes sold by owners in Spain and France. Messages to owners need buyer consent; rate-limited.",
-            "version": "1.0.0",
-            "categorie": "autre",
+            "description": "Homes for sale in Spain and France from owners and agencies, plus French price ranges from DVF data.",
+            "version": "1.0.1",
+            "categorie": "commerce_paiement",
             "depot": null,
             "site": "https://casaprivat.com",
             "distant": [
@@ -589,8 +625,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-31",
-            "mis_a_jour_le": "2026-10-31"
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "com.chalet-montagne/rentals",
@@ -719,6 +755,24 @@
             "mis_a_jour_le": "2026-07-03"
         },
         {
+            "nom": "com.destockage-habitat/catalogue",
+            "titre": "Destockage Habitat",
+            "description": "Offres de matériaux et d'équipements de l'habitat en déstockage en France : prix, stock, retrait.",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": null,
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.destockage-habitat.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
             "nom": "com.dialyne/dialyne",
             "titre": "Dialyne",
             "description": "Real phone calls in France for AI agents: dial +33 numbers, menus, hold, AI disclosure.",
@@ -737,6 +791,24 @@
             "mis_a_jour_le": "2026-11-07"
         },
         {
+            "nom": "com.dixipolis/dixipolis",
+            "titre": "Dixipolis",
+            "description": "What French politicians said on TV, radio and in the National Assembly: verbatim, dated, sourced.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": "https://github.com/Dixipolis/dixipolis-mcp",
+            "site": "https://dixipolis.com/connecteur-ia",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://dixipolis.com/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
             "nom": "com.einvoicewiz/einvoicewiz",
             "titre": null,
             "description": "Generate & validate EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung); verification certificates",
@@ -753,6 +825,60 @@
             "paquets": [],
             "publie_le": "2026-09-01",
             "mis_a_jour_le": "2026-09-01"
+        },
+        {
+            "nom": "com.el-hogar-inteligente/editorial",
+            "titre": "El Hogar Inteligente",
+            "description": "Cite smart-home guides and reviews in Spanish, Catalan, Portuguese, French, Italian and German.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://el-hogar-inteligente.com/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://el-hogar-inteligente.com/wp-json/amazonwapi/v1/mcp/editorial"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
+            "nom": "com.elockstore/catalogue-b2b",
+            "titre": "ElockStore",
+            "description": "Supports, bornes et antivols pour tablettes : catalogue B2B, prix HT, stock et panier (France).",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://www.elockstore.com/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.elockstore.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
+        },
+        {
+            "nom": "com.entangleeq/pay-transparency",
+            "titre": "PariteCK",
+            "description": "PariteCK: public French equal-pay index data, sector benchmark, pay transparency guidance.",
+            "version": "1.2.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.pariteck.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.pariteck.fr/api/mcp-public"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "com.facturlint/facturlint",
@@ -809,6 +935,24 @@
             "mis_a_jour_le": "2026-07-02"
         },
         {
+            "nom": "com.fenuaspot/mcp",
+            "titre": null,
+            "description": "Read-only directory of French Polynesia: listings, spots, guides, events.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": null,
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.fenuaspot.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "com.filtrecharbon/catalogue",
             "titre": "FiltreCharbon",
             "description": "Search FAC charcoal filters, check specifications and prepare a checkout link for France or Belgium.",
@@ -847,6 +991,24 @@
             "paquets": [],
             "publie_le": "2026-11-03",
             "mis_a_jour_le": "2026-11-03"
+        },
+        {
+            "nom": "com.frenchaitrainerjobs/site",
+            "titre": null,
+            "description": "French AI Trainer Jobs: the site's own MCP server — compare, enquiry (enquiry = a human handoff,...",
+            "version": "1.0.1",
+            "categorie": "emploi_social",
+            "depot": null,
+            "site": "https://frenchaitrainerjobs.com",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://frenchaitrainerjobs.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
         },
         {
             "nom": "com.fuentio/company-data",
@@ -1083,6 +1245,24 @@
             "mis_a_jour_le": "2026-10-22"
         },
         {
+            "nom": "com.locataire-averti/recherche-logement",
+            "titre": "Locataire Averti",
+            "description": "Recherche de locations en France avec filtres, baromètre, loyers et outils du dossier locataire.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://locataire-averti.com/mcp",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://nbxdajchzxremlftpcpp.supabase.co/functions/v1/mcp-server"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "com.losalidirect/numbers",
             "titre": "Losali French Special Numbers",
             "description": "Directory of French special phone numbers: service, number type, cost from France, Losali price",
@@ -1122,7 +1302,7 @@
             "nom": "com.mambabuilt/mcp-new-company-registrations-feed",
             "titre": null,
             "description": "Newly registered companies from UK, Norway, Finland, and France registers, one row per company.",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "categorie": "entreprises_registres",
             "depot": "https://github.com/mambalabsdev/mcp-new-company-registrations-feed",
             "site": null,
@@ -1133,8 +1313,8 @@
                     "identifiant": "@mambalabsdev/mcp-new-company-registrations-feed"
                 }
             ],
-            "publie_le": "2026-11-05",
-            "mis_a_jour_le": "2026-11-05"
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "com.margeoapp/mcp",
@@ -1158,7 +1338,7 @@
             "nom": "com.meilleurcodeparrainage/codes-parrainage",
             "titre": "Meilleur Code Parrainage",
             "description": "Codes de parrainage vérifiés en France : bonus filleul et parrain, conditions, fiche source.",
-            "version": "1.1.1",
+            "version": "1.2.0",
             "categorie": "autre",
             "depot": "https://github.com/Cryptomoon7/meilleur-code-parrainage-mcp",
             "site": "https://meilleurcodeparrainage.com/assistants-ia/",
@@ -1169,8 +1349,44 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-06",
-            "mis_a_jour_le": "2026-11-06"
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
+            "nom": "com.millefeuille-nyc/bakery-orders",
+            "titre": "Mille-Feuille Bakery NYC — Menu & Pickup Orders",
+            "description": "French bakery in NYC: live menu per store, allergens, pickup orders and gift cards paid by link.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.millefeuille-nyc.com",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.millefeuille-nyc.com/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
+        },
+        {
+            "nom": "com.millefeuille-nyc/baking-classes",
+            "titre": "Mille-Feuille Bakery — Baking Classes",
+            "description": "French baking classes in NYC: live schedule, prices, open seats, and gift cards paid by link.",
+            "version": "1.1.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://class.millefeuille-nyc.com",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://class.millefeuille-nyc.com/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "com.motifetmoi/motif-et-moi",
@@ -1191,6 +1407,24 @@
             "mis_a_jour_le": "2026-10-25"
         },
         {
+            "nom": "com.mr-bridge/france-map-mcp-server",
+            "titre": "France Map MCP Server",
+            "description": "French cadastre, PLU zoning and administrative boundaries from APICarto for AI assistants.",
+            "version": "1.0.0",
+            "categorie": "geographie_territoire",
+            "depot": null,
+            "site": "https://mr-bridge.com/solutions/france-map-mcp-server",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mrbridge--france-map-mcp-server.apify.actor/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "com.neoavis/constats",
             "titre": "Neoavis",
             "description": "Can an AI agent buy on this French store? 500 stores tested: score, guest checkout, UCP. Free.",
@@ -1207,6 +1441,24 @@
             "paquets": [],
             "publie_le": "2026-11-02",
             "mis_a_jour_le": "2026-11-02"
+        },
+        {
+            "nom": "com.nuuuuuut/bike-repair",
+            "titre": "Nuuuuuut Mobile Bike Repair",
+            "description": "Mobile bike repair in France: live slots, dynamic pricing, 46k+ parts catalog, and account tools.",
+            "version": "1.5.0",
+            "categorie": "transport_mobilite",
+            "depot": "https://github.com/cassien/nuuuuuut-mcp",
+            "site": "https://nuuuuuut.com",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://nuuuuuut.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "com.padelexpertlab/raquettes",
@@ -1230,10 +1482,10 @@
             "nom": "com.papeleoya/translations",
             "titre": "PapeleoYa — certified & sworn translations in Europe",
             "description": "Certified/sworn translation prices and rules: Spain, Germany, France, Italy, Portugal, Nordics",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "categorie": "commerce_paiement",
             "depot": null,
-            "site": "https://mcp.papeleoya.com",
+            "site": "https://papeleoya.com/empresa",
             "distant": [
                 {
                     "type": "streamable-http",
@@ -1241,8 +1493,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-18",
-            "mis_a_jour_le": "2026-11-18"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "com.parlesprint/french",
@@ -1407,6 +1659,24 @@
             "mis_a_jour_le": "2026-11-21"
         },
         {
+            "nom": "com.stayflexhotel/day-use-hotels",
+            "titre": "Stayflex Hotel",
+            "description": "Day-use hotel rooms in France, starting at Paris-CDG: live availability, exact prices, booking link.",
+            "version": "1.1.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://stayflexhotel.com/en/assistants",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://stayflexhotel.com/api/agent/v1/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
             "nom": "com.super-webmaster/seo",
             "titre": "Super Webmaster",
             "description": "Free SEO and GEO audit of any public website: scores out of 100, fixes ranked by gain. In French.",
@@ -1462,9 +1732,9 @@
         },
         {
             "nom": "com.toiseai/toise",
-            "titre": "TOISE — intelligence foncière",
-            "description": "French land intelligence: owners & groups, zoning (PLU), permits, DVF, business plans.",
-            "version": "1.1.0",
+            "titre": "TOISE — plateforme foncière",
+            "description": "French commercial real-estate land platform: find, qualify, structure and track a deal (78 tools).",
+            "version": "1.3.0",
             "categorie": "autre",
             "depot": null,
             "site": "https://toiseai.com",
@@ -1475,8 +1745,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-19",
-            "mis_a_jour_le": "2026-11-19"
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "com.vitef/vitef",
@@ -1593,8 +1863,8 @@
         {
             "nom": "com.wpformation/wordpress",
             "titre": "WPFormation : WordPress en français",
-            "description": "Articles WordPress en français et outils d'analyse de sites, de domaines et de plugins.",
-            "version": "0.5.0",
+            "description": "Passages WordPress en français à citer, essais documentés, outils d’analyse et prestations.",
+            "version": "0.7.0",
             "categorie": "autre",
             "depot": null,
             "site": "https://wpformation.com/mcp-wpformation/",
@@ -1605,8 +1875,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-17",
-            "mis_a_jour_le": "2026-10-17"
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "com.xsdhub/validation",
@@ -1646,9 +1916,9 @@
         },
         {
             "nom": "de.fakturai/erechnung",
-            "titre": "Fakturai — German E-Invoice (ZUGFeRD / Factur-X / E-Rechnung)",
-            "description": "KoSIT-verified German e-invoices: generate & validate ZUGFeRD, Factur-X, XRechnung, EN 16931.",
-            "version": "1.0.1",
+            "titre": "Fakturai: German E-Invoice (ZUGFeRD / Factur-X / XRechnung)",
+            "description": "Create, validate and read German e-invoices: ZUGFeRD, Factur-X, XRechnung CII/UBL. KoSIT-checked.",
+            "version": "1.0.2",
             "categorie": "fiscalite_facturation",
             "depot": null,
             "site": "https://fakturai.de",
@@ -1659,8 +1929,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-06-17",
-            "mis_a_jour_le": "2026-06-17"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "de.finisma/finisma",
@@ -1722,6 +1992,24 @@
             "mis_a_jour_le": "2026-07-23"
         },
         {
+            "nom": "de.zugferdpruefer/zugferd-validator",
+            "titre": "ZUGFeRD & XRechnung Validator",
+            "description": "Validate ZUGFeRD, Factur-X, and XRechnung XML invoices (EN 16931, BR-DE) and German Leitweg-IDs.",
+            "version": "1.0.0",
+            "categorie": "fiscalite_facturation",
+            "depot": null,
+            "site": "https://zugferdpruefer.de",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://zugferdpruefer.de/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "dev.bofip/bofip",
             "titre": "BOFiP — Doctrine fiscale française",
             "description": "Doctrine fiscale française (BOFiP) : recherche, veille et graphe doctrinal. Etalab 2.0.",
@@ -1777,9 +2065,9 @@
         },
         {
             "nom": "dev.invowerk/xrechnung-e-invoice-validator",
-            "titre": "invowerk",
-            "description": "E-invoice checker for ZUGFeRD, Factur-X, XRechnung and Peppol BIS. Free web tool, API and MCP.",
-            "version": "1.0.2",
+            "titre": "Invowerk",
+            "description": "E-invoice checker for ZUGFeRD, Factur-X, XRechnung and Peppol BIS. Web tool, API and MCP.",
+            "version": "1.0.3",
             "categorie": "fiscalite_facturation",
             "depot": "https://github.com/invowerk-dev/invowerk",
             "site": "https://invowerk.dev/en/",
@@ -1790,8 +2078,26 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-20",
-            "mis_a_jour_le": "2026-11-20"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
+            "nom": "dev.workers.verif-prime.verif-prime/verif-prime",
+            "titre": "Vérif'Prime — trust verdicts for agents",
+            "description": "Trust verdict 0-100 for French companies (SIREN, BODACC), GitHub bounties and BTC/LTC prizes.",
+            "version": "0.2.0",
+            "categorie": "entreprises_registres",
+            "depot": null,
+            "site": "https://verif-prime.verif-prime.workers.dev",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://verif-prime.verif-prime.workers.dev/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "digital.karbach.polls/elections",
@@ -1866,6 +2172,60 @@
             "mis_a_jour_le": "2026-08-02"
         },
         {
+            "nom": "eu.checkandvote/account",
+            "titre": "Check & Vote: account and SQL",
+            "description": "Act on your Check & Vote account (OAuth) and query French and EU parliament data in SQL.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.checkandvote.eu/connect-ai.html",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.checkandvote.eu/mcp/compte"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
+            "nom": "eu.checkandvote/open-data",
+            "titre": "Check & Vote: French and EU parliaments",
+            "description": "French and European parliament open data: bills, amendments, roll-call votes, MPs, decrees.",
+            "version": "1.0.0",
+            "categorie": "donnees_publiques",
+            "depot": null,
+            "site": "https://www.checkandvote.eu/connect-ai.html",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.checkandvote.eu/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
+            "nom": "eu.harlington.acte/reaper",
+            "titre": "Reaper — Corporate Registry, KYB/UBO & Statutory Formalities",
+            "description": "Deterministic KYB/UBO extracts, statutory deed preflight, INPI/RNE filing sagas & eIDAS seals.",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": "https://github.com/antica-labs/reaper-mcp",
+            "site": "https://acte.harlington.eu",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://acte.harlington.eu/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "eu.jaikin/software-prices-france",
             "titre": "Software Prices France",
             "description": "Read-only French software project prices: public contracts (DECP) and verified private figures.",
@@ -1887,7 +2247,7 @@
             "nom": "eu.leadsit/leadsit",
             "titre": "LeadsIt",
             "description": "Local B2B leads: live business searches with public emails and phones, plus the French company base.",
-            "version": "1.1.0",
+            "version": "1.2.0",
             "categorie": "entreprises_registres",
             "depot": null,
             "site": "https://leadsit.eu/llm/",
@@ -1898,8 +2258,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-16",
-            "mis_a_jour_le": "2026-11-16"
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "eu.sirenic/sirenic",
@@ -2170,7 +2530,7 @@
             "nom": "fr.boncourant/boncourant",
             "titre": "Boncourant",
             "description": "Audit et choix du tarif d'électricité en France : base | hp_hc | tempo, contrats, puissance et PPA.",
-            "version": "1.6.0",
+            "version": "1.7.0",
             "categorie": "autre",
             "depot": "https://github.com/Amrit-Gill/boncourant-mcp",
             "site": "https://boncourant.fr/agents",
@@ -2181,8 +2541,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-12",
-            "mis_a_jour_le": "2026-11-12"
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "fr.brandyze/mcp",
@@ -2201,6 +2561,24 @@
             "paquets": [],
             "publie_le": "2026-05-30",
             "mis_a_jour_le": "2026-05-30"
+        },
+        {
+            "nom": "fr.cachetpostal/cachet",
+            "titre": "Cachet",
+            "description": "Send real paper letters in France: standard, tracked or registered with return receipt.",
+            "version": "1.0.1",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://cachetpostal.fr/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://cachetpostal.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "fr.cadorama02/shop",
@@ -2352,6 +2730,24 @@
             "mis_a_jour_le": "2026-11-02"
         },
         {
+            "nom": "fr.check73/check",
+            "titre": "Check73 : bilan de site",
+            "description": "Free check-up of a public website: security, e-mail, speed, DNS, cookies, SEO. Findings in French.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://check73.fr/agents",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://check73.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
             "nom": "fr.checkers/entreprises",
             "titre": "checkers.fr — entreprises françaises",
             "description": "Entreprises françaises : SIREN, dirigeants, comptes, BODACC, statuts PDF. API compatible Pappers.",
@@ -2386,6 +2782,46 @@
             "paquets": [],
             "publie_le": "2026-11-05",
             "mis_a_jour_le": "2026-11-05"
+        },
+        {
+            "nom": "fr.clairedemarches/claire-demarches",
+            "titre": "Claire Demarches",
+            "description": "French admin procedures: official guides, Cerfa forms filled as PDF, benefits via OpenFisca.",
+            "version": "2.0.0",
+            "categorie": "juridique_administration",
+            "depot": null,
+            "site": "https://clairedemarches.fr/aide/connecter-claire-a-votre-ia",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://clairedemarches.fr/mcp"
+                },
+                {
+                    "type": "streamable-http",
+                    "url": "https://clairedemarches.fr/mcp/public"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
+            "nom": "fr.climdevis/devis-climatisation",
+            "titre": "ClimDevis",
+            "description": "Prix d’une clim réversible en France et devis gratuits d’installateurs RGE.",
+            "version": "1.0.1",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://climdevis.fr/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.climdevis.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "fr.comparr/comparr",
@@ -2442,22 +2878,22 @@
             "mis_a_jour_le": "2026-09-12"
         },
         {
-            "nom": "fr.ctweb/check",
-            "titre": "CT Web : bilan de site",
-            "description": "Free check-up of a public website: security, e-mail, speed, DNS, cookies, SEO. Findings in French.",
+            "nom": "fr.crh.mcp/baticontrol",
+            "titre": "BatiControl — Construction DPGF, Law 1975, PLU/BIM & Warranties",
+            "description": "Deterministic DPGF margin benchmarking, French Law 1975 subcontracting audit, PLU/BIM & warranties.",
             "version": "1.0.0",
-            "categorie": "autre",
-            "depot": null,
-            "site": "https://ctweb.fr/agents",
+            "categorie": "juridique_administration",
+            "depot": "https://github.com/antica-labs/baticontrol-mcp",
+            "site": "https://mcp.crh.fr",
             "distant": [
                 {
                     "type": "streamable-http",
-                    "url": "https://ctweb.fr/mcp"
+                    "url": "https://mcp.crh.fr/mcp"
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-13",
-            "mis_a_jour_le": "2026-11-13"
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
         },
         {
             "nom": "fr.custom-digital-services/mcp-devis",
@@ -2494,6 +2930,24 @@
             "paquets": [],
             "publie_le": "2026-11-06",
             "mis_a_jour_le": "2026-11-06"
+        },
+        {
+            "nom": "fr.deedz/entreprises",
+            "titre": "Deedz",
+            "description": "French companies by name, SIREN or SIRET, with VAT number; monthly business barometer. No key.",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": null,
+            "site": "https://www.deedz.fr/developpeurs",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.deedz.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "fr.dikoo/dikoo",
@@ -2569,12 +3023,12 @@
         },
         {
             "nom": "fr.edivia/lexia-juris",
-            "titre": "LexIA Juris (EDIVIA)",
-            "description": "MCP droit & fiscalite francais : 76 codes, jurisprudence, BOFiP. LexIA Juris, EDIVIA. Abonnement.",
-            "version": "1.0.0",
+            "titre": "LexIA Juris : droit et fiscalité français (EDIVIA)",
+            "description": "Codes, lois, BOFiP et jurisprudence française à jour dans votre IA, références officielles citables.",
+            "version": "1.12.0",
             "categorie": "juridique_administration",
             "depot": null,
-            "site": "https://edivia.fr/connecteur-mcp",
+            "site": "https://edivia.fr/lexia-juris",
             "distant": [
                 {
                     "type": "streamable-http",
@@ -2582,17 +3036,17 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-06-25",
-            "mis_a_jour_le": "2026-06-25"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "fr.edivia/lexia-pro",
-            "titre": "LexIA Pro (EDIVIA)",
-            "description": "MCP foncier & urbanisme officiels francais (cadastre, PLU, DVF). LexIA Pro, EDIVIA. Abonnement.",
-            "version": "1.0.0",
+            "titre": "LexIA Pro : foncier, urbanisme et immobilier (EDIVIA)",
+            "description": "Cadastre, PLU, DVF, DPE, risques et marché immobilier français dans votre IA, sources officielles.",
+            "version": "2.48.17",
             "categorie": "geographie_territoire",
             "depot": null,
-            "site": "https://edivia.fr/connecteur-mcp",
+            "site": "https://edivia.fr/lexia-pro",
             "distant": [
                 {
                     "type": "streamable-http",
@@ -2600,8 +3054,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-06-25",
-            "mis_a_jour_le": "2026-06-25"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "fr.estimatiz.www/estimatiz",
@@ -2620,6 +3074,24 @@
             "paquets": [],
             "publie_le": "2026-10-02",
             "mis_a_jour_le": "2026-10-02"
+        },
+        {
+            "nom": "fr.fint/comptabilite",
+            "titre": "Fint",
+            "description": "French business accounting: transactions, invoices, receipts, VAT and ledger, with OAuth.",
+            "version": "1.0.1",
+            "categorie": "fiscalite_facturation",
+            "depot": null,
+            "site": "https://fint.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://app.fint.fr/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
         },
         {
             "nom": "fr.fixou/fixou",
@@ -2712,6 +3184,24 @@
             "mis_a_jour_le": "2026-11-08"
         },
         {
+            "nom": "fr.galienai/galienai",
+            "titre": "GalienAI",
+            "description": "Codes LPP et conditions de délivrance de la BDPM (France), pour pharmaciens d'officine.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.galienai.fr/mcp",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.galienai.fr/api/mcp-public"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
             "nom": "fr.gentry/logement",
             "titre": "gentry.fr, le logement en France",
             "description": "French housing data for every commune: sale prices, rents, property tax and rent control.",
@@ -2728,6 +3218,24 @@
             "paquets": [],
             "publie_le": "2026-09-14",
             "mis_a_jour_le": "2026-09-14"
+        },
+        {
+            "nom": "fr.getchef/getchef",
+            "titre": "GetChef",
+            "description": "Find, price and book private chefs at home in France: menus, prices, availability, quotes.",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://www.getchef.fr/connecteur-assistant-ia",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.getchef.fr/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
         },
         {
             "nom": "fr.gluten-free/catalogue",
@@ -2764,6 +3272,24 @@
             "paquets": [],
             "publie_le": "2026-11-08",
             "mis_a_jour_le": "2026-11-08"
+        },
+        {
+            "nom": "fr.hoplien/hoplien",
+            "titre": "Hoplien",
+            "description": "Free French link shortener: short hoplien.fr links, QR codes and click stats.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://hoplien.fr/ia/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://txvrlvcxfnylnrpdrxtt.supabase.co/functions/v1/hop-mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "fr.hypotheques-en-ligne/hel",
@@ -2890,6 +3416,24 @@
             "paquets": [],
             "publie_le": "2026-10-04",
             "mis_a_jour_le": "2026-10-04"
+        },
+        {
+            "nom": "fr.karoto/data",
+            "titre": "Karoto: used cars in France and Germany",
+            "description": "Used-car valuations, listings, import costs and market data for France and Germany.",
+            "version": "1.0.1",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://karoto.fr/connecteur-ia",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://karoto.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "fr.kitchenwatt/robots-de-cuisine",
@@ -3165,7 +3709,7 @@
             "nom": "fr.miramo/mcp",
             "titre": "Miramo",
             "description": "French rental law and calculators for tenants and landlords: rent caps, notices, deposits, leases.",
-            "version": "0.3.0",
+            "version": "0.5.0",
             "categorie": "juridique_administration",
             "depot": "https://github.com/miramolabs/mcp",
             "site": "https://www.miramo.fr/outils/mcp/developpeurs",
@@ -3176,8 +3720,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-22",
-            "mis_a_jour_le": "2026-11-22"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "fr.missionmuseaux/annonces",
@@ -3288,10 +3832,28 @@
             "mis_a_jour_le": "2026-09-13"
         },
         {
+            "nom": "fr.nudger/nudger",
+            "titre": "Nudger",
+            "description": "Eco product comparison for France: ImpactScore /20, EU energy labels, prices, used offers.",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": "https://github.com/open4good/nudger-mcp",
+            "site": "https://nudger.fr/assistant-ia",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.nudger.fr/mcp?client=registry"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
+        },
+        {
             "nom": "fr.ohmywind/sailing-planner",
             "titre": "OhMyWind",
             "description": "Sailing passage planner for any coast, with high-precision tides on the French Atlantic.",
-            "version": "1.11.0",
+            "version": "1.16.0",
             "categorie": "autre",
             "depot": "https://github.com/qdonnars/ohmywind",
             "site": "https://ohmywind.fr",
@@ -3302,14 +3864,14 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-21",
-            "mis_a_jour_le": "2026-10-21"
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "fr.omexis/invoice",
             "titre": "Omexis Invoice",
-            "description": "Facturation française : devis, factures Factur-X, avoirs, relances et comptabilité.",
-            "version": "1.2.61",
+            "description": "French invoicing: quotes, Factur-X e-invoices, credit notes, payment reminders, accounting.",
+            "version": "1.2.89",
             "categorie": "fiscalite_facturation",
             "depot": null,
             "site": "https://invoice.omexis.fr/assistant-ia",
@@ -3320,8 +3882,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-28",
-            "mis_a_jour_le": "2026-10-28"
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "fr.origami-entreprises/origami",
@@ -3414,6 +3976,24 @@
             "mis_a_jour_le": "2026-11-13"
         },
         {
+            "nom": "fr.plumeai/formulaires",
+            "titre": "Plume — formulaires administratifs",
+            "description": "Formulaires administratifs français : trouver le bon, lire sa fiche, le remplir avec Pluma.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://plumeai.fr/developpeurs#connecteur-mcp",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://plumeai.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "fr.pocketplanner/pocketplanner",
             "titre": "PocketPlanner",
             "description": "Let your AI assistant read and fill your finances: budget, statements, payslips, taxes (French).",
@@ -3430,6 +4010,24 @@
             "paquets": [],
             "publie_le": "2026-11-04",
             "mis_a_jour_le": "2026-11-04"
+        },
+        {
+            "nom": "fr.prepexamencivique/examen-civique-practice",
+            "titre": "PrepExamenCivique — Examen Civique 2026 & Français A2/B1/B2",
+            "description": "Browse French civic exam 2026 tracks (CSP, Résident, Naturalisation) and grade MCQs.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://prepexamencivique.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://prepexamencivique.fr/api/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "fr.projet-ariane/ariane-orientation",
@@ -3452,9 +4050,9 @@
         {
             "nom": "fr.publicoffre/marches-publics",
             "titre": "PublicOffre — marchés publics français",
-            "description": "French public procurement: open tenders, who wins contracts, company references, local finances.",
-            "version": "3.31.0",
-            "categorie": "entreprises_registres",
+            "description": "French public procurement: open tenders, decoded tender documents, who wins, local finances.",
+            "version": "3.175.0",
+            "categorie": "autre",
             "depot": null,
             "site": "https://www.publicoffre.fr/",
             "distant": [
@@ -3464,8 +4062,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-10-27",
-            "mis_a_jour_le": "2026-10-27"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "fr.quirecrute/offres-emploi",
@@ -3502,6 +4100,24 @@
             "paquets": [],
             "publie_le": "2026-10-30",
             "mis_a_jour_le": "2026-10-30"
+        },
+        {
+            "nom": "fr.regroupe-immo/regroupe-immo",
+            "titre": "Regroupe Immo",
+            "description": "Toutes les annonces immobilières de France : 10 000+ sites, historique des prix, ventes DVF",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://regroupe-immo.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.regroupe-immo.fr"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "fr.remplirpdf/mcp-server",
@@ -3556,6 +4172,24 @@
             "paquets": [],
             "publie_le": "2026-08-23",
             "mis_a_jour_le": "2026-08-23"
+        },
+        {
+            "nom": "fr.saasradar/saas-radar",
+            "titre": "SaaS Radar",
+            "description": "Search SaaS Radar, an independent directory of SaaS tools reviewed for French-speaking SMBs.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.saasradar.fr/mcp",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.saasradar.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "fr.scorecredit/capucine",
@@ -3632,6 +4266,24 @@
             "paquets": [],
             "publie_le": "2026-10-20",
             "mis_a_jour_le": "2026-10-20"
+        },
+        {
+            "nom": "fr.skitribu/skitribu",
+            "titre": "SkiTribu – shared private ski lessons in France",
+            "description": "Find or start a group to share a private ski or snowboard instructor in French ski resorts. Free.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.skitribu.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.skitribu.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "fr.socs/commande-publique",
@@ -3796,6 +4448,24 @@
             "mis_a_jour_le": "2026-11-04"
         },
         {
+            "nom": "fr.vraisdeals/deals",
+            "titre": "VraisDeals – bons plans Amazon.fr vérifiés",
+            "description": "Live Amazon.fr deals for France, verified against own price history.",
+            "version": "1.0.0",
+            "categorie": "commerce_paiement",
+            "depot": null,
+            "site": "https://vraisdeals.fr",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://vraisdeals.fr/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
+        },
+        {
             "nom": "fr.washedge/machines-a-laver",
             "titre": "WashEdge (France)",
             "description": "French washing machine comparison, with EU energy-label data (EPREL) where registered.",
@@ -3927,29 +4597,6 @@
             "mis_a_jour_le": "2026-10-14"
         },
         {
-            "nom": "io.arxo/code-civil",
-            "titre": "Code civil (France)",
-            "description": "French Civil Code (LEGI) as executable rules: facts and a legal date in, answers with grounds out",
-            "version": "0.1.10",
-            "categorie": "juridique_administration",
-            "depot": "https://github.com/arxohq/arxo-code-civil",
-            "site": "https://code-civil.law.arxo.io/",
-            "distant": [
-                {
-                    "type": "streamable-http",
-                    "url": "https://mcp.arxo.io/mcp/code-civil"
-                }
-            ],
-            "paquets": [
-                {
-                    "registre": "npm",
-                    "identifiant": "@arxo/mcp-code-civil"
-                }
-            ],
-            "publie_le": "2026-10-14",
-            "mis_a_jour_le": "2026-10-14"
-        },
-        {
             "nom": "io.asialens/asialens",
             "titre": "Asia Lens",
             "description": "Actualité économique et tech de l'Asie et de l'Océanie, en français. Lecture seule.",
@@ -4048,7 +4695,7 @@
             "nom": "io.github.AnshumanAtrey/welcome-to-the-jungle-jobs-search",
             "titre": "Welcome to the Jungle Jobs Scraper & API - Otta, WTTJ, Salary",
             "description": "Welcome to the Jungle Jobs Scraper - France & Europe",
-            "version": "1.0.13",
+            "version": "1.0.15",
             "categorie": "emploi_social",
             "depot": "https://github.com/AnshumanAtrey/welcome-to-the-jungle-jobs-search",
             "site": "https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search",
@@ -4059,8 +4706,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-23",
-            "mis_a_jour_le": "2026-11-23"
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "io.github.Anteos-Health/anteos-booking",
@@ -4220,6 +4867,24 @@
             "mis_a_jour_le": "2026-11-18"
         },
         {
+            "nom": "io.github.EtienneLescot/kerno",
+            "titre": "Kerno",
+            "description": "Shared, versioned memory for AI assistants and teams, hosted in France. Free tier, OAuth sign-in.",
+            "version": "1.2.8",
+            "categorie": "autre",
+            "depot": "https://github.com/EtienneLescot/kerno-claude-code",
+            "site": "https://kerno.md/en/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://api.kerno.md/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "io.github.France-Care/france-care",
             "titre": "France Care, accès aux soins et prévention",
             "description": "Accès aux soins en France, qui saisir pour une démarche de santé, prévention en entreprise.",
@@ -4355,6 +5020,24 @@
             "mis_a_jour_le": "2026-11-14"
         },
         {
+            "nom": "io.github.Keized/sncf-mcp",
+            "titre": "SNCF trains",
+            "description": "SNCF train schedules, realtime delays and disruptions (TER, TGV, Intercités).",
+            "version": "0.2.0",
+            "categorie": "transport_mobilite",
+            "depot": "https://github.com/Keized/sncf-mcp",
+            "site": null,
+            "distant": [],
+            "paquets": [
+                {
+                    "registre": "oci",
+                    "identifiant": "ghcr.io/keized/sncf-mcp:0.2.0"
+                }
+            ],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
             "nom": "io.github.KilianPA/pryx",
             "titre": "Pryx",
             "description": "Buying advice for the French market: which appliance or electronics to buy, with live prices.",
@@ -4453,7 +5136,7 @@
             "nom": "io.github.Nutshell2000/agent-data-tools-company-check",
             "titre": "Agent Data Tools: Company and VAT check",
             "description": "10 tools: EU VAT (VIES), Nordic and French company registers, LEI and OFAC sanctions checks.",
-            "version": "1.344.0",
+            "version": "1.350.0",
             "categorie": "entreprises_registres",
             "depot": "https://github.com/Nutshell2000/agent-data-tools",
             "site": "https://agent-data-tools.revmesh2074.workers.dev/",
@@ -4464,8 +5147,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-22",
-            "mis_a_jour_le": "2026-11-22"
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
         },
         {
             "nom": "io.github.OlivierLAVAUD/mcp-immo",
@@ -4504,6 +5187,29 @@
             "mis_a_jour_le": "2026-03-18"
         },
         {
+            "nom": "io.github.Ozycore/xrechnung-mcp",
+            "titre": "XRechnung & ZUGFeRD validator (e-Rechnung Inbox)",
+            "description": "Validate and parse German e-invoices (XRechnung, ZUGFeRD, Factur-X). Offline via npx or hosted.",
+            "version": "0.1.2",
+            "categorie": "fiscalite_facturation",
+            "depot": "https://github.com/Ozycore/xrechnung-mcp",
+            "site": "https://www.e-rechnung-inbox.de",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.e-rechnung-inbox.de/api/public/v1/mcp"
+                }
+            ],
+            "paquets": [
+                {
+                    "registre": "npm",
+                    "identifiant": "@e-rechnung-inbox/xrechnung-mcp"
+                }
+            ],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "io.github.POP24/lebonfoin-mcp",
             "titre": "LeBonFoin",
             "description": "First MCP for the European hemp & CBD market: real French CBD catalogue, producers, FR/EN wiki",
@@ -4522,6 +5228,24 @@
             "mis_a_jour_le": "2026-05-29"
         },
         {
+            "nom": "io.github.Paracedz/traceurapp",
+            "titre": "TraceurApp",
+            "description": "Plans hiking and cycling routes in mainland France, with multi-day stages, lodging and GPX export.",
+            "version": "1.1.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://www.traceurapp.com/connecteur.html",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://www.traceurapp.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
             "nom": "io.github.SSTEmpresarial/official-fuel-prices",
             "titre": "Official Fuel Prices",
             "description": "Live official fuel station prices for France, Spain, Italy and Western Australia in one schema.",
@@ -4538,6 +5262,24 @@
             "paquets": [],
             "publie_le": "2026-10-04",
             "mis_a_jour_le": "2026-10-04"
+        },
+        {
+            "nom": "io.github.TJLDC/roompano-mcp",
+            "titre": "Roompano Listing Photo Planner",
+            "description": "Plan listing photos, virtual staging and room-by-room 360° views in English or French.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": "https://github.com/TJLDC/roompano-mcp",
+            "site": "https://roompano.com/en",
+            "distant": [],
+            "paquets": [
+                {
+                    "registre": "mcpb",
+                    "identifiant": "https://github.com/TJLDC/roompano-mcp/releases/download/v1.0.0/roompano-mcp.mcpb"
+                }
+            ],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
         },
         {
             "nom": "io.github.Termi24/eyeot-erp",
@@ -4612,6 +5354,78 @@
             "mis_a_jour_le": "2026-10-23"
         },
         {
+            "nom": "io.github.adminglobalcostdata/france-company-data",
+            "titre": "French Company Data: SIRENE and BODACC (via Apify MCP)",
+            "description": "French companies: SIRENE legal units, BODACC sales and creations, aid schemes, sale price benchmarks",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": null,
+            "site": "https://apify.com/phonic_lily",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.apify.com?tools=phonic_lily/france-companies-sirene,phonic_lily/france-company-360-siren,phonic_lily/france-company-registrations,phonic_lily/france-business-sales-bodacc,phonic_lily/france-business-sale-price-benchmarks,phonic_lily/france-business-aid-schemes"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
+        },
+        {
+            "nom": "io.github.adminglobalcostdata/france-local-statistics",
+            "titre": "French Commune Statistics, Finances and Fuel Prices (via Apify MCP)",
+            "description": "French communes: population stats, local finances, fuel prices, vehicle registrations, holidays.",
+            "version": "1.0.1",
+            "categorie": "geographie_territoire",
+            "depot": null,
+            "site": "https://apify.com/phonic_lily",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.apify.com?tools=phonic_lily/france-commune-stats,phonic_lily/france-communes-finances-ofgl,phonic_lily/france-fuel-prices-by-commune,phonic_lily/france-fuel-stations-prices,phonic_lily/france-vehicle-registrations,phonic_lily/france-bridge-days-and-school-holidays"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
+        },
+        {
+            "nom": "io.github.adminglobalcostdata/france-public-procurement",
+            "titre": "French Public Procurement Contracts DECP (via Apify MCP)",
+            "description": "French public contracts (DECP) since 2000: buyers, winning suppliers, amounts, CPV codes, dates.",
+            "version": "1.0.1",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://apify.com/phonic_lily",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.apify.com?tools=phonic_lily/france-public-contracts-decp,phonic_lily/france-public-contract-winners"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
+            "nom": "io.github.adminglobalcostdata/product-safety-and-health-registries",
+            "titre": "Product Recalls, Drugs and Health Registries (via Apify MCP)",
+            "description": "Recalls and health registries: FDA, France, Canada recalls, drug and device lists, food nutrients.",
+            "version": "1.0.0",
+            "categorie": "sante",
+            "depot": null,
+            "site": "https://apify.com/phonic_lily",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.apify.com?tools=phonic_lily/fda-product-recalls,phonic_lily/fda-drug-ndc-directory,phonic_lily/fda-device-510k-and-pma,phonic_lily/france-medicines-bdpm,phonic_lily/france-veterinary-medicines,phonic_lily/france-product-recalls-rappelconso,phonic_lily/france-health-facilities-finess,phonic_lily/canada-pesticide-products,phonic_lily/canada-vehicle-recalls,phonic_lily/usda-food-nutrients"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
+        },
+        {
             "nom": "io.github.adopteunconteneur/delivery-calculator",
             "titre": "Adopte un Conteneur - Container Delivery & Dimensions",
             "description": "Delivery cost calculator and container dimensions for France. Real HT/TTC prices.",
@@ -4684,22 +5498,40 @@
             "mis_a_jour_le": "2026-09-03"
         },
         {
-            "nom": "io.github.causa-prima-ai/scribo",
-            "titre": null,
-            "description": "EN 16931-compliant e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS, Facturae or US PDF. Free.",
-            "version": "1.0.0",
-            "categorie": "fiscalite_facturation",
-            "depot": "https://github.com/causa-prima-ai/scribo-mcp",
-            "site": "https://scribo.causaprima.ai",
+            "nom": "io.github.bluetouff/polradar",
+            "titre": "Polradar",
+            "description": "French presidential election 2027: candidates, proposals, polls and official sources. Read-only.",
+            "version": "1.6.2",
+            "categorie": "autre",
+            "depot": "https://github.com/bluetouff/polradar",
+            "site": "https://polradar.fr/mcp/",
             "distant": [
                 {
                     "type": "streamable-http",
-                    "url": "https://scribo.causaprima.ai/mcp"
+                    "url": "https://polradar.fr/api/mcp"
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-06-06",
-            "mis_a_jour_le": "2026-06-06"
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
+        },
+        {
+            "nom": "io.github.causa-prima-ai/scribo",
+            "titre": null,
+            "description": "EN 16931-compliant e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol BIS, Facturae or US PDF. Free.",
+            "version": "1.0.1",
+            "categorie": "fiscalite_facturation",
+            "depot": "https://github.com/causa-prima-ai/scribo-mcp",
+            "site": "https://scribo.causaprima.com",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://scribo.causaprima.com/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "io.github.ccamborde/klaren-mcp",
@@ -4867,6 +5699,24 @@
             "paquets": [],
             "publie_le": "2026-11-10",
             "mis_a_jour_le": "2026-11-10"
+        },
+        {
+            "nom": "io.github.datagoosedev/france-sirene-bodacc-mcp",
+            "titre": "France SIRENE & BODACC Registry API + MCP",
+            "description": "France SIRENE/RNE directors, financials, and VAT merged with live BODACC insolvency notices.",
+            "version": "1.0.2",
+            "categorie": "entreprises_registres",
+            "depot": null,
+            "site": "https://apify.com/data-goose/france-sirene-bodacc-mcp",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://data-goose--france-sirene-bodacc-mcp.apify.actor/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
         },
         {
             "nom": "io.github.digitranslu/ailexlux",
@@ -5144,7 +5994,7 @@
             "nom": "io.github.manganate006/openlmnp",
             "titre": "OpenLMNP",
             "description": "Accounting MCP for French LMNP furnished rentals: income, expenses, depreciation, tax return & FEC",
-            "version": "2.2.1",
+            "version": "2.3.0",
             "categorie": "fiscalite_facturation",
             "depot": "https://github.com/manganate006/openlmnp",
             "site": "https://openlmnp.fr/mcp",
@@ -5155,8 +6005,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-20",
-            "mis_a_jour_le": "2026-11-20"
+            "publie_le": "2026-11-26",
+            "mis_a_jour_le": "2026-11-26"
         },
         {
             "nom": "io.github.matematicsolutions/fr-eli-mcp",
@@ -5285,6 +6135,60 @@
             "mis_a_jour_le": "2026-09-21"
         },
         {
+            "nom": "io.github.mrfentmen/french-drain-guide-mcp",
+            "titre": "French Drain Guide Simulator",
+            "description": "Real local JSON analysis of french drain guide in the French Drain lane. 25 MCP tools, no paywall.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": "https://github.com/mrfentmen/awesome-servers",
+            "site": null,
+            "distant": [],
+            "paquets": [
+                {
+                    "registre": "npm",
+                    "identifiant": "@mrfentmen/french-drain-guide-mcp"
+                }
+            ],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
+            "nom": "io.github.mrfentmen/french-press-ratio-guide-mcp",
+            "titre": "French Press Ratio Compare",
+            "description": "Real local JSON analysis of french press ratio in the French Press lane. 25 MCP tools, no paywall.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": "https://github.com/mrfentmen/awesome-servers",
+            "site": null,
+            "distant": [],
+            "paquets": [
+                {
+                    "registre": "npm",
+                    "identifiant": "@mrfentmen/french-press-ratio-guide-mcp"
+                }
+            ],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
+            "nom": "io.github.mrfentmen/french-press-timer-mcp",
+            "titre": "French Press Timer Compare",
+            "description": "Real local JSON analysis of french press timer in the Brew Bar lane. 25 MCP tools, no paywall.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": "https://github.com/mrfentmen/awesome-servers",
+            "site": null,
+            "distant": [],
+            "paquets": [
+                {
+                    "registre": "npm",
+                    "identifiant": "@mrfentmen/french-press-timer-mcp"
+                }
+            ],
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
+        },
+        {
             "nom": "io.github.mrfentmen/hal-mcp",
             "titre": null,
             "description": "HAL: search the French open archive for papers, authors and years - keyless.",
@@ -5324,7 +6228,7 @@
             "nom": "io.github.muchiny/mcp-legifrance",
             "titre": "Légifrance (unofficial)",
             "description": "Unofficial MCP server for French law via the Légifrance API (PISTE): search, read and cite texts.",
-            "version": "1.4.1",
+            "version": "1.6.2",
             "categorie": "juridique_administration",
             "depot": "https://github.com/muchiny/mcp-legifrance",
             "site": "https://github.com/muchiny/mcp-legifrance#readme",
@@ -5332,15 +6236,15 @@
             "paquets": [
                 {
                     "registre": "mcpb",
-                    "identifiant": "https://github.com/muchiny/mcp-legifrance/releases/download/v1.4.1/mcp-legifrance-1.4.1.mcpb"
+                    "identifiant": "https://github.com/muchiny/mcp-legifrance/releases/download/v1.6.2/mcp-legifrance-1.6.2.mcpb"
                 },
                 {
                     "registre": "oci",
-                    "identifiant": "ghcr.io/muchiny/mcp-legifrance:1.4.1"
+                    "identifiant": "ghcr.io/muchiny/mcp-legifrance:1.6.2"
                 }
             ],
-            "publie_le": "2026-11-17",
-            "mis_a_jour_le": "2026-11-17"
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "io.github.naimterrache-a11y/frigolog-haccp",
@@ -5992,6 +6896,24 @@
             "mis_a_jour_le": "2026-05-02"
         },
         {
+            "nom": "io.github.proofhouse-ventures/global-company-registry",
+            "titre": "Global Company Registry — SG · UK · FR · LEI",
+            "description": "Search 23.3M companies across Singapore, UK, France and the global LEI registers.",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": "https://github.com/proofhouse-ventures/global-registry-mcp",
+            "site": "https://mcpize.com/mcp/global-company-registry",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://global-company-registry.mcpize.run"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
             "nom": "io.github.registry-desk/fr-sirene",
             "titre": null,
             "description": "France Sirene company data. Batch Apify Actor, no hosted MCP endpoint.",
@@ -6108,6 +7030,24 @@
             "mis_a_jour_le": "2026-09-10"
         },
         {
+            "nom": "io.github.simon-ai-labs/invoice-service-api",
+            "titre": "European & German E-Invoicing Service",
+            "description": "Validate, read, generate, convert and render XRechnung, ZUGFeRD/Factur-X and Peppol e-invoices.",
+            "version": "1.0.2",
+            "categorie": "fiscalite_facturation",
+            "depot": "https://github.com/simon-ai-labs/invoice-service-api",
+            "site": "https://www.simon-ai-enterprise.de/labs.html",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://invoice-service-api.simon-ai-enterprise.de/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
             "nom": "io.github.smart-byte/pdf-to-einvoice",
             "titre": "pdf-to-einvoice",
             "description": "Invoice PDF to EN 16931 e-invoice (ZUGFeRD / Factur-X), or invoice data to XRechnung. Runs locally.",
@@ -6146,6 +7086,24 @@
             ],
             "publie_le": "2026-10-29",
             "mis_a_jour_le": "2026-10-29"
+        },
+        {
+            "nom": "io.github.spase-scu/company-registry-search",
+            "titre": "Company Registry Search (UK, FR, NO, FI, CZ, LEI) via Apify",
+            "description": "Company records from official registries in the UK, France, Norway, Finland, Czechia and GLEIF.",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": "https://github.com/spase-scu/extractlyspace-mcp",
+            "site": "https://apify.com/extractlyspace/company-registry-search",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://mcp.apify.com?tools=extractlyspace/company-registry-search"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "io.github.taraxe/cachet",
@@ -6282,19 +7240,42 @@
             "nom": "io.github.wenboteng/xrechnung-validator",
             "titre": "XRechnung Validator",
             "description": "Validate XRechnung XML and ZUGFeRD / Factur-X PDFs with the free checkxrechnung.com API.",
-            "version": "0.2.0",
+            "version": "0.3.0",
             "categorie": "fiscalite_facturation",
             "depot": "https://github.com/wenboteng/xrechnung-validator",
             "site": "https://checkxrechnung.com",
-            "distant": [],
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://checkxrechnung.com/mcp"
+                }
+            ],
             "paquets": [
                 {
                     "registre": "npm",
                     "identifiant": "xrechnung-validator-mcp"
                 }
             ],
-            "publie_le": "2026-10-20",
-            "mis_a_jour_le": "2026-10-20"
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
+        },
+        {
+            "nom": "io.github.whthpnd/eu-company-registries-impressum",
+            "titre": "DirectAPI Labs — EU Company Registries & Impressum",
+            "description": "Official France, Norway & Finland company registries plus DACH/EU Impressum directors & VAT KYB.",
+            "version": "1.0.0",
+            "categorie": "entreprises_registres",
+            "depot": "https://github.com/whthpnd/directapi-mcp-servers",
+            "site": "https://apify.com/whthpnd/eu-company-registries-impressum-api",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://whthpnd--eu-company-registries-impressum-api.apify.actor/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-29",
+            "mis_a_jour_le": "2026-11-29"
         },
         {
             "nom": "io.github.yannabadie/eu-us-opendata-mcp",
@@ -6316,12 +7297,12 @@
         },
         {
             "nom": "io.github.zekinht0/vigilix-mcp",
-            "titre": "Vigilix: French company & address data",
-            "description": "French company, BODACC, address and hazard data for AI agents. Pay per call in USDC via x402.",
-            "version": "0.1.0",
+            "titre": "Vigilix: French companies, prediction markets, web reader",
+            "description": "French company vetting, addresses, Polymarket/Kalshi history, web & PDF to Markdown. Pay per call.",
+            "version": "0.3.0",
             "categorie": "entreprises_registres",
             "depot": "https://github.com/zekinht0/vigilix-mcp",
-            "site": "https://siren.vigilix.fr",
+            "site": "https://github.com/zekinht0/vigilix-mcp",
             "distant": [],
             "paquets": [
                 {
@@ -6329,8 +7310,8 @@
                     "identifiant": "vigilix-mcp"
                 }
             ],
-            "publie_le": "2026-11-13",
-            "mis_a_jour_le": "2026-11-13"
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
         },
         {
             "nom": "io.github.zoulouzaza76/lescribeaudio-mcp",
@@ -6479,8 +7460,8 @@
         {
             "nom": "nl.nltaxcalculator/salary-fr",
             "titre": "France Salary and Income Tax Calculator",
-            "description": "France 2026: full income tax return, net salary, gross for net, employer cost, vs the Netherlands",
-            "version": "2.1.0",
+            "description": "France 2026: tax return estimate, net salary, gross for net, employer cost, vs the Netherlands",
+            "version": "2.2.0",
             "categorie": "fiscalite_facturation",
             "depot": null,
             "site": "https://nltaxcalculator.nl/dutch-tax/ai-assistants",
@@ -6491,8 +7472,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-14",
-            "mis_a_jour_le": "2026-11-14"
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
         },
         {
             "nom": "org.dpdns.clair/clair",
@@ -6547,6 +7528,42 @@
             "paquets": [],
             "publie_le": "2026-09-09",
             "mis_a_jour_le": "2026-09-09"
+        },
+        {
+            "nom": "paris.louerunhumain/missions",
+            "titre": "Louer un humain",
+            "description": "What the machine can't do, it rents from a human: verified people in France, paid in escrow.",
+            "version": "1.2.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://louerunhumain.paris/agents-ia.html",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://louerunhumain.paris/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-28",
+            "mis_a_jour_le": "2026-11-28"
+        },
+        {
+            "nom": "photo.street/catalogue",
+            "titre": "street.photo",
+            "description": "Clint's street photography: photo capsules, art prints and exhibitions in French and English.",
+            "version": "1.0.0",
+            "categorie": "autre",
+            "depot": null,
+            "site": "https://street.photo/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://street.photo/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-25",
+            "mis_a_jour_le": "2026-11-25"
         },
         {
             "nom": "pro.getyourjob/getyourjob",
@@ -6657,10 +7674,46 @@
             "mis_a_jour_le": "2026-10-16"
         },
         {
+            "nom": "space.e-invoice/validation",
+            "titre": "E-Invoice Space",
+            "description": "Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, EN 16931) as PDF or XML with Mustang and KoSIT.",
+            "version": "1.0.0",
+            "categorie": "fiscalite_facturation",
+            "depot": null,
+            "site": "https://e-invoice.space/de/api",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://api.e-invoice.space/mcp"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-27",
+            "mis_a_jour_le": "2026-11-27"
+        },
+        {
+            "nom": "uk.co.sisoco/company-monitoring-watchlist",
+            "titre": "Sisoco One Monitoring",
+            "description": "Watch UK and French companies for insolvency, director, owner, charge and sanctions changes.",
+            "version": "0.1.4",
+            "categorie": "entreprises_registres",
+            "depot": "https://github.com/SisocoOne/sisoco-one-mcp",
+            "site": "https://api.sisoco.co.uk/",
+            "distant": [
+                {
+                    "type": "streamable-http",
+                    "url": "https://api.sisoco.co.uk/mcp/monitor"
+                }
+            ],
+            "paquets": [],
+            "publie_le": "2026-11-24",
+            "mis_a_jour_le": "2026-11-24"
+        },
+        {
             "nom": "uk.co.sisoco/uk-companies-house-ownership",
             "titre": "Sisoco One",
-            "description": "No sign-up. UK companies, PSC/beneficial owners, KYB: Companies House, Sirene, LEI, insolvency.",
-            "version": "0.1.3",
+            "description": "No sign-up. Check + monitor UK companies, PSC owners, KYB: Companies House, Sirene, LEI, insolvency.",
+            "version": "0.1.4",
             "categorie": "entreprises_registres",
             "depot": "https://github.com/SisocoOne/sisoco-one-mcp",
             "site": "https://api.sisoco.co.uk/",
@@ -6671,8 +7724,8 @@
                 }
             ],
             "paquets": [],
-            "publie_le": "2026-11-20",
-            "mis_a_jour_le": "2026-11-20"
+            "publie_le": "2026-11-23",
+            "mis_a_jour_le": "2026-11-23"
         },
         {
             "nom": "vote.andre/elections",

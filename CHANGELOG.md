@@ -7,6 +7,194 @@ publiée automatiquement.
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet respecte
 le [versionnage sémantique](https://semver.org/lang/fr/).
 
+## [0.1.4] - 2026-11-30 - Registre du 30/11/2026 : 120 changements
+
+### Entrées
+
+- app.eezly/nana (Commerce et paiement)
+- be.dossierbel/public-resources (Autre)
+- com.destockage-habitat/catalogue (Commerce et paiement)
+- com.dixipolis/dixipolis (Autre)
+- com.el-hogar-inteligente/editorial (Autre)
+- com.elockstore/catalogue-b2b (Commerce et paiement)
+- com.entangleeq/pay-transparency (Autre)
+- com.fenuaspot/mcp (Autre)
+- com.frenchaitrainerjobs/site (Emploi et social)
+- com.locataire-averti/recherche-logement (Autre)
+- com.millefeuille-nyc/bakery-orders (Autre)
+- com.millefeuille-nyc/baking-classes (Commerce et paiement)
+- com.mr-bridge/france-map-mcp-server (Géographie et territoire)
+- com.nuuuuuut/bike-repair (Transport et mobilité)
+- com.stayflexhotel/day-use-hotels (Commerce et paiement)
+- de.zugferdpruefer/zugferd-validator (Fiscalité et facturation)
+- dev.workers.verif-prime.verif-prime/verif-prime (Entreprises et registres)
+- eu.checkandvote/account (Autre)
+- eu.checkandvote/open-data (Données publiques)
+- eu.harlington.acte/reaper (Entreprises et registres)
+- fr.cachetpostal/cachet (Autre)
+- fr.check73/check (Autre)
+- fr.clairedemarches/claire-demarches (Juridique et administration)
+- fr.climdevis/devis-climatisation (Commerce et paiement)
+- fr.crh.mcp/baticontrol (Juridique et administration)
+- fr.deedz/entreprises (Entreprises et registres)
+- fr.fint/comptabilite (Fiscalité et facturation)
+- fr.galienai/galienai (Autre)
+- fr.getchef/getchef (Commerce et paiement)
+- fr.hoplien/hoplien (Autre)
+- fr.karoto/data (Autre)
+- fr.nudger/nudger (Commerce et paiement)
+- fr.plumeai/formulaires (Autre)
+- fr.prepexamencivique/examen-civique-practice (Autre)
+- fr.regroupe-immo/regroupe-immo (Commerce et paiement)
+- fr.saasradar/saas-radar (Autre)
+- fr.skitribu/skitribu (Autre)
+- fr.vraisdeals/deals (Commerce et paiement)
+- io.github.EtienneLescot/kerno (Autre)
+- io.github.Keized/sncf-mcp (Transport et mobilité)
+- io.github.Ozycore/xrechnung-mcp (Fiscalité et facturation)
+- io.github.Paracedz/traceurapp (Autre)
+- io.github.TJLDC/roompano-mcp (Autre)
+- io.github.adminglobalcostdata/france-company-data (Entreprises et registres)
+- io.github.adminglobalcostdata/france-local-statistics (Géographie et territoire)
+- io.github.adminglobalcostdata/france-public-procurement (Autre)
+- io.github.adminglobalcostdata/product-safety-and-health-registries (Santé)
+- io.github.bluetouff/polradar (Autre)
+- io.github.datagoosedev/france-sirene-bodacc-mcp (Entreprises et registres)
+- io.github.mrfentmen/french-drain-guide-mcp (Autre)
+- io.github.mrfentmen/french-press-ratio-guide-mcp (Autre)
+- io.github.mrfentmen/french-press-timer-mcp (Autre)
+- io.github.proofhouse-ventures/global-company-registry (Entreprises et registres)
+- io.github.simon-ai-labs/invoice-service-api (Fiscalité et facturation)
+- io.github.spase-scu/company-registry-search (Entreprises et registres)
+- io.github.whthpnd/eu-company-registries-impressum (Entreprises et registres)
+- paris.louerunhumain/missions (Autre)
+- photo.street/catalogue (Autre)
+- space.e-invoice/validation (Fiscalité et facturation)
+- uk.co.sisoco/company-monitoring-watchlist (Entreprises et registres)
+
+### Sorties
+
+- fr.ctweb/check : absent du registre, plus actif ou sans mot-clé
+- io.arxo/code-civil : absent du registre, plus actif ou sans mot-clé
+
+### Nouvelles versions
+
+- app.mathapex/worksheets : 1.0.1 -> 1.0.2
+- app.trustydata/trustydata : 1.6.0 -> 1.8.0
+- com.altoviz/mcp : 1.0.11 -> 1.0.14
+- com.casaprivat/casaprivat : 1.0.0 -> 1.0.1
+- com.mambabuilt/mcp-new-company-registrations-feed : 1.0.1 -> 1.0.2
+- com.meilleurcodeparrainage/codes-parrainage : 1.1.1 -> 1.2.0
+- com.papeleoya/translations : 1.0.0 -> 1.0.1
+- com.toiseai/toise : 1.1.0 -> 1.3.0
+- com.wpformation/wordpress : 0.5.0 -> 0.7.0
+- de.fakturai/erechnung : 1.0.1 -> 1.0.2
+- dev.invowerk/xrechnung-e-invoice-validator : 1.0.2 -> 1.0.3
+- eu.leadsit/leadsit : 1.1.0 -> 1.2.0
+- fr.boncourant/boncourant : 1.6.0 -> 1.7.0
+- fr.edivia/lexia-juris : 1.0.0 -> 1.12.0
+- fr.edivia/lexia-pro : 1.0.0 -> 2.48.17
+- fr.miramo/mcp : 0.3.0 -> 0.5.0
+- fr.ohmywind/sailing-planner : 1.11.0 -> 1.16.0
+- fr.omexis/invoice : 1.2.61 -> 1.2.89
+- fr.publicoffre/marches-publics : 3.31.0 -> 3.175.0
+- io.github.AnshumanAtrey/welcome-to-the-jungle-jobs-search : 1.0.13 -> 1.0.15
+- io.github.Nutshell2000/agent-data-tools-company-check : 1.344.0 -> 1.350.0
+- io.github.causa-prima-ai/scribo : 1.0.0 -> 1.0.1
+- io.github.manganate006/openlmnp : 2.2.1 -> 2.3.0
+- io.github.muchiny/mcp-legifrance : 1.4.1 -> 1.6.2
+- io.github.wenboteng/xrechnung-validator : 0.2.0 -> 0.3.0
+- io.github.zekinht0/vigilix-mcp : 0.1.0 -> 0.3.0
+- nl.nltaxcalculator/salary-fr : 2.1.0 -> 2.2.0
+- uk.co.sisoco/uk-companies-house-ownership : 0.1.3 -> 0.1.4
+
+### Changements de catégorie
+
+- com.casaprivat/casaprivat : autre -> commerce_paiement
+- fr.publicoffre/marches-publics : entreprises_registres -> autre
+
+### Autres modifications
+
+- app.mathapex/worksheets : site, publie_le, mis_a_jour_le
+- app.trustydata/trustydata : description, publie_le, mis_a_jour_le
+- com.altoviz/mcp : publie_le, mis_a_jour_le
+- com.casaprivat/casaprivat : description, publie_le, mis_a_jour_le
+- com.mambabuilt/mcp-new-company-registrations-feed : publie_le, mis_a_jour_le
+- com.meilleurcodeparrainage/codes-parrainage : publie_le, mis_a_jour_le
+- com.papeleoya/translations : site, publie_le, mis_a_jour_le
+- com.toiseai/toise : titre, description, publie_le, mis_a_jour_le
+- com.wpformation/wordpress : description, publie_le, mis_a_jour_le
+- de.fakturai/erechnung : titre, description, publie_le, mis_a_jour_le
+- dev.invowerk/xrechnung-e-invoice-validator : titre, description, publie_le, mis_a_jour_le
+- eu.leadsit/leadsit : publie_le, mis_a_jour_le
+- fr.boncourant/boncourant : publie_le, mis_a_jour_le
+- fr.edivia/lexia-juris : titre, description, site, publie_le, mis_a_jour_le
+- fr.edivia/lexia-pro : titre, description, site, publie_le, mis_a_jour_le
+- fr.miramo/mcp : publie_le, mis_a_jour_le
+- fr.ohmywind/sailing-planner : publie_le, mis_a_jour_le
+- fr.omexis/invoice : description, publie_le, mis_a_jour_le
+- fr.publicoffre/marches-publics : description, publie_le, mis_a_jour_le
+- io.github.AnshumanAtrey/welcome-to-the-jungle-jobs-search : publie_le, mis_a_jour_le
+- io.github.Nutshell2000/agent-data-tools-company-check : publie_le, mis_a_jour_le
+- io.github.causa-prima-ai/scribo : site, distant, publie_le, mis_a_jour_le
+- io.github.manganate006/openlmnp : publie_le, mis_a_jour_le
+- io.github.muchiny/mcp-legifrance : paquets, publie_le, mis_a_jour_le
+- io.github.wenboteng/xrechnung-validator : distant, publie_le, mis_a_jour_le
+- io.github.zekinht0/vigilix-mcp : titre, description, site, publie_le, mis_a_jour_le
+- nl.nltaxcalculator/salary-fr : description, publie_le, mis_a_jour_le
+- uk.co.sisoco/uk-companies-house-ownership : description, publie_le, mis_a_jour_le
+
+### Remarques
+
+- Exclu (liste d'exclusion) : ai.mysiren/siren — Homonyme : sans lien avec la France
+- Exclu (liste d'exclusion) : ch.geneversleep/events — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : com.furrsati/mcp — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : com.hornlib/mcp — Homonyme : sans lien avec la France
+- Exclu (liste d'exclusion) : com.moorishtimes/moorish-times — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : com.mywedpaper/wedding-tools — Lien par la langue seulement
+- Exclu (liste d'exclusion) : com.pawmultiverse/recalls — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : io.github.ValmoDev/joomil — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.afredenslund/fredenslund-workshop-tools — Homonyme : sans lien avec la France
+- Exclu (liste d'exclusion) : io.github.gaelasao/building-permits-api — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : io.github.iangcarroll/restaurant-health — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : io.github.itsryanarmani/french4pr — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.jmshinhwa/i18n-fr-ca-bill96-lint — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.maximepeabody/fabling — Lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi_marcas-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi_marcas_processo-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi_marcas_processo_resumida-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi_marcas_titular-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.mcp-dir/inpi_patentes-mcp — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.pandadad0214/panda-leads-tools — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : io.github.paulovitorti/inpi-trademark-watch — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.paulovitorti/rpi-inpi-delta-monitor-marcas — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.physics-star-cat/databutler-vehicles — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : io.github.pooriaarab/french4pr — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.smeet666/mcp-recipes — Lien par la langue seulement
+- Exclu (liste d'exclusion) : io.github.thinkmojo/gumball — Homonyme : sans lien avec la France
+- Exclu (liste d'exclusion) : io.github.trademarkiq/trademarkiq — INPI brésilien, pas l'INPI français
+- Exclu (liste d'exclusion) : io.github.yoavhizkiH/siren — Homonyme : sans lien avec la France
+- Exclu (liste d'exclusion) : jp.aluzza/wages-risk — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : ma.madda/law — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : si.findadoctor.api/us-doctor-finder — France citée parmi d'autres pays, service centré ailleurs
+- Exclu (liste d'exclusion) : tn.qanun/qanun-mcp — Autre pays francophone : lien par la langue seulement
+- Exclu (liste d'exclusion) : work.finder/jobs — France citée parmi d'autres pays, service centré ailleurs
+
+### Listes
+
+- Serveurs MCP liés à la France : 418 serveurs
+- Entreprises et registres : 63 serveurs
+- Emploi et social : 22 serveurs
+- Santé : 5 serveurs
+- Juridique et administration : 30 serveurs
+- Fiscalité et facturation : 49 serveurs
+- Transport et mobilité : 11 serveurs
+- Géographie et territoire : 14 serveurs
+- Données publiques : 14 serveurs
+- Commerce et paiement : 50 serveurs
+- Autre : 160 serveurs
+
 ## [0.1.3] - 2026-11-23 - Registre du 23/11/2026 : 100 changements
 
 ### Entrées
@@ -383,6 +571,7 @@ le [versionnage sémantique](https://semver.org/lang/fr/).
 - Adresses e-mail retirées des descriptions ; serveurs écartés automatiquement si une valeur contient une adresse IPv4, une adresse e-mail hors description, un motif de clé d'API ou un mot interdit.
 - Liste factuelle : aucun serveur n'est testé ni recommandé.
 
+[0.1.4]: https://github.com/polygonlab-ai/serveurs-mcp-france/releases/tag/v0.1.4
 [0.1.3]: https://github.com/polygonlab-ai/serveurs-mcp-france/releases/tag/v0.1.3
 [0.1.2]: https://github.com/polygonlab-ai/serveurs-mcp-france/releases/tag/v0.1.2
 [0.1.1]: https://github.com/polygonlab-ai/serveurs-mcp-france/releases/tag/v0.1.1
