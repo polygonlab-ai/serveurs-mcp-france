@@ -1,18 +1,18 @@
 {
     "source": "Registre MCP officiel, registry.modelcontextprotocol.io",
     "page": "https://registry.modelcontextprotocol.io",
-    "lu_le": "2026-11-30T07:02:27+01:00",
-    "date_source": "2026-11-30",
+    "lu_le": "2026-12-07T07:04:31+01:00",
+    "date_source": "2026-12-07",
     "fichiers": [
         {
             "cle": "registre",
             "url": "https://registry.modelcontextprotocol.io/v0/servers?version=latest",
-            "sha256": "f343dcf030522083d2ddd0f230bc2273949c5432c2e0158d52ddcf0ef6f42820",
-            "taille": 310564,
-            "pages": 781,
-            "entrees_lues": 78011,
-            "serveurs_actifs": 76840,
-            "serveurs_retenus": 453
+            "sha256": "b02ae3b127beadb8f9c3d3ebcf86fa6755861a91d1465f4f264c3eb4a7edd1ca",
+            "taille": 350207,
+            "pages": 847,
+            "entrees_lues": 84627,
+            "serveurs_actifs": 83374,
+            "serveurs_retenus": 504
         }
     ]
 }
