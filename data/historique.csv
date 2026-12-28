@@ -828,3 +828,93 @@
 2026-12-21;sortie;ch.antevo/companies;entreprises_registres;absent du registre, plus actif ou sans mot-clé
 2026-12-21;sortie;io.github.francis-lhj1994/levelpdf-mcp;fiscalite_facturation;absent du registre, plus actif ou sans mot-clé
 2026-12-21;sortie;io.github.kanibal-studio/kanibal-tools-mcp;autre;absent du registre, plus actif ou sans mot-clé
+2026-12-28;entree;ai.palmio/marches-publics;commerce_paiement;Commerce et paiement
+2026-12-28;nouvelle_version;be.art-deco-belgique/art-deco-belgique;autre;1.0.0 -> 1.4.0
+2026-12-28;entree;ch.thecoffeegoat/catalog;commerce_paiement;Commerce et paiement
+2026-12-28;nouvelle_version;com.adminlanding/french-rental-compliance;emploi_social;1.20.0 -> 1.23.0
+2026-12-28;entree;com.attestwire/en16931;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;com.blablacapsule/archive;geographie_territoire;Géographie et territoire
+2026-12-28;entree;com.chessopeningacademy/chess-openings-academy;autre;Autre
+2026-12-28;nouvelle_version;com.creasework.docparse/docparse;fiscalite_facturation;1.0.0 -> 1.1.0
+2026-12-28;nouvelle_version;com.creasework.vatproof/vatproof;entreprises_registres;1.0.0 -> 1.1.0
+2026-12-28;nouvelle_version;com.el-hogar-inteligente/editorial;autre;1.1.0 -> 1.2.0
+2026-12-28;nouvelle_version;com.facturnorm/en16931-mcp;fiscalite_facturation;1.0.0 -> 2.0.0
+2026-12-28;entree;com.foliorys/formulaires;autre;Autre
+2026-12-28;entree;com.grandparistransport.www/chauffeur;transport_mobilite;Transport et mobilité
+2026-12-28;entree;com.hestaflow/outils-bailleur;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;com.kasamap/homes;autre;Autre
+2026-12-28;entree;com.klyzeo/klyzeo;emploi_social;Emploi et social
+2026-12-28;entree;com.lyno-app/lyno;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;nouvelle_version;com.plainkitbin/company-and-contract-registers;entreprises_registres;1.6.0 -> 1.6.1
+2026-12-28;entree;com.radarbg/einvoice-validator;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;com.radarbg/factur-x;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;com.radarbg/zugferd;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;com.readyyapp/readyy;autre;Autre
+2026-12-28;entree;com.renomate-app/renomate;autre;Autre
+2026-12-28;entree;com.symbio3d/impression-3d;commerce_paiement;Commerce et paiement
+2026-12-28;entree;com.thedailycron/news;commerce_paiement;Commerce et paiement
+2026-12-28;entree;de.heimweit/heimweit;autre;Autre
+2026-12-28;nouvelle_version;dev.explodev/crm;donnees_publiques;1.0.0 -> 2.0.0
+2026-12-28;nouvelle_version;eu.budgetic.tools/budgetic-tools;commerce_paiement;1.0.0 -> 1.0.1
+2026-12-28;entree;eu.invomcp/validator;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;nouvelle_version;eu.sirenic/sirenic;entreprises_registres;1.2.1 -> 1.3.0
+2026-12-28;nouvelle_version;fr.amacunia/bodacc-creditor-opposition-deadline;autre;0.4.2 -> 0.4.4
+2026-12-28;nouvelle_version;fr.amacunia/bodacc-insolvency-claim-deadline;entreprises_registres;0.5.2 -> 0.7.1
+2026-12-28;nouvelle_version;fr.amacunia/france-catnat-natural-disaster-claim-deadline;geographie_territoire;0.6.1 -> 0.6.6
+2026-12-28;nouvelle_version;fr.amacunia/france-condominium-syndic-mandate-end;autre;0.3.2 -> 0.3.4
+2026-12-28;nouvelle_version;fr.amacunia/france-phyto-pesticide-grace-period;autre;0.4.2 -> 0.4.4
+2026-12-28;nouvelle_version;fr.aucadastre/aucadastre;transport_mobilite;0.1.1 -> 0.1.2
+2026-12-28;nouvelle_version;fr.auregistre/auregistre;entreprises_registres;0.1.7 -> 0.1.9
+2026-12-28;nouvelle_version;fr.bmse/reperes;emploi_social;1.0.0 -> 3.3.0
+2026-12-28;nouvelle_version;fr.comparr/comparr;commerce_paiement;1.1.0 -> 1.2.0
+2026-12-28;entree;fr.controlesiren/controle-siren;entreprises_registres;Entreprises et registres
+2026-12-28;nouvelle_version;fr.etudelocale/etudelocale;commerce_paiement;1.2.2 -> 1.3.0
+2026-12-28;entree;fr.famille-support/fiches;autre;Autre
+2026-12-28;nouvelle_version;fr.fixou/fixou;commerce_paiement;1.0.0 -> 2.0.0
+2026-12-28;changement_categorie;fr.fixou/fixou;commerce_paiement;autre -> commerce_paiement
+2026-12-28;entree;fr.gazly/gazly;commerce_paiement;Commerce et paiement
+2026-12-28;entree;fr.kliso/gtb;autre;Autre
+2026-12-28;entree;fr.parcelx/lidar;geographie_territoire;Géographie et territoire
+2026-12-28;entree;fr.parcelx/plu;autre;Autre
+2026-12-28;nouvelle_version;fr.rendita/rendita;commerce_paiement;0.1.0 -> 0.1.1
+2026-12-28;entree;fr.sagecrow/market-data;autre;Autre
+2026-12-28;entree;fr.secondepomme/secondepomme;commerce_paiement;Commerce et paiement
+2026-12-28;entree;fr.vigi-sky/vigisky;autre;Autre
+2026-12-28;entree;io.github.AZLabsAI/einvoice;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.Bros-AI/hallesx;commerce_paiement;Commerce et paiement
+2026-12-28;entree;io.github.Hug0x0/mcp-commune-france;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.Hug0x0/mcp-data-gouv-fr;donnees_publiques;Données publiques
+2026-12-28;entree;io.github.Hug0x0/mcp-french-associations;autre;Autre
+2026-12-28;entree;io.github.Hug0x0/mcp-french-energy-open-data;donnees_publiques;Données publiques
+2026-12-28;entree;io.github.Hug0x0/mcp-french-public-procurement;autre;Autre
+2026-12-28;entree;io.github.Hug0x0/mcp-french-school-map;emploi_social;Emploi et social
+2026-12-28;entree;io.github.Hug0x0/mcp-french-transport-data;transport_mobilite;Transport et mobilité
+2026-12-28;entree;io.github.Hug0x0/mcp-local-risk-france;geographie_territoire;Géographie et territoire
+2026-12-28;entree;io.github.Hug0x0/mcp-outremer;geographie_territoire;Géographie et territoire
+2026-12-28;nouvelle_version;io.github.Nutshell2000/agent-data-tools-company-check;entreprises_registres;1.395.0 -> 1.415.0
+2026-12-28;entree;io.github.OrdalieTech/folio;entreprises_registres;Entreprises et registres
+2026-12-28;entree;io.github.PDFCog/invoice-kit;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.TheChainNetwork/gonogo;autre;Autre
+2026-12-28;entree;io.github.benthepythondev00/leboncoin-api;commerce_paiement;Commerce et paiement
+2026-12-28;entree;io.github.datadmon/bienici-scraper;commerce_paiement;Commerce et paiement
+2026-12-28;entree;io.github.easyjobber/easyjobber;autre;Autre
+2026-12-28;entree;io.github.einvoicelint/mcp;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.iix-ai/facturflow;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.mmmikael/directmeteo;autre;Autre
+2026-12-28;entree;io.github.mutuali26/comparateur-syndic;donnees_publiques;Données publiques
+2026-12-28;entree;io.github.ricksr/pdfcog;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;entree;io.github.serytia/normdrift;autre;Autre
+2026-12-28;nouvelle_version;io.github.simon-ai-labs/invoice-service-api;fiscalite_facturation;1.0.2 -> 1.0.3
+2026-12-28;entree;io.github.union-mate/einvoice;fiscalite_facturation;Fiscalité et facturation
+2026-12-28;nouvelle_version;io.github.xang1234/factors;autre;0.1.0 -> 0.2.0
+2026-12-28;entree;io.github.yuli3/oiyo-fr;juridique_administration;Juridique et administration
+2026-12-28;entree;io.trustfirm/trustfirm;entreprises_registres;Entreprises et registres
+2026-12-28;entree;tech.odea-energy/odea;autre;Autre
+2026-12-28;sortie;app.rarylib/rarylib;autre;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;app.wishpool/france-logistics-mcp;transport_mobilite;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;app.wishpool/france-payments-mcp;geographie_territoire;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;com.bazaveo/bazaveo;commerce_paiement;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;fr.plumeai/formulaires;autre;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;io.asialens/asialens;autre;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;io.github.JusticeUA/france-company-check;entreprises_registres;absent du registre, plus actif ou sans mot-clé
+2026-12-28;sortie;io.github.remidb1910-max/calcpronto;fiscalite_facturation;absent du registre, plus actif ou sans mot-clé

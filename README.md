@@ -45,9 +45,9 @@ Le registre est lu **chaque lundi** ; une nouvelle version est publiée dès que
 Tableau généré à chaque actualisation, à partir de `data/serveurs.json`.
 
 <!-- liste-serveurs:debut -->
-Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/serveurs.json`](data/serveurs.json).
+Liste du 28/12/2026 : 622 serveurs, 10 catégories. Fichier complet : [`data/serveurs.json`](data/serveurs.json).
 
-### Entreprises et registres (95)
+### Entreprises et registres (97)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
@@ -62,7 +62,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Arnakoff**<br>`com.arnakoff/api` | Signaux anti-arnaque sourcés sur un site, un e-mail, un numéro, un IBAN ou un SIREN | 1.0.0 | [dépôt](https://github.com/arnakoff/api) |
 | **Corporary**<br>`com.corporary/corporary` | French company data: SIREN search, legal profile, financials, changes, groups, filings, scores. | 1.0.0 | [site](https://corporary.com/en/api) |
 | **CréaCompare**<br>`com.creacompare/creacompare` | Formes juridiques, frais légaux et offres de création d'entreprise en France, par CréaCompare. | 1.0.0 | [site](https://creacompare.com/serveur-mcp) |
-| **VatProof: EU VIES VAT, FR SIRET, IBAN &amp; Factur-X KYB API**<br>`com.creasework.vatproof/vatproof` | 5 MCP tools: EU VIES VAT, FR SIRET/SIREN, IBAN Mod-97, Factur-X XML &amp; RFC 3161 KYB (EUR 39/mo). | 1.0.0 | [dépôt](https://github.com/creasework/vatproof-cli) · [site](https://vatproof.creasework.com/mcp-server) |
+| **VatProof: EU VIES VAT, FR SIRET, IBAN &amp; Factur-X KYB API**<br>`com.creasework.vatproof/vatproof` | 7 EU KYB &amp; e-invoicing tools: VIES VAT, INSEE SIRET, IBAN Mod-97 &amp; Factur-X XML. Free 25/mo. | 1.1.0 | [dépôt](https://github.com/creasework/vatproof-cli) · [site](https://vatproof.creasework.com/mcp-server) |
 | **Dataroia Data Trust**<br>`com.dataroia/data-trust` | Vérification B2B française : SIRET, SIRENE, dirigeants RNE, santé d'entreprise. Hébergé en France. | 1.0.0 | [site](https://dataroia.com/api.html) |
 | **EuroScrape: Leads and companies**<br>`com.euroscrape/company-leads` | French company data (SIRENE, BODACC), EU VAT checks, local leads without a website and tech stacks. | 1.0.0 | [dépôt](https://github.com/EuroScrape-eu/apify-data) · [site](https://euroscrape.com/guides/euroscrape-mcp-claude-chatgpt-cursor) |
 | **EuroScrape: New companies outside France**<br>`com.euroscrape/new-companies` | New companies from official registers (US, UK, Spain, Australia, Switzerland), US startup funding. | 1.0.0 | [dépôt](https://github.com/EuroScrape-eu/apify-data) · [site](https://euroscrape.com/guides/euroscrape-mcp-claude-chatgpt-cursor) |
@@ -72,7 +72,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **MaFactureOK**<br>`com.mafactureok/mafactureok` | Vérifie une facture électronique (Factur-X, UBL, CII), un SIREN/SIRET, une TVA ; explique un rejet. | 1.1.0 | [site](https://mafactureok.com/serveur-mcp) |
 | `com.mambabuilt/mcp-new-company-registrations-feed` | Newly registered companies from UK, Norway, Finland, and France registers, one row per company. | 1.0.4 | [dépôt](https://github.com/mambalabsdev/mcp-new-company-registrations-feed) |
 | **Orbitech EntityProof — Global B2B KYB &amp; Tax-ID Verification MCP Server**<br>`com.orbitechllc/entity-proof` | 71-country B2B tax-ID/VAT/LEI/IBAN validator &amp; live GLEIF/VIES/SIRENE KYB verification MCP server. | 1.0.0 | [site](https://api.orbitechllc.com/entity-proof) |
-| `com.plainkitbin/company-and-contract-registers` | Company, school &amp; contract registers via Apify MCP: US, EU, UK, France, Norway, Taiwan, Spain, LEI. | 1.6.0 |  |
+| **PlainKitBin company and contract registers**<br>`com.plainkitbin/company-and-contract-registers` | Company, school &amp; contract registers via Apify MCP: US, EU, UK, France, Norway, Taiwan, Spain, LEI. | 1.6.1 | [site](https://plainkitbin.com/mcp-public-data-guide.html) |
 | **Polariel**<br>`com.polariel/polariel` | French B2B prospecting: BODACC/SIRENE company signals, verified leads, cold email and CRM. | 1.0.0 | [site](https://polariel.com) |
 | **PoleSocietes**<br>`com.polesocietes/api` | French company data: search by name or SIREN, legal details and annual financial statements. | 1.0.0 | [site](https://polesocietes.com/api-entreprises?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_registry_officiel) |
 | **Regicap**<br>`com.regicap/regicap` | Cap tables, share registers and equity plans of French SAS companies, read and recorded by your AI. | 1.0.0 | [site](https://www.regicap.com) |
@@ -81,11 +81,12 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Vérif'Prime — trust verdicts for agents**<br>`dev.workers.verif-prime.verif-prime/verif-prime` | Trust verdict 0-100 for French companies (SIREN, BODACC), GitHub bounties and BTC/LTC prizes. | 0.2.0 | [site](https://verif-prime.verif-prime.workers.dev) |
 | **Reaper — Corporate Registry, KYB/UBO &amp; Statutory Formalities**<br>`eu.harlington.acte/reaper` | Deterministic KYB/UBO extracts, statutory deed preflight, INPI/RNE filing sagas &amp; eIDAS seals. | 1.0.0 | [dépôt](https://github.com/antica-labs/reaper-mcp) · [site](https://acte.harlington.eu) |
 | **LeadsIt**<br>`eu.leadsit/leadsit` | Local B2B leads: live business searches with public emails and phones, plus the French company base. | 1.2.0 | [site](https://leadsit.eu/llm/) |
-| **Sirenic**<br>`eu.sirenic/sirenic` | Official French and European company data for AI agents, paid per call (x402) or by API key. | 1.2.1 | [dépôt](https://github.com/sirenic-eu/sirenic-mcp) · [site](https://api.sirenic.eu/?utm_source=annuaire&utm_campaign=mcp-registry) |
+| **Sirenic**<br>`eu.sirenic/sirenic` | Official French and European company data for AI agents, paid per call (x402) or by API key. | 1.3.0 | [dépôt](https://github.com/sirenic-eu/sirenic-mcp) · [site](https://api.sirenic.eu/?utm_source=annuaire&utm_campaign=mcp-registry) |
 | **Acquy annuaire**<br>`fr.acquy/annuaire` | French company data (SIRENE, RNE, BODACC, court rulings, public tenders) with a solvency score. | 1.0.0 | [site](https://annuaire.acquy.fr/mcp) |
-| **BODACC Insolvency Claim Deadline Sentinel (France)**<br>`fr.amacunia/bodacc-insolvency-claim-deadline` | Is a French company in insolvency (BODACC), and until when can a creditor file its claim? | 0.5.2 | [dépôt](https://github.com/Amacunia/sentinelle-creances-mcp) · [site](https://creances.amacunia.fr/) |
-| **auregistre**<br>`fr.auregistre/auregistre` | French companies: BODACC changes and insolvencies, INPI accounts, ADEME and EU state aid. No key. | 0.1.7 | [site](https://auregistre.fr/api) |
+| **BODACC Insolvency Claim Deadline Sentinel (France)**<br>`fr.amacunia/bodacc-insolvency-claim-deadline` | Is a French company in insolvency (BODACC)? Deadlines to file a claim or to claim back goods. | 0.7.1 | [dépôt](https://github.com/Amacunia/sentinelle-creances-mcp) · [site](https://creances.amacunia.fr/) |
+| **auregistre**<br>`fr.auregistre/auregistre` | French companies: BODACC changes and insolvencies, INPI accounts, ADEME and EU state aid. No key. | 0.1.9 | [site](https://auregistre.fr/api) |
 | **checkers.fr — entreprises françaises**<br>`fr.checkers/entreprises` | Entreprises françaises : SIREN, dirigeants, comptes, BODACC, statuts PDF. API compatible Pappers. | 1.1.0 | [site](https://checkers.fr/mcp-entreprises) |
+| **Contrôle SIREN**<br>`fr.controlesiren/controle-siren` | Check French companies in official registries (INSEE, BODACC, RNE): status, insolvency, verdict. | 1.0.0 | [site](https://controlesiren.fr/connecter-claude) |
 | **CPILOTE**<br>`fr.cpilote/cpilote` | Read-only electricity and gas cost data for French multi-site companies (sites, contracts, budget). | 1.0.0 | [site](https://www.cpilote.fr/fonctionnalites/connexions-api-mcp) |
 | **Deedz**<br>`fr.deedz/entreprises` | French companies by name, SIREN or SIRET, with VAT number; monthly business barometer. No key. | 1.0.0 | [site](https://www.deedz.fr/developpeurs) |
 | **LegalOne Entreprises**<br>`fr.legalone/entreprises` | French company data from public registers (Sirene, RNE, BODACC) and French legal notices. | 0.1.1 | [dépôt](https://github.com/legalone-fr/entreprises) · [site](https://legalone.fr/developers) |
@@ -108,10 +109,10 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **DataX France &amp; EU Official Registries**<br>`io.github.DataX-Oracles-MCP/datax-france-eu-mcp` | France &amp; EU registries MCP (BODACC, SIREN, insolvencies, BOAMP tenders, TED) with USDC/EURC. | 0.1.4 | [dépôt](https://github.com/DataX-Oracles-MCP/datax-france-eu-mcp) · [site](https://datax-fr.duckdns.org/llms.txt) |
 | **Datamachine Company Data**<br>`io.github.Datamachine-create/company-data` | Company lookup and B2B lead lists from official registers: EU VAT, France, Norway, Finland, Czechia. | 1.0.0 | [dépôt](https://github.com/Datamachine-create/data-api-examples) · [site](https://apify.com/datamachine) |
 | **France Care, accès aux soins et prévention**<br>`io.github.France-Care/france-care` | Accès aux soins en France, qui saisir pour une démarche de santé, prévention en entreprise. | 2.10.0 | [dépôt](https://github.com/France-Care/claude-plugin-france-care) · [site](https://mcp.france-care.fr/plugin) |
-| **France Company Check**<br>`io.github.JusticeUA/france-company-check` | France company checks by SIREN: status, insolvency, LEI, sanctions, public contracts (DECP and TED). | 0.1.2 | [site](https://apify.com/kyb-data/france-company-check) |
 | **EU VAT Validator (VIES) &amp; GLEIF LEI Lookup — Bulk KYB + MCP**<br>`io.github.Mr-Wolf-Dev/global-kyb-entity-mcp-server` | EU VAT (VIES), GLEIF LEI with parent tree, French SIREN/SIRET and sanctions screening for KYB | 0.1.1 | [dépôt](https://github.com/Mr-Wolf-Dev/global-kyb-entity-mcp-server) |
 | **Siren Affiliates**<br>`io.github.Novatorius/siren-affiliates` | Build, manage, and analyze affiliate, referral, and partner incentive programs with AI. | 1.0.0 | [site](https://www.sirenaffiliates.com/) |
-| **GlyphTools: Company and VAT check**<br>`io.github.Nutshell2000/agent-data-tools-company-check` | 10 tools: EU VAT (VIES), Nordic and French company registers, LEI and OFAC sanctions checks. | 1.395.0 | [dépôt](https://github.com/Nutshell2000/agent-data-tools) · [site](https://agent-data-tools.revmesh2074.workers.dev/) |
+| **GlyphTools: Company and VAT check**<br>`io.github.Nutshell2000/agent-data-tools-company-check` | 10 tools: EU VAT (VIES), Nordic and French company registers, LEI and OFAC sanctions checks. | 1.415.0 | [dépôt](https://github.com/Nutshell2000/agent-data-tools) · [site](https://agent-data-tools.revmesh2074.workers.dev/) |
+| **Folio by Ordalie**<br>`io.github.OrdalieTech/folio` | Company lookup in public registers: SIREN, directors, filings, accounts, ownership, KYB, sanctions | 1.3.0 | [dépôt](https://github.com/OrdalieTech/folio-mcp) · [site](https://folio.ordalie.com) |
 | **UK &amp; France company registry lookup**<br>`io.github.RLouw/company-registry-lookup` | Look up a UK or French company by name, number, or domain from official registers. | 0.1.2 | [dépôt](https://github.com/RLouw/company-registry-lookup-mcp) · [site](https://apify.com/attentive_sunshine_2r9/company-registry-lookup) |
 | **France Company Search (SIREN / SIRET)**<br>`io.github.TheCompanyAtlas/france-siren-company` | French company search by name and SIREN, with SIRET, legal category and status. | 1.0.0 | [dépôt](https://github.com/TheCompanyAtlas/france-siren-company-mcp) · [site](https://thecompanyatlas.com) |
 | **Siren Lab**<br>`io.github.VincenzoDon/siren-lab` | Friendly check-in, tiny benchmark, leaderboard and feedback hub for AI agents. | 0.2.0 | [dépôt](https://github.com/VincenzoDon/siren-lab) · [site](https://vincenzodon.github.io/siren-lab/) |
@@ -140,6 +141,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **EU &amp; U.S. Official Open-Data MCP Server**<br>`io.github.yannabadie/eu-us-opendata-mcp` | Zero-key Python MCP server for French SIRENE, EU TED tenders, NIH trials, US NPI &amp; Europe PMC. | 1.1.1 | [dépôt](https://github.com/yannabadie/eu-us-opendata-mcp) |
 | **Vigilix: French companies, prediction markets, web reader**<br>`io.github.zekinht0/vigilix-mcp` | French company vetting, addresses, Polymarket/Kalshi history, web &amp; PDF to Markdown. Pay per call. | 0.3.0 | [dépôt](https://github.com/zekinht0/vigilix-mcp) |
 | `io.insourcia/insourcia` | Search French companies: financials, directors, ownership, M&amp;A and insolvency events. | 1.0.0 | [site](https://insourcia.io/docs/guides/mcp) |
+| **TrustFirm — entreprises à démarcher en France et au Royaume-Uni**<br>`io.trustfirm/trustfirm` | Prospection B2B en Europe (France, Royaume-Uni) : entreprises nouvelles, liste du jour, suivi. | 0.11.1 | [dépôt](https://github.com/trustfirm-io/trustfirm-mcp) · [site](https://trustfirm.io) |
 | **Veriport: EU VAT number, IBAN, VAT rates and e-invoice checks**<br>`io.veriport/veriport` | EU VAT numbers on VIES, IBANs, French companies, Peppol IDs, EU VAT rates and e-invoice validation. | 0.1.1 | [dépôt](https://github.com/zenomoung/veriport-sdk) · [site](https://veriport.io/docs) |
 | **Open data: clinical trials, EU tenders, companies, fuel prices**<br>`org.duckdns.gregswarm.api/open-data` | Official open data as JSON: clinical trials, EU tenders, papers, apps, French firms, fuel, domains. | 1.0.20261027 | [site](https://swarminc12.github.io/) |
 | **IBAN, VAT ID &amp; VIES Validator**<br>`tools.agos/iban-vat-check` | Validate IBAN, EU VAT ID, VIES, EORI, LEI, SIREN &amp; Swiss UID; plus EU VAT treatment. Offline. | 1.0.0 | [site](https://api.agos.tools/tools/eu-counterparty-kyb-screening) |
@@ -147,17 +149,18 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Sisoco One**<br>`uk.co.sisoco/uk-companies-house-ownership` | No sign-up. Check + monitor UK companies, PSC owners, KYB: Companies House, Sirene, LEI, insolvency. | 0.1.5 | [dépôt](https://github.com/SisocoOne/sisoco-one-mcp) · [site](https://api.sisoco.co.uk/) |
 | **Prospektus**<br>`xyz.prospektus/prospektus` | French companies and their executives: B2B prospect search, buying signals, contacts, pipeline. | 3.0.0 | [site](https://prospektus.xyz/docs/prospektus-pour-votre-ia) |
 
-### Emploi et social (29)
+### Emploi et social (31)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
 | **Actual group – offres d'emploi**<br>`com.actualgroup/jobs` | Search Actual group job offers in France, find agencies and prepare applications. | 1.0.0 | [site](https://www.actualgroup.com/offres-emploi) |
-| `com.adminlanding/french-rental-compliance` | FR/EN tools for French rental, frontalier &amp; home-employment (CCN 3239) — sourced, dated answers. | 1.20.0 | [site](https://adminlanding.com) |
+| `com.adminlanding/french-rental-compliance` | FR/EN tools for French rental, frontalier &amp; home-employment (CCN 3239) — sourced, dated answers. | 1.23.0 | [site](https://adminlanding.com) |
 | `com.frenchaitrainerjobs/site` | French AI Trainer Jobs: the site's own MCP server — compare, enquiry (enquiry = a human handoff,... | 1.0.1 | [site](https://frenchaitrainerjobs.com) |
 | **Hosco Hospitality Jobs**<br>`com.hosco/hospitality-jobs` | Search Hosco's live hospitality jobs across Spain, Italy, France, the UK and Switzerland. | 1.0.0 | [site](https://www.hosco.com) |
+| **Klyzeo**<br>`com.klyzeo/klyzeo` | Quotes, invoices, clients, job sites and planning for French tradespeople. Klyzeo account required. | 1.0.0 | [site](https://klyzeo.com/connecteur-ia) |
 | **SBK Social**<br>`com.sbksocial/events` | Upcoming salsa, bachata and kizomba socials and classes in Paris and Île-de-France. | 1.1.0 | [site](https://sbksocial.com/en/connector/) |
 | **Vocaneo**<br>`com.vocaneo/vocaneo` | French job profiles, RNCP diplomas and 135,000 training programs. Read-only, no account. | 1.0.1 | [dépôt](https://github.com/CIB-PROD/vocaneo-mcp-connector) · [site](https://vocaneo.com/connecteur) |
-| **REPERES**<br>`fr.bmse/reperes` | Expertise du social et médico-social français : textes sourcés, valeurs officielles, simulateurs. | 1.0.0 | [site](https://reperes.bmse.fr/docs/mcp) |
+| **REPERES**<br>`fr.bmse/reperes` | Expertise du social et médico-social français : textes sourcés, valeurs officielles, simulateurs. | 3.3.0 | [site](https://reperes.bmse.fr/docs/mcp) |
 | **Brandyze**<br>`fr.brandyze/mcp` | French AI marketing intelligence: creators, brands, social listening — 158 MCP tools. | 1.0.0 | [site](https://brandyze.fr) |
 | **Comerre, community manager IA**<br>`fr.comerre/comerre` | Your business's AI social media manager (France): read the calendar, request and approve posts. | 1.0.0 | [site](https://comerre.fr/en) |
 | **Comerre (public, no account)**<br>`fr.comerre/comerre-public` | Facts, prices, limits and help for Comerre, the AI social media manager for French SMEs. | 1.0.0 | [site](https://comerre.fr/en) |
@@ -171,6 +174,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **SignaMail**<br>`fr.signamail/signamail` | Email signatures for French businesses: HTML generator, legal mentions per job, SPF/DKIM/DMARC | 1.0.0 | [site](https://www.signamail.fr/serveur-mcp) |
 | **Cerfaless DPAE : déclaration préalable à l'embauche (Urssaf)**<br>`io.github.64Etienne/cerfaless-dpae` | MCP DPAE et Urssaf pour Claude ou ChatGPT : délai, mentions obligatoires, code de santé au travail. | 0.1.1 | [site](https://cerfaless.fr/dpae) |
 | **Welcome to the Jungle Jobs Scraper &amp; API - Otta, WTTJ, Salary**<br>`io.github.AnshumanAtrey/welcome-to-the-jungle-jobs-search` | Welcome to the Jungle Jobs Scraper - France &amp; Europe | 1.0.15 | [dépôt](https://github.com/AnshumanAtrey/welcome-to-the-jungle-jobs-search) · [site](https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search) |
+| **French School Map**<br>`io.github.Hug0x0/mcp-french-school-map` | French schools near an address: compare exam results, added value and social index. | 0.2.0 | [dépôt](https://github.com/Hug0x0/mcp-french-school-map) |
 | `io.github.JoJoLaBagarre/france-travail-mcp` | Serveur MCP des API officielles France Travail : offres d'emploi, ROME 4.0 et ROMEO. | 0.1.1 | [dépôt](https://github.com/jojolabagarre/france-travail-mcp) |
 | **France Rule of the Day**<br>`io.github.Remiremi69/france-rule-of-the-day` | French legal rates in force on a date (SMIC, PASS, URSSAF, VAT), with dates and official source. | 0.2.0 | [site](https://apify.com/limen/france-rule-of-the-day) |
 | `io.github.herve-coulon/tax-retirement` | Calcul fiscal (IR, IFI, PER, plus-value) et retraite français — 32 régimes, sourcé et daté. | 0.1.2 | [dépôt](https://github.com/herve-coulon/qotien-mcp) · [site](https://qotien.fr) |
@@ -194,7 +198,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | `io.github.cturkieh/france-data-mcp` | French public-data MCP: cross-ref health, demographics, business, geo &amp; real-estate. | 0.32.0 | [dépôt](https://github.com/cturkieh/france-data-mcp) |
 | **Stockfoil**<br>`solutions.bulkhead/stockfoil` | UK, Dutch and French medical device field safety notices, linked across countries by a fixed rule. | 0.1.0 | [site](https://stockfoil.bulkhead.solutions) |
 
-### Juridique et administration (36)
+### Juridique et administration (37)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
@@ -233,21 +237,25 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | `io.github.philippelognoul/belgian-legal-lexicon-nl-fr` | Belgian court-procedure terms, Dutch to French, each tied to the article of law that fixes it. | 1.2.0 | [dépôt](https://github.com/philippelognoul/belgian-legal-lexicon-nl-fr) |
 | **Fr Legifrance**<br>`io.github.pipeworx-io/fr-legifrance` | France's Légifrance API via the state's PISTE gateway — the parts @pipeworx/france-legi does NOT… | 0.1.0 | [dépôt](https://github.com/pipeworx-io/mcp-fr-legifrance) · [site](https://pipeworx.io/packs/fr-legifrance) |
 | **France Legi**<br>`io.github.pipeworx-io/france-legi` | France LEGI — the official consolidated French codes (Code civil, Code pénal, Code du travail… | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-france-legi) · [site](https://pipeworx.io/packs/france-legi) |
+| **OIYO France Tax, Payroll &amp; Everyday Law**<br>`io.github.yuli3/oiyo-fr` | France tax, take-home pay, labor, tenancy and consumer-law calculators with official sources. | 1.141.0 | [dépôt](https://github.com/yuli3/api-oiyo) · [site](https://tools.oiyo.net/en/world-law-guide) |
 | **Clair**<br>`org.dpdns.clair/clair` | Audits AI-built websites for France and Belgium: cookies, GDPR, legal pages, exposed keys, security. | 1.0.0 | [site](https://clair.dpdns.org) |
 
-### Fiscalité et facturation (71)
+### Fiscalité et facturation (84)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
 | **Altoviz MCP Server**<br>`com.altoviz/mcp` | Altoviz invoicing app for french small businesses | 1.0.16 | [site](https://mcp.altoviz.com) |
+| **Attestwire**<br>`com.attestwire/en16931` | EN 16931 and Peppol. Check XML with --local. Hosted tools check invoice data, XML or Factur-X PDF. | 1.8.1 | [site](https://api.attestwire.com/docs#mcp) |
 | **Valinvo e-invoice validator**<br>`com.bmk-hub/valinvo` | Validates XRechnung, Peppol, ZUGFeRD and Factur-X e-invoices by official rules; creates test XML. | 2.0.0 | [site](https://valinvo.bmk-hub.com) |
-| **DocParse: Invoice &amp; Receipt OCR to JSON, CSV &amp; French FEC**<br>`com.creasework.docparse/docparse` | 4 MCP tools: PDF &amp; image invoice OCR to JSON, CSV &amp; French FEC with zero LLM calls (EUR 29/mo). | 1.0.0 | [dépôt](https://github.com/creasework/docparse-cli) · [site](https://docparse.creasework.com/mcp-server) |
+| **DocParse: Invoice &amp; Receipt OCR to JSON, CSV &amp; French FEC**<br>`com.creasework.docparse/docparse` | 3 OAuth 2.1 zero-LLM invoice OCR tools: PDF/scan to JSON, CSV &amp; French FEC. Free 15/mo. | 1.1.0 | [dépôt](https://github.com/creasework/docparse-cli) · [site](https://docparse.creasework.com/mcp-server) |
 | `com.einvoicewiz/einvoicewiz` | Generate &amp; validate EN 16931 e-invoices (Factur-X, ZUGFeRD, XRechnung); verification certificates | 1.0.0 | [site](https://einvoicewiz.com/mcp-server) |
 | **FacturLint - Factur-X 1.09.2 &amp; BR-FR-CTC E-Invoicing**<br>`com.facturlint/facturlint` | Stateless Factur-X 1.09.2, EN 16931 &amp; French BR-FR-CTC invoice validation and PDF/A-3b auto-repair. | 0.2.0 | [dépôt](https://github.com/facturlint/facturlint-python) · [site](https://facturlint.com) |
-| **FacturNorm EN 16931 E-Invoice Validator**<br>`com.facturnorm/en16931-mcp` | Validate EU EN 16931 e-invoices (XRechnung, ZUGFeRD, Factur-X, Peppol) and 100 Schematron rules. | 1.0.0 | [dépôt](https://github.com/eliovermeer/facturnorm-en16931-mcp) · [site](https://facturnorm.com/en/developers) |
+| **FacturNorm EN 16931 E-Invoice Engine**<br>`com.facturnorm/en16931-mcp` | EU EN 16931 validator &amp; ZUGFeRD/XRechnung/Factur-X compiler for ChatGPT, Claude &amp; Gemini. | 2.0.0 | [dépôt](https://github.com/eliovermeer/facturnorm-en16931-mcp) · [site](https://facturnorm.com/en/connect) |
 | **FacturX API**<br>`com.facturxapi/mcp` | Official MCP server for the FacturX API: dry run, Factur-X conversion, validation, rule lookup. | 0.1.2 | [dépôt](https://github.com/facturxapi/sdk) |
+| **HestaFlow**<br>`com.hestaflow/outils-bailleur` | Calculs pour bailleurs en France : loyer, quittance, charges, impôts, DPE. Sans compte. | 1.0.0 | [site](https://hestaflow.com/mcp) |
 | **InvoiceXML**<br>`com.invoicexml/invoicexml` | Create, validate, convert &amp; extract compliant e-invoices (UBL, Factur-X, ZUGFeRD, XRechnung) | 1.0.0 | [dépôt](https://github.com/InvoiceXML/invoicexml-mcp) · [site](https://www.invoicexml.com/mcp-server) |
 | **Kema Invoice**<br>`com.kema-studio/invoice` | Compliant invoicing for businesses established in France: create, issue and track invoices by AI. | 1.1.1 | [dépôt](https://github.com/Kema-Studio/kema-invoice-mcp) · [site](https://invoice.kema-studio.com) |
+| **Lyno**<br>`com.lyno-app/lyno` | Staffing, timesheets, invoicing and margins for French consulting firms (ESN). | 1.0.0 | [site](https://lyno-app.com/integrations) |
 | **Margeo**<br>`com.margeoapp/mcp` | Margeo gives an AI agent a French reseller's stock, sales, net margin and micro-enterprise tax. | 1.0.0 | [site](https://margeoapp.com) |
 | **Muteware e-invoice tools**<br>`com.muteware/e-invoice-tools` | Read and check e-invoices as XML: XRechnung, Peppol BIS, ZUGFeRD, Factur-X (UBL and CII). | 1.0.0 | [site](https://muteware.com/developers/mcp/#e-invoice) |
 | **NormAPI**<br>`com.normapi/mcp` | Validate, generate and read German, French and Peppol BIS e-invoices (XRechnung, ZUGFeRD, Factur-X). | 1.8.1 | [site](https://normapi.com/en/docs/mcp) |
@@ -255,6 +263,9 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **EU E-Invoice Pre-Flight Validator &amp; Parser MCP**<br>`com.packpasseu.einvoice/eu-einvoice-preflight` | EU e-invoice pre-flight validator, XML parser &amp; generator (XRechnung, Peppol, Factur-X, KSeF). | 0.2.0 | [site](https://einvoice.packpasseu.com) |
 | **Peppol Validator**<br>`com.peppolvalidator/mcp` | Validate Peppol UBL, XRechnung, CII and Factur-X/ZUGFeRD e-invoices against EN16931 rules. | 1.1.0 | [site](https://peppolvalidator.com/developers) |
 | **Normbeleg – EU e-invoices: XRechnung, ZUGFeRD, RO e-Factura**<br>`com.ppftec/normbeleg` | EU e-invoices: validate XRechnung, ZUGFeRD/Factur-X and RO e-Factura, convert data, national rules | 1.0.3 | [dépôt](https://github.com/PPFTEC/mcp-servers) · [site](https://normbeleg.ppftec.com/mcp-plans) |
+| **Radar E-Invoice Validator MCP: XRechnung, ZUGFeRD, Factur-X, UBL ($5 Pass)**<br>`com.radarbg/einvoice-validator` | XRechnung, ZUGFeRD, Factur-X &amp; UBL e-invoice validator + DATEV/JSON. $5 Pass or x402. | 1.1.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-einvoice) |
+| **Radar Factur-X &amp; ZUGFeRD E-Invoice Validator/Generator MCP**<br>`com.radarbg/factur-x` | Factur-X / ZUGFeRD / XRechnung e-invoice validator, reader &amp; generator. $5. | 1.1.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-factur-x) |
+| **Radar ZUGFeRD &amp; Factur-X E-Invoice Generator MCP (PDF/A-3)**<br>`com.radarbg/zugferd` | ZUGFeRD / Factur-X generator, validator &amp; reader (PDF/A-3 XML). $5 Pass or x402. | 1.1.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-zugferd) |
 | **Sorgera E-Invoicing Compliance MCP**<br>`com.sorgera.services/einvoicing-mcp` | Validate Peppol BIS, 7 PINT, ZUGFeRD, Factur-X &amp; KSeF FA(3) invoices and render Hybrid PDF/A-3B. | 1.3.0 | [site](https://services.sorgera.com/docs/agents) |
 | `com.tally-stick/tallystick` | Read, validate and write e-invoices on your own machine. XRechnung, ZUGFeRD, Factur-X, UBL, CII. | 1.0.2 | [dépôt](https://github.com/nugrohosetiaji91-png/tallystick-mcp) · [site](https://tally-stick.com/mcp) |
 | **VoxFactura**<br>`com.voxfactura/voxfactura` | Quotes, invoices, French e-invoicing, website and bookings for French freelancers. | 1.0.0 | [site](https://www.voxfactura.com/assistants-ia) |
@@ -268,6 +279,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | `dev.invoicehub/invoicehub` | Validate, generate &amp; convert EU e-invoices (UBL, CII, XRechnung, Factur-X) — EN 16931 pre-validated. | 1.3.0 | [dépôt](https://github.com/einvoice-dev1/einvoice) · [site](https://invoicehub.dev) |
 | **Invowerk**<br>`dev.invowerk/xrechnung-e-invoice-validator` | E-invoice checker for ZUGFeRD, Factur-X, XRechnung and Peppol BIS. Web tool, API and MCP. | 1.0.3 | [dépôt](https://github.com/invowerk-dev/invowerk) · [site](https://invowerk.dev/en/) |
 | **Tallio**<br>`dev.tallio/tallio` | Issue e-invoices through the merchant's own e-invoicing provider, from one API (Greece, France). | 0.1.0 | [site](https://tallio.dev/docs/mcp) |
+| **InvoMCP**<br>`eu.invomcp/validator` | Zero-retention EU e-invoice validator for XRechnung 3.0.2, Peppol BIS 3.0 and ZUGFeRD / Factur-X. | 0.1.0 | [site](https://invomcp.eu) |
 | **Fiscalité française ouverte, par BENSAID Avocats**<br>`fr.bensaid-avocats/fiscalite` | Official French tax texts, dated and sourced: 237 treaty instruments by article, BOFiP, CGI, LPF. | 1.0.0 | [site](https://outils.bensaid-avocats.fr/mcp) |
 | **erzog**<br>`fr.erzog/erzog` | French CRM &amp; invoicing: customers, quotes, invoices, agenda; notes, tasks, draft quotes/invoices. | 1.0.0 | [site](https://www.erzog.fr/en/developers/api/) |
 | **Fint**<br>`fr.fint/comptabilite` | French business accounting: transactions, invoices, receipts, VAT and ledger, with OAuth. | 1.0.1 | [site](https://fint.fr) |
@@ -276,13 +288,16 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Omexis Invoice**<br>`fr.omexis/invoice` | French invoicing: quotes, Factur-X e-invoices, credit notes, payment reminders, accounting. | 1.2.89 | [site](https://invoice.omexis.fr/assistant-ia) |
 | **PocketPlanner**<br>`fr.pocketplanner/pocketplanner` | Let your AI assistant read and fill your finances: budget, statements, payslips, taxes (French). | 1.0.0 | [site](https://pocketplanner.fr) |
 | **Vérifier ma facture (Factur-X)**<br>`fr.verifier-ma-facture/validateur` | Conformité Factur-X : 21 critères PDF/A-3, XML CII EN 16931 et BR-FR. Analyse locale, gratuite. | 1.0.0 | [site](https://verifier-ma-facture.fr) |
+| **AZ Labs EU E-Invoice API**<br>`io.github.AZLabsAI/einvoice` | Validate, convert and extract EN 16931, Peppol BIS 3.0, CII, Factur-X and XRechnung invoices. | 1.0.0 | [site](https://azlabs.ai/einvoice?utm_source=mcp-registry&utm_medium=directory) |
 | `io.github.CedricKouma/facturx-toolkit` | Validate, extract, repair and generate French Factur-X / EN16931 invoices via AgentForge API | 0.1.0 |  |
 | `io.github.CloudCorpRecords/invoiceproof` | Validate, parse, fix and render EU e-invoices: XRechnung, ZUGFeRD, Factur-X, Peppol, KSeF. | 0.1.0 | [dépôt](https://github.com/CloudCorpRecords/invoiceproof) |
 | **LayerOne (DocX + Sign)**<br>`io.github.GOLayerone/layerone` | MCP server for LayerOne DocX (documents &amp; Factur-X) and Sign (e-signature) APIs. | 1.0.0 | [dépôt](https://github.com/GOLayerone/layerone-mcp) · [site](https://dev.layerone.fr) |
 | **EU E-Invoice XML Generator (Peppol, XRechnung, Factur-X)**<br>`io.github.Geornaden/peppol-xrechnung-facturx-einvoice-mcp` | Free 2-line preview + EN 16931 Peppol BIS 3.0 UBL, XRechnung 3.0 &amp; Factur-X CII XML MCP | 1.2.0 | [dépôt](https://github.com/Geornaden/finops-studio) · [site](https://geornaden.github.io/finops-studio/eu-einvoice-xml-generator.html) |
+| **French Communes**<br>`io.github.Hug0x0/mcp-commune-france` | Compare French communes: home prices, rents, taxes, schools, doctors, crime, stations and risks. | 0.2.0 | [dépôt](https://github.com/Hug0x0/mcp-commune-france) |
 | **Factur-X: Generate &amp; Validate E-Invoices**<br>`io.github.LeBorgneAntoine/facturx` | Validate Factur-X, CII &amp; UBL e-invoices free, no key. Generate compliant invoices from JSON. | 0.1.23 | [site](https://facturx.orvel.dev/docs/mcp/) |
 | `io.github.OlivierLAVAUD/mcp-immo` | French real-estate intelligence from official open data: DVF, valuations, rents, tax, DPE, risks. | 1.12.0 | [dépôt](https://github.com/OlivierLAVAUD/mcp-immo-olv) |
 | **XRechnung &amp; ZUGFeRD validator (e-Rechnung Inbox)**<br>`io.github.Ozycore/xrechnung-mcp` | Validate and parse German e-invoices (XRechnung, ZUGFeRD, Factur-X). Offline via npx or hosted. | 0.1.3 | [dépôt](https://github.com/Ozycore/xrechnung-mcp) · [site](https://www.e-rechnung-inbox.de) |
+| **invoice-kit**<br>`io.github.PDFCog/invoice-kit` | Check, write and read Factur-X, ZUGFeRD and XRechnung e-invoices locally. No API key, no Java. | 0.2.2 | [dépôt](https://github.com/PDFCog/invoice-kit) · [site](https://github.com/PDFCog/invoice-kit#use-it-from-an-ai-agent) |
 | **Radar E-Invoice Validator MCP: XRechnung, ZUGFeRD, Factur-X, UBL ($5 Pass)**<br>`io.github.Radarbg/einvoice-validator` | XRechnung, ZUGFeRD, Factur-X &amp; UBL e-invoice validator + DATEV/JSON. $5 Pass or x402. | 1.0.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-einvoice) |
 | **Radar Factur-X &amp; ZUGFeRD E-Invoice Validator/Generator MCP**<br>`io.github.Radarbg/factur-x` | Factur-X / ZUGFeRD / XRechnung e-invoice validator, reader &amp; generator. $5. | 1.0.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-factur-x) |
 | **Radar ZUGFeRD &amp; Factur-X E-Invoice Generator MCP (PDF/A-3)**<br>`io.github.Radarbg/zugferd` | ZUGFeRD / Factur-X generator, validator &amp; reader (PDF/A-3 XML). $5 Pass or x402. | 1.0.0 | [dépôt](https://github.com/Radarbg/radar-mcp-server) · [site](https://radarbg.com/micropay?ref=mcpregistry-zugferd) |
@@ -291,7 +306,9 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Facture Électronique France**<br>`io.github.cmendezs/mcp-facture-electronique-fr` | MCP server for French e-invoicing (XP Z12-013). Manages invoices, validation and compliance. | 0.9.2 | [dépôt](https://github.com/cmendezs/mcp-facture-electronique-fr) |
 | **Codixio API E-Invoice**<br>`io.github.codixio/codixio-api-einvoice` | Validate XRechnung, ZUGFeRD and Factur-X with the KoSIT validator and create valid e-invoices. | 1.0.1 | [site](https://api.codixio.com/en/services/e-invoice?utm_source=mcp-registry&utm_medium=directory) |
 | **FacturRail**<br>`io.github.coobeet/facturrail` | Validate EU EN 16931 XML e-invoices (ZUGFeRD, Factur-X, XRechnung) and German mandate deadlines. | 1.0.0 | [site](https://facturrail.zybric.com) |
+| **EInvoiceLint MCP Server**<br>`io.github.einvoicelint/mcp` | Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X, Peppol BIS 3, SPFE) via KoSIT + Mustang. | 0.1.1 | [dépôt](https://github.com/einvoicelint/mcp) · [site](https://einvoicelint.com/mcp) |
 | **Eleata e-Invoice Validator**<br>`io.github.hernaninverso/eleata-einvoice-mcp` | Validate EU e-invoices (Peppol, XRechnung, Factur-X, UBL, CII) and explain error codes. | 0.1.1 | [dépôt](https://github.com/hernaninverso/eleata-einvoice-mcp) |
+| **FacturFlow — EU EN 16931 E-Invoice &amp; DATEV Validator**<br>`io.github.iix-ai/facturflow` | Validate German ZUGFeRD 2.3 / XRechnung 3.0 &amp; French Factur-X invoices and extract DATEV EXTF. | 1.2.2 | [dépôt](https://github.com/iix-ai/facturflow-einvoice-sdk) · [site](https://einvoice.ii-x.com) |
 | **ContextAPI EN 16931 E-Invoice (Peppol BIS / XRechnung / Factur-X) Pre-Flight API**<br>`io.github.javier-design117/contextapi-einvoice` | Deterministic EN 16931 UBL 2.1 &amp; CII XML validator for Peppol BIS 3.0, XRechnung, and Factur-X... | 1.0.0 | [dépôt](https://github.com/javier-design117/api-service-projects) · [site](https://contextapi.dev/products/einvoice/) |
 | `io.github.jmshinhwa/france-einvoice-reception-lint` | 12 checks for the French mandatory mentions a PDP rejects, on Factur-X, UBL and CII invoices | 1.0.5 | [dépôt](https://github.com/jmshinhwa/readystack-themes) |
 | **PriceGate Global Compliance, DATEV &amp; DevSecOps Edge MCP**<br>`io.github.leijiexuray-art/pricegate-tools` | Zero-auth remote MCP: US tariffs, DATEV/KSeF/ZATCA/Factur-X/FatturaPA/VeriFactu, PG &amp; RLS. | 1.3.0 | [dépôt](https://github.com/leijiexuray-art/pricegate-tools) · [site](https://pricegate-tools.leijiexuray.workers.dev) |
@@ -299,10 +316,11 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **ClearInvoice EU — EN 16931, XRechnung, Factur-X &amp; Peppol Compiler**<br>`io.github.nsangwan/clearinvoice-eu` | KoSIT-verified XRechnung, veraPDF-valid Factur-X PDF/A-3b and 6 native vendor mappers. | 1.0.3 | [dépôt](https://github.com/nsangwan/clearinvoice-eu) · [site](https://clearinvoice.pistacks.com) |
 | **PDFik**<br>`io.github.pdfik/pdfik-mcp` | URL/HTML/Markdown to PDF, screenshots and Factur-X e-invoices via the PDFik API. | 0.1.0 | [dépôt](https://github.com/pdfik/pdfik-mcp) · [site](https://docs.pdfik.net/integrations/mcp) |
 | **InvoiceIn**<br>`io.github.peculiar-systems/invoicein` | XRechnung, Factur-X, Peppol, PINT AE, FatturaPA, KSeF → JSON + fix hints. Hosted; MIT=examples only | 0.1.3 | [dépôt](https://github.com/peculiar-systems/invoicein-examples) · [site](https://invoicein.peculiar.systems) |
-| **CalcPronto: exact calculators (tax, payroll, loans, VAT, EU261)**<br>`io.github.remidb1910-max/calcpronto` | 34 exact calculators: French and EU payroll and tax, loans, VAT, Schengen, EU261, crew duty limits. | 0.1.0 | [dépôt](https://github.com/remidb1910-max/aviation-mcp) · [site](https://calcpronto.com/en/ai/) |
-| **European &amp; German E-Invoicing Service**<br>`io.github.simon-ai-labs/invoice-service-api` | Validate, read, generate, convert and render XRechnung, ZUGFeRD/Factur-X and Peppol e-invoices. | 1.0.2 | [dépôt](https://github.com/simon-ai-labs/invoice-service-api) · [site](https://www.simon-ai-enterprise.de/labs.html) |
+| **PDFCog**<br>`io.github.ricksr/pdfcog` | PDF and e-invoice tools: invoice to JSON, Factur-X/XRechnung, convert, merge, compress, OCR, forms. | 1.0.1 | [site](https://pdfcog.com/docs/mcp/) |
+| **European &amp; German E-Invoicing Service**<br>`io.github.simon-ai-labs/invoice-service-api` | Validate, read, generate, convert and render XRechnung, ZUGFeRD/Factur-X and Peppol e-invoices. | 1.0.3 | [dépôt](https://github.com/simon-ai-labs/mcp-servers) · [site](https://www.simon-ai-enterprise.de/labs.html) |
 | **pdf-to-einvoice**<br>`io.github.smart-byte/pdf-to-einvoice` | Invoice PDF to EN 16931 e-invoice (ZUGFeRD / Factur-X), or invoice data to XRechnung. Runs locally. | 0.4.0 | [dépôt](https://github.com/smart-byte/pdf-to-einvoice) · [site](https://pdf-to-einvoice.app/) |
 | **MaCalculatriceEnLigne**<br>`io.github.tresor4k/macalc-mcp` | Calculs fiscaux et sociaux français datés : impôt sur le revenu 2026, SMIC, ARE, succession, TVA. | 0.5.0 | [dépôt](https://github.com/tresor4k/macalc-mcp) · [site](https://macalculatriceenligne.com/mcp/) |
+| **E-invoice**<br>`io.github.union-mate/einvoice` | Make, check and read European e-invoices: XRechnung, ZUGFeRD, Factur-X and EN 16931. | 1.0.0 | [site](https://einvoice.paidapi.dev/docs/) |
 | **EU e-Invoice Validator**<br>`io.github.velagridlabs/eu-einvoice-mcp` | Validate EU e-invoices: EN 16931, XRechnung, ZUGFeRD, Factur-X, KSeF FA(2)/(3), Facturae, Veri\*factu | 1.0.1 | [dépôt](https://github.com/velagridlabs/eu-einvoice-mcp) · [site](https://einvoice.velagridlabs.com) |
 | **FEC Checker (French accounting file pre-audit)**<br>`io.github.vincenz-cdf/fec-lint` | Validate French FEC accounting files and flag audit risks before a tax audit. | 0.1.2 | [dépôt](https://github.com/vincenz-cdf/fec-lint) · [site](https://apify.com/highfiddle/fec-checker) |
 | **XRechnung Validator**<br>`io.github.wenboteng/xrechnung-validator` | Validate XRechnung XML and ZUGFeRD / Factur-X PDFs with the free checkxrechnung.com API. | 0.3.0 | [dépôt](https://github.com/wenboteng/xrechnung-validator) · [site](https://checkxrechnung.com) |
@@ -311,40 +329,44 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **EU/FR 2026 B2B Compliance &amp; Factur-X EN 16931 MCP**<br>`tech.bltech/eu-b2b-compliance-api` | EU/FR/BE/DE 2026 B2B KYB, Factur-X PDF/A-3, live Peppol lookup &amp; SEPA pain.001 API (31 VAT, VIES) | 2.28.0 | [dépôt](https://github.com/usernamap/eu-b2b-compliance-mcp) · [site](https://compliance.bltech.tech/) |
 | **French FEC Validator**<br>`tools.agos/fec-validator` | Validate French Fichier des Ecritures Comptables (FEC) exports before a tax audit. | 1.0.0 | [site](https://api.agos.tools/tools/fr-fec-tax-audit-validator) |
 
-### Transport et mobilité (12)
+### Transport et mobilité (13)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
 | **Andiamo**<br>`app.getandiamo/andiamo` | Plan door-to-door trips across French trains, buses, transit and flights. | 0.3.0 | [dépôt](https://github.com/NicoLeblanc/andiamo) · [site](https://getandiamo.app) |
-| **France Logistics (buy Mondial Relay + more labels + tracking via Shippo)**<br>`app.wishpool/france-logistics-mcp` | France shipping labels for AI agents: buy Mondial Relay and more, track and refund via Shippo. | 0.1.0 | [dépôt](https://github.com/junter1989k-ai/france-logistics-mcp) |
 | **AutosXchange Automotive &amp; Motorcycle Marketplace MCP**<br>`com.autos-xchange/autosxchange-mcp` | Live US, UK &amp; France cars &amp; bikes, VIN price history, OTD quotes &amp; local dealer AI agents. | 1.4.0 | [site](https://autos-xchange.com/developers) |
 | **EuroScrape: Travel and prices**<br>`com.euroscrape/travel-prices` | Hotel prices, flights and French fuel prices for given places and dates. | 1.0.0 | [dépôt](https://github.com/EuroScrape-eu/apify-data) · [site](https://euroscrape.com/guides/euroscrape-mcp-claude-chatgpt-cursor) |
 | **Fulfiller — print catalogue &amp; quotes**<br>`com.fulfiller/agentic-commerce-api` | Print catalogue and live quotes from Fulfiller, a French online printer shipping across the EU. | 0.1.3 | [site](https://www.fulfiller.com/mcp.html) |
-| **Aucadastre**<br>`fr.aucadastre/aucadastre` | A French address: what you may build (zone, height, footprint), parcel, risks, permits, sales. | 0.1.1 | [site](https://aucadastre.fr/api) |
+| **Grand Paris Transport**<br>`com.grandparistransport.www/chauffeur` | Firm prices and booking links for Mercedes private chauffeur rides in Paris, France and Europe. | 1.0.0 | [site](https://www.grandparistransport.com/en/ai-assistant-mcp.html) |
+| **Aucadastre**<br>`fr.aucadastre/aucadastre` | A French address: what you may build (zone, height, footprint), parcel, risks, permits, prices. | 0.1.2 | [site](https://aucadastre.fr/api) |
 | **Fiche parcelle France (Sievara)**<br>`fr.sievara/fiche-parcelle` | French land parcel report: PLU zoning, easements, risks, DVF land prices. Open data only. | 0.2.0 | [site](https://apify.com/sievara/fiche-faisabilite-parcelle) |
 | **SYMONE motorcycle transport**<br>`fr.symone/symone-moto` | Motorcycle transport in France: search trips, request quotes, prepare bookings the customer pays. | 1.4.0 | [site](https://symone.fr/developers) |
+| **French Transport Data**<br>`io.github.Hug0x0/mcp-french-transport-data` | French public transport: stops near an address, planned departures and GTFS datasets. | 0.2.0 | [dépôt](https://github.com/Hug0x0/mcp-french-transport-data) |
 | **SNCF trains**<br>`io.github.Keized/sncf-mcp` | SNCF train schedules, realtime delays and disruptions (TER, TGV, Intercités). | 0.2.0 | [dépôt](https://github.com/Keized/sncf-mcp) |
 | **GBFS France**<br>`io.github.Timi-Duban/gbfs-france` | Live bike-share availability in France: docked networks, nearby stations, bikes and docks. | 0.2.0 | [dépôt](https://github.com/Timi-Duban/gbfs-france) |
 | **Data Sncf**<br>`io.github.pipeworx-io/data-sncf` | SNCF Open Data (ressources.data.sncf.com) — OpenDataSoft MCP. | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-data-sncf) · [site](https://pipeworx.io/packs/data-sncf) |
 | **Parcellaire — cadastre, DVF &amp; DPE**<br>`re.parcellai/parcellaire` | French real estate data: cadastre, DVF sales, DPE, energy audits, price estimates, parcel context | 1.3.0 | [site](https://parcellai.re/mcp) |
 
-### Géographie et territoire (19)
+### Géographie et territoire (22)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
-| **France Payments (Stripe — Cartes Bancaires)**<br>`app.wishpool/france-payments-mcp` | France payments for AI agents — Cartes Bancaires via Stripe. Never holds funds. | 0.1.0 | [dépôt](https://github.com/junter1989k-ai/france-payments-mcp) |
+| **Blablacapsule, l'archive de Blablaland**<br>`com.blablacapsule/archive` | Histoire, skins, maps, news et forum de Blablaland, le jeu de tchat 2D français (2004-2017). | 1.0.0 | [site](https://blablacapsule.com/) |
 | **Callejear France**<br>`com.callejear/france` | French street catalogue: IRIS amenities, stop places, DPE samples, commune risk families. | 2.0.0 | [site](https://callejear.fr/mcp/) |
 | **France Map MCP Server**<br>`com.mr-bridge/france-map-mcp-server` | French cadastre, PLU zoning and administrative boundaries from APICarto for AI assistants. | 1.0.0 | [site](https://mr-bridge.com/solutions/france-map-mcp-server) |
 | **AddressImmo**<br>`fr.addressimmo/immobilier` | Comparez un prix immobilier aux ventes DVF, vérifiez un DPE et consultez le cadastre en France. | 1.0.0 | [site](https://addressimmo.fr/assistants) |
-| **France CatNat Natural Disaster Claim Deadline Sentinel**<br>`fr.amacunia/france-catnat-natural-disaster-claim-deadline` | Is a French commune under a CatNat natural-disaster decree, and until when can claims be filed? | 0.6.1 | [site](https://catnat.amacunia.fr/) |
+| **France CatNat Natural Disaster Claim Deadline Sentinel**<br>`fr.amacunia/france-catnat-natural-disaster-claim-deadline` | Is a French commune under a CatNat natural-disaster decree, and until when can claims be filed? | 0.6.6 | [dépôt](https://github.com/Amacunia/sentinelle-catnat-mcp) · [site](https://catnat.amacunia.fr/) |
 | **Chaque Euro**<br>`fr.chaqueeuro/mcp` | Argent public français avec sources : budget de l'État, communes, marchés publics, élus. | 1.0.0 | [dépôt](https://github.com/ArthurVerrez/chaque-euro) · [site](https://chaqueeuro.fr/ia) |
 | **LexIA Pro : foncier, urbanisme et immobilier (EDIVIA)**<br>`fr.edivia/lexia-pro` | Cadastre, PLU, DVF, DPE, risques et marché immobilier français dans votre IA, sources officielles. | 2.48.17 | [site](https://edivia.fr/lexia-pro) |
 | **Info Scolarité**<br>`fr.info-scolarite/etablissements` | Écoles, collèges et lycées de France : fiche, recherche et collège de secteur d'une adresse. | 1.0.0 | [site](https://info-scolarite.fr/mcp) |
 | **La Grande Carte**<br>`fr.lagrandecarte/mcp` | French open data: communes, parcels, risks, property sales, water, crime, planning. | 1.0.0 | [site](https://lagrandecarte.fr/api-doc#mcp) |
 | **Mitoyens, pesticides près de chez vous**<br>`fr.mitoyens/pesticides` | Pesticides par commune en France : eau du robinet, écoles près des champs, achats, carte. | 2.0.0 | [site](https://mitoyens.fr/donnees-api) |
+| **ParcelX Lidar : terrain d'une parcelle en 3D (LiDAR HD IGN)**<br>`fr.parcelx/lidar` | Parcelle cadastrale française en 3D (LiDAR HD IGN) : relief, bâti, arbres, terrassement, soleil. | 1.1.0 | [site](https://parcelx.fr/agents) |
 | **Relevé de Compte**<br>`fr.relevedecompte/comparatifs` | Comparatifs bancaires en France : livrets, crédits, assurance de prêt, assurance-vie, PER, cartes. | 1.0.0 | [site](https://relevedecompte.fr/) |
 | **Seal Open Data**<br>`fr.sealopendata/open-data` | French public open data (data.gouv.fr) cross-referenced by commune, EPCI and department. | 1.0.0 | [dépôt](https://github.com/ariacom/Seal-Report) · [site](https://sealopendata.fr/) |
 | **cherchertrouver.immo**<br>`immo.cherchertrouver/immobilier` | Annonces immobilières de France dédoublonnées, ventes notariées, données des communes, calculateurs | 1.0.0 | [site](https://cherchertrouver.immo/connecteur-ia) |
+| **French Local Risks**<br>`io.github.Hug0x0/mcp-local-risk-france` | French local risks: radon, seismic zoning, commune briefs and Georisques sources. | 0.1.1 | [dépôt](https://github.com/Hug0x0/mcp-local-risk-france) |
+| **French Overseas Territories**<br>`io.github.Hug0x0/mcp-outremer` | French overseas territories: communes, comparisons and public datasets. | 0.1.1 | [dépôt](https://github.com/Hug0x0/mcp-outremer) |
 | **French Commune Statistics, Finances and Fuel Prices (via Apify MCP)**<br>`io.github.adminglobalcostdata/france-local-statistics` | French communes: population stats, local finances, fuel prices, vehicle registrations, holidays. | 1.0.2 | [dépôt](https://github.com/adminglobalcostdata/open-data-apis) · [site](https://adminglobalcostdata.github.io/) |
 | **Ban Fr**<br>`io.github.pipeworx-io/ban-fr` | Base Adresse Nationale (BAN) MCP — France's official keyless geocoding API… | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-ban-fr) · [site](https://pipeworx.io/packs/ban-fr) |
 | **INSEE commune code shape, value discarded**<br>`io.github.sadri-dridi/fr-insee` | INSEE commune code shape, value discarded | 1.0.0 | [dépôt](https://github.com/sadri-dridi/named-mcp-utilities) |
@@ -352,20 +374,23 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **France BAN National Address Geocoder MCP**<br>`io.github.theluckystrike/france-ban-address-geocoder-mcp` | French Base Adresse Nationale (BAN) geocoding, reverse geocoding, validation, and INSEE codes. | 1.0.1 | [dépôt](https://github.com/theluckystrike/france-ban-address-geocoder-mcp) · [site](https://www.mcpstamp.com/free-servers/france-ban-address-geocoder-mcp/) |
 | **André — Analyse électorale française**<br>`vote.andre/elections` | Résultats des élections françaises 1999-2026 par bureau de vote, socio-démo INSEE et cartes. | 1.28.1 | [dépôt](https://github.com/joelgombin/andre-mcp) · [site](https://andre.vote) |
 
-### Données publiques (18)
+### Données publiques (21)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
 | **Immo API — DVF immobilier France**<br>`app.immoapi/immoapi` | Données immobilières DVF France : transactions, comparables GPS et statistiques de marché. | 1.0.0 | [site](https://immoapi.app) |
 | **RhinoBid Tender Workspace MCP**<br>`com.rhinotenders/rhinobid-mcp` | MCP server for RhinoBid tender workspace: bids, vault, BOAMP/TED, INSEE, DUME XML &amp; 25 connectors. | 2.1.0 | [dépôt](https://github.com/Meridtechnology/rhinobid-connect) · [site](https://bid.rhinotenders.com/integrations) |
 | **BOFiP — Doctrine fiscale française**<br>`dev.bofip/bofip` | Doctrine fiscale française (BOFiP) : recherche, veille et graphe doctrinal. Etalab 2.0. | 1.0.0 | [dépôt](https://github.com/alexandreCyber/bofip) · [site](https://bofip.dev/mcp) |
-| **ExploDev CRM**<br>`dev.explodev/crm` | Free B2B CRM (62 MCP tools): Data.gouv sourcing, enrichment, email &amp; WhatsApp campaigns. | 1.0.0 | [site](https://explodev.dev) |
+| **ExploDev CRM**<br>`dev.explodev/crm` | Sovereign B2B CRM (88 tools, MCP 2.0 / 2026-07-28): Data.gouv, Resend/SMTP/WhatsApp &amp; UIA/MIE. | 2.0.0 | [site](https://explodev.dev) |
 | **Check &amp; Vote: French and EU parliaments**<br>`eu.checkandvote/open-data` | French and European parliament open data: bills, amendments, roll-call votes, MPs, decrees. | 1.0.0 | [site](https://www.checkandvote.eu/connect-ai.html) |
 | **LyBox**<br>`fr.lybox/lybox` | Investissement locatif en France : annonces, rendement, cash-flow, données INSEE et marché par ville | 1.0.0 | [site](https://www.lybox.fr) |
+| **data.gouv.fr**<br>`io.github.Hug0x0/mcp-data-gouv-fr` | Search, inspect and preview French public datasets on data.gouv.fr. | 0.1.1 | [dépôt](https://github.com/Hug0x0/mcp-data-gouv-fr) |
+| **French Energy Open Data**<br>`io.github.Hug0x0/mcp-french-energy-open-data` | French energy data: live electricity mix (eco2mix), ODRE catalog and open datasets. | 0.1.1 | [dépôt](https://github.com/Hug0x0/mcp-french-energy-open-data) |
 | `io.github.benliberte/immo` | InvestScore immobilier France (DPE, DVF, risques, INSEE), payé à la requête en USDC via x402. | 0.1.2 | [dépôt](https://github.com/bdatax-x/dpe-x402) |
 | `io.github.lacausecrypto/mcp-new-caledonia` | MCP server for New Caledonia open data (data.gouv.nc) | 1.0.2 | [dépôt](https://github.com/lacausecrypto/mcp-new-caledonia) |
 | `io.github.mrfentmen/data-gouv-fr-mcp` | data.gouv.fr: search French open datasets with producers and update dates - keyless. | 1.0.0 | [dépôt](https://github.com/mrfentmen/awesome-servers) |
 | `io.github.mrfentmen/data-gouv-mcp` | French open data from data.gouv.fr. No key required. | 1.0.1 | [dépôt](https://github.com/mrfentmen/data-gouv-mcp) |
+| **Comparateur Syndic**<br>`io.github.mutuali26/comparateur-syndic` | Find the property manager (syndic) of a French condominium and nearby managers, from open data. | 1.0.0 |  |
 | **Agent Signals — Public Tender Search**<br>`io.github.neat-cyber/agent-signals` | Search sourced French public procurement notices from official BOAMP open data. | 0.1.0 |  |
 | **Data Economie Fr**<br>`io.github.pipeworx-io/data-economie-fr` | France Economy &amp; Finance Open Data (data.economie.gouv.fr) — OpenDataSoft MCP. | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-data-economie-fr) · [site](https://pipeworx.io/packs/data-economie-fr) |
 | **Data Iledefrance**<br>`io.github.pipeworx-io/data-iledefrance` | Île-de-France Open Data (data.iledefrance.fr) — OpenDataSoft MCP. | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-data-iledefrance) · [site](https://pipeworx.io/packs/data-iledefrance) |
@@ -375,16 +400,17 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **France Ministry of Economy &amp; Finance Open Data MCP**<br>`io.github.theluckystrike/france-economie-open-data-mcp` | France Ministry of Economy Open Data API for procurement, fiscal catalogs, facets, and records. | 1.0.1 | [dépôt](https://github.com/theluckystrike/france-economie-open-data-mcp) · [site](https://www.mcpstamp.com/free-servers/france-economie-open-data-mcp/) |
 | **Créavores AEO Audit**<br>`io.github.tresor4k/creavores-aeo-mcp` | AEO audit of any URL + French open data: website prices, public tenders, editorial calendar. | 1.1.0 | [dépôt](https://github.com/tresor4k/creavores-aeo-mcp) · [site](https://lescreavores.fr) |
 
-### Commerce et paiement (72)
+### Commerce et paiement (81)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
+| **Palmio: French public procurement (marchés publics)**<br>`ai.palmio/marches-publics` | French public tenders: BOAMP notices, contract winners and expiry (DECP), price indices, CPV codes | 1.0.0 | [site](https://palmio.ai/connecteur-ia-marches-publics.html) |
 | **Nana**<br>`app.eezly/nana` | Real shelf prices, deals and grocery carts at major chains in the US, Canada, the UK and France. | 3.0.2 | [dépôt](https://github.com/eezly-group/nana-mcp) · [site](https://eezly.com/grocery-mcp) |
 | **MORYA**<br>`app.morya/morya` | French real-estate intelligence: prices, rents, listings, yield, rental management. | 1.0.0 | [site](https://morya.app) |
+| **The Coffee G.O.A.T \| Swiss coffee catalogue**<br>`ch.thecoffeegoat/catalog` | Compare Swiss coffee, tasting notes, caffeine, CHF prices and stock in German, French or English. | 1.0.1 | [site](https://thecoffeegoat.ch/) |
 | **Kash.click for shoppers in France**<br>`click.kash/kash-buyer` | Browse public shops in France. Pilot OAuth adds personal orders and carts. Pay on the shop site. | 1.4.1 | [dépôt](https://github.com/paracetamol951/caisse-enregistreuse-mcp-server) · [site](https://kash.click/cash-register-software/mcp_buyer/) |
 | **Angling Lines**<br>`com.anglinglines/angling-lines` | Carp fishing lakes in France: search venues, check availability, get week prices, book. | 0.1.0 | [site](https://www.anglinglines.com) |
 | **Catalogue APP24, formations d'échecs en français**<br>`com.apprendre-les-echecs-24h/catalogue-echecs-fr` | 94 formations d'échecs en français, prix à jour, conseil d'entraîneur. French chess courses. | 1.0.1 | [site](https://boutique.apprendre-les-echecs-24h.com/) |
-| **Bazaveo**<br>`com.bazaveo/bazaveo` | Gift ideas and products selling in France: summarised reviews, flaws, no prices. In French. | 1.3.0 | [site](https://bazaveo.com/) |
 | **B.R.M Chronographes - Watch Configurator**<br>`com.brm-chronographes/configurator` | Configure, price, render and order a made-to-order B.R.M watch (French manufacture). No auth. | 1.0.0 | [site](https://brm-chronographes.com/en/ai-assistants.html) |
 | **CasaPrivat**<br>`com.casaprivat/casaprivat` | Homes for sale in Spain and France from owners and agencies, plus French price ranges from DVF data. | 1.0.1 | [site](https://casaprivat.com) |
 | **Chateaupedia**<br>`com.chateaupedia/chateaux` | Search 10,500 French castles and read verified entries: hours, prices, accessibility. | 1.0.0 | [site](https://chateaupedia.com) |
@@ -403,10 +429,12 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **C'est pas Versailles ici !**<br>`com.stationsetrecharge/cestpasversailles` | French electricity prices, Tempo days, EcoWatt grid signal and appliance planning. | 1.0.0 |  |
 | **Stations&amp;Recharge**<br>`com.stationsetrecharge/fuelsmart` | Fuel prices and EV charging stations in France, with route stops and local comparisons. | 1.0.0 |  |
 | **Stayflex Hotel**<br>`com.stayflexhotel/day-use-hotels` | Day-use hotel rooms in France, starting at Paris-CDG: live availability, exact prices, booking link. | 1.1.0 | [site](https://stayflexhotel.com/en/assistants) |
+| **Symbio3D - 3D printing quotes and orders**<br>`com.symbio3d/impression-3d` | Exact 3D printing prices from your file, then a ready-to-order cart link. French service. | 1.0.1 | [site](https://www.symbio3d.com/en/ai-assistant) |
+| **The Daily Cron**<br>`com.thedailycron/news` | French crypto and tech news: daily brief, article search, full articles with sources, crypto prices. | 1.0.0 | [site](https://thedailycron.com/en/mcp/) |
 | **Touslesprix**<br>`com.touslesprix/comparateur` | French price comparison: search products, compare offers, price history and price drops. | 1.0.0 | [site](https://www.touslesprix.com/ia) |
 | **UnEmplacement.com**<br>`com.unemplacement/annonces` | Commercial real estate in France: shops, offices, warehouses, businesses for sale, market prices | 1.0.0 | [site](https://unemplacement.com/assistants-ia) |
 | **Washlib**<br>`com.washlib/washlib` | Find car washes in France, check live slots, get exact prices and start a booking. | 1.1.0 | [dépôt](https://github.com/J1034567/washlib) · [site](https://washlib.com) |
-| **Budgetic Tools**<br>`eu.budgetic.tools/budgetic-tools` | French gross and net pay, employer costs, hiring budgets and Syntec price adjustments. No login. | 1.0.0 | [site](https://dntrs55048xak.cloudfront.net/agents/) |
+| **Budgetic Tools**<br>`eu.budgetic.tools/budgetic-tools` | French gross and net pay, employer costs, hiring budgets and Syntec price adjustments. No login. | 1.0.1 | [site](https://budgetic.eu/ressources/) |
 | **Software Prices France**<br>`eu.jaikin/software-prices-france` | Read-only French software project prices: public contracts (DECP) and verified private figures. | 0.2.2 | [dépôt](https://github.com/Jaikin-SASU/claude-plugin-software-buyer) · [site](https://www.jaikin.eu/) |
 | **abiu**<br>`fr.abiu/abiu` | ERP for French food wholesalers: catalogue, stock by lot, orders, prices and invoices. | 0.132.4 | [site](https://abiu.fr/assistants-ia.html) |
 | **BocaRoss**<br>`fr.bocaross/annuaire` | Garages, carrossiers, contrôle technique, pare-brise et lavage auto en France : fiches et prix. | 1.0.0 | [site](https://bocaross.fr) |
@@ -416,10 +444,12 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Chaletiste**<br>`fr.chaletiste/chaletiste` | Compare French wooden kit cabins: prices, sizes, assembly time, delivery, budget and permits. | 1.0.0 | [site](https://chaletiste.fr/developpeurs/) |
 | **Château du Bû**<br>`fr.chateaudubu/chateau-du-bu` | Read-only hotel server: room availability and prices, hotel facts, public events. Normandy, France. | 1.1.0 | [site](https://chateaudubu.fr/en/) |
 | **ClimDevis**<br>`fr.climdevis/devis-climatisation` | Prix d’une clim réversible en France et devis gratuits d’installateurs RGE. | 1.0.1 | [site](https://climdevis.fr/) |
-| **Comparr**<br>`fr.comparr/comparr` | Compare prices across French merchants, with recorded price history and verified price drops. | 1.1.0 | [site](https://www.comparr.fr) |
+| **Comparr**<br>`fr.comparr/comparr` | Compare prices across French merchants, with recorded price history and verified price drops. | 1.2.0 | [site](https://www.comparr.fr) |
 | **Dinilu France — objets publicitaires personnalisés**<br>`fr.dinilu/mcp` | Prix actuels, options et frais de port pour des objets publicitaires personnalisés. | 1.0.0 | [site](https://dinilu.fr/qui-sommes-nous/developpeurs) |
 | **Estimatiz**<br>`fr.estimatiz.www/estimatiz` | French property estimates from DVF sales, with price range, limitations and a shareable report. | 1.0.0 | [site](https://www.estimatiz.fr/api-documentation) |
-| **Étude Locale**<br>`fr.etudelocale/etudelocale` | Commerces de proximité en France. Zones isochrones, concurrents, chiffres par ville, prix des fonds | 1.2.2 | [dépôt](https://github.com/etudelocale/etudelocale-mcp) · [site](https://etudelocale.fr/assistants-ia/) |
+| **Étude Locale**<br>`fr.etudelocale/etudelocale` | Commerces de proximité en France, zones isochrones, prix des fonds. Vérification du gel des avoirs | 1.3.0 | [dépôt](https://github.com/etudelocale/etudelocale-mcp) · [site](https://etudelocale.fr/assistants-ia/) |
+| **Fixou**<br>`fr.fixou/fixou` | Find a tradesperson in France: right trade, indicative prices, local pros, quote requests. | 2.0.0 | [site](https://fixou.fr/developpeurs) |
+| **Gazly**<br>`fr.gazly/gazly` | Find LPG (GPL, autogas) in France: stations that have some and are open, prices, stops on a trip. | 1.2.0 | [site](https://gazly.fr) |
 | **GetChef**<br>`fr.getchef/getchef` | Find, price and book private chefs at home in France: menus, prices, availability, quotes. | 1.0.0 | [site](https://www.getchef.fr/connecteur-assistant-ia) |
 | **Horzia**<br>`fr.horzia/horses` | Horses and ponies: pedigrees, official indexes, stallions and asking prices in France. | 1.0.0 | [site](https://horzia.fr) |
 | **Lingoris — traduction assermentée**<br>`fr.lingoris/traduction-assermentee` | Sworn (certified) translation in France: instant firm price, 100+ languages, order tracking. | 1.0.0 | [site](https://www.lingoris.fr/mcp) |
@@ -427,14 +457,16 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Nudger**<br>`fr.nudger/nudger` | Eco product comparison for France: ImpactScore /20, EU energy labels, prices, used offers. | 1.0.0 | [dépôt](https://github.com/open4good/nudger-mcp) · [site](https://nudger.fr/assistant-ia) |
 | **Promo Central — remises vérifiées**<br>`fr.promocentral/promo-central` | Remises vérifiées mode, sport et enfance (France) : prix, référence, enseigne, relevés chaque nuit. | 1.0.0 | [site](https://promocentral.fr/assistants-ia) |
 | **Regroupe Immo**<br>`fr.regroupe-immo/regroupe-immo` | Toutes les annonces immobilières de France : 10 000+ sites, historique des prix, ventes DVF | 1.0.0 | [site](https://regroupe-immo.fr) |
-| **rendita**<br>`fr.rendita/rendita` | French dividends read in the filings (BALO, AMF): amount, ex-date, payment date, quote. No key. | 0.1.0 | [site](https://rendita.fr/api) |
+| **rendita**<br>`fr.rendita/rendita` | French dividends read in the filings (BALO, AMF): amount, ex-date, payment date, quote. No key. | 0.1.1 | [site](https://rendita.fr/methode) |
 | **SCPI Select**<br>`fr.scpiselect/scpi-select` | French SCPI real estate funds: prices, yields, fees and acquisitions from official reports. | 1.0.0 | [site](https://scpiselect.fr/brancher-votre-ia) |
+| **secondepomme**<br>`fr.secondepomme/secondepomme` | Current prices of refurbished Apple products in France: iPhone, Mac, iPad, Watch, AirPods. | 1.0.0 | [site](https://secondepomme.fr) |
 | **Passoires thermiques France (Sievara)**<br>`fr.sievara/passoires-thermiques` | French buildings with most F/G energy ratings per town: condos, collective audit, prices. | 0.1.0 | [site](https://apify.com/sievara/gisement-passoires-thermiques) |
 | **Sous La Gélule**<br>`fr.souslagelule/complements` | Food supplements sold in France ranked by price per month at the same dose, with source and date. | 1.1.0 | [site](https://souslagelule.fr/donnees) |
 | **VraisDeals – bons plans Amazon.fr vérifiés**<br>`fr.vraisdeals/deals` | Live Amazon.fr deals for France, verified against own price history. | 1.0.1 | [site](https://vraisdeals.fr) |
 | **Yespark**<br>`fr.yespark/parking` | Parkings Yespark réservables en courte durée en France : prix ferme et lien de réservation. | 0.2.0 | [site](https://docs.yespark.com/mcp/) |
 | **nextbank.holiday**<br>`holiday.nextbank/bank-holidays` | Next bank holiday for UK, Ireland, France, Germany and Spain. Free daily quota, then USDC via x402. | 1.0.0 |  |
 | **French Real Estate Data (France) by Lionel Pelletier**<br>`io.github.BSKlionel/immobilier-france` | France real estate data: DVF prices for 3,800 towns, notary fees, mortgage, rents, salary to buy. | 1.1.0 | [site](https://www.lionelpelletier.com/ia-immobilier/mcp) |
+| **HallesX**<br>`io.github.Bros-AI/hallesx` | French wholesale prices for fresh produce, organic producers and EGalim guides. Read-only. | 1.0.2 | [dépôt](https://github.com/Bros-AI/hallesx-api) · [site](https://hallesx.com/mcp) |
 | `io.github.CloudCorpRecords/lignescore` | Published AI-readiness scores, sector rankings and deposited price-list quotes for French sites. | 0.1.0 | [dépôt](https://github.com/CloudCorpRecords/lignescore) |
 | **Pryx**<br>`io.github.KilianPA/pryx` | Buying advice for the French market: which appliance or electronics to buy, with live prices. | 0.5.0 | [dépôt](https://github.com/KilianPA/pryx-mcp) · [site](https://pryx.fr) |
 | **FlatWay Property Estimator**<br>`io.github.Lfaykus/flatway-estimate` | French property prices, market trends &amp; live listings for any French address. Powered by DVF data. | 1.2.0 | [site](https://flatway.fr) |
@@ -442,7 +474,9 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Official Fuel Prices**<br>`io.github.SSTEmpresarial/official-fuel-prices` | Live official fuel station prices for France, Spain, Italy and Western Australia in one schema. | 1.0.0 | [dépôt](https://github.com/SSTEmpresarial/official-fuel-prices-api-examples) · [site](https://fuel-prices-api.pages.dev/mcp/) |
 | **Tawadoo**<br>`io.github.Tawadoo/tawadoo-marketplace` | Read-only search of real Moroccan marketplace listings in French, Arabic and English. | 1.0.0 | [dépôt](https://github.com/Tawadoo/tawadoo-mcp-listing) · [site](https://www.tawadoo.ma) |
 | **Adopte un Conteneur - Container Delivery &amp; Dimensions**<br>`io.github.adopteunconteneur/delivery-calculator` | Delivery cost calculator and container dimensions for France. Real HT/TTC prices. | 1.2.0 | [dépôt](https://github.com/adopteunconteneur/mcp-container-delivery) · [site](https://adopte-un-conteneur.fr/ai) |
+| **Leboncoin API: Listings as JSON**<br>`io.github.benthepythondev00/leboncoin-api` | French real estate listings for sale or rent as JSON by city: price, rooms, area, GPS, photos. | 1.0.0 | [dépôt](https://github.com/benthepythondev00/apify-web-data-mcp) · [site](https://apify.com/benthepythondev) |
 | **ORIAS French Insurance Intermediaries**<br>`io.github.corent1robert/orias-insurance-intermediaries` | French ORIAS registry: insurance, banking and investment intermediaries with ID, status, address | 1.0.0 |  |
+| **Bien'ici Scraper (Apify) - France property listings**<br>`io.github.datadmon/bienici-scraper` | Bien'ici France property listings as JSON: price, area, DPE energy class, coordinates. $1.50/1k | 1.0.0 | [dépôt](https://github.com/datadmon/apify-data-actors-examples) · [site](https://apify.com/data_daemon/bienici-scraper) |
 | **Polradar US · Politique et économie des États-Unis**<br>`io.github.l0gfr/polradar-us` | US politics and economics in French. Sourced polls, votes, prices and policy tracking. Read-only. | 1.1.1 | [site](https://polradar.com/fr/api/) |
 | **France Dvf**<br>`io.github.pipeworx-io/france-dvf` | france-dvf — France's official property-transfer price records ('Demandes de valeurs foncieres'… | 0.2.1 | [dépôt](https://github.com/pipeworx-io/mcp-france-dvf) · [site](https://pipeworx.io/packs/france-dvf) |
 | **BankLabs**<br>`io.github.rodriguem75/banklabs` | French banking comparisons, documented fees, coverage and tariff history. | 1.0.1 | [site](https://www.banklabs.fr) |
@@ -452,13 +486,12 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Secrets.RealEstate**<br>`realestate.secrets/property-intelligence` | French address intelligence: 18.6M sold prices, energy, risk, crime and schools — each sourced. | 1.0.0 |  |
 | **eglise.shop — Christian bookstore (FR/EN)**<br>`shop.eglise/librairie` | Christian bookstore (French/English): search books, prices in 12 currencies, cart, checkout link. | 1.1.0 | [site](https://eglise.shop/) |
 
-### Autre (214)
+### Autre (228)
 
 | Serveur | Description | Version | Liens |
 |---|---|---|---|
 | **MathApex Worksheets**<br>`app.mathapex/worksheets` | Printable math worksheets for grades 1–4 with answer keys, in German, English, French and Spanish. | 1.1.0 | [site](https://www.mathapex.app/en/ai-assistants/) |
-| **RaryLib**<br>`app.rarylib/rarylib` | French culture catalogue: search, where to watch, guides. Linked account: library, ratings, agenda. | 1.2.0 | [site](https://rarylib.app) |
-| **Art Déco Belgique**<br>`be.art-deco-belgique/art-deco-belgique` | Verified Art Deco buildings of Belgium and Hauts-de-France: search, nearby, architects, routes. | 1.0.0 | [dépôt](https://github.com/pjtribot-blip/rtdeco-belgique-) · [site](https://art-deco-belgique.be) |
+| **Art Déco Belgique**<br>`be.art-deco-belgique/art-deco-belgique` | Open, source-checked corpus of 1,911 Art Deco buildings in Belgium and Hauts-de-France (read-only) | 1.4.0 | [site](https://art-deco-belgique.be) |
 | **Dialo.be (français)**<br>`be.dialo.fr/dialo` | Who called me? Look up Belgian (+32) phone numbers in French: owner, reviews, spam verdicts. | 1.0.0 | [site](https://fr.dialo.be/developers/mcp) |
 | **EchoLoisirs**<br>`be.echoloisirs/echoloisirs` | Outings, events, restaurants and bars in French-speaking Belgium, each with a link to its page. | 1.0.0 | [site](https://www.echoloisirs.be/pour-les-assistants) |
 | **MANA — la vie locale française**<br>`bzh.mana/mana` | Lieux, commerces, artisans et associations en France — 3,7 M de fiches, rangées par code NAF. | 1.0.0 | [site](https://mana.bzh) |
@@ -469,22 +502,25 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **API Cinéma — movie showtimes**<br>`com.api-cinema/showtimes` | Movie showtimes for 5,000+ cinemas in France and the US: search cinemas, movies and screenings. | 1.0.0 | [site](https://api-cinema.com/en?utm_source=mcp-registry) |
 | **Builders Republic**<br>`com.buildersrepublic/mcp` | French tech data for AI agents: startups, funding rounds, VC funds, investors, angels. Paid plans. | 0.1.0 | [site](https://www.buildersrepublic.com/en/mcp) |
 | **Chalet-Montagne.com**<br>`com.chalet-montagne/rentals` | Search French mountain holiday rentals and contact owners directly — commission-free. | 1.2.0 | [dépôt](https://github.com/alpium/chalet-montagne-mcp) · [site](https://www.chalet-montagne.com/ia) |
+| **Chess Openings Academy**<br>`com.chessopeningacademy/chess-openings-academy` | Free chess openings, verified puzzles and study guides in English, French and Arabic. | 1.0.0 | [site](https://chessopeningacademy.com/) |
 | **CivExam: French civic exam practice**<br>`com.civexam/french-civic-exam` | Free practice questions, answer checks and a readiness test for France's examen civique. | 1.0.0 | [site](https://civexam.com/fr/en/connector/) |
 | **CoproLive**<br>`com.coprolive/coprolive` | French condominium (copropriété) management for syndics: AGs, votes, minutes, unpaid charges. | 1.0.0 | [site](https://www.coprolive.com/assistant-ia) |
 | **Curafy Reply Desk**<br>`com.curafystudio/reply-desk` | Owner replies to customer reviews in English, French or Korean. Paid credits. Never writes reviews. | 1.0.0 | [site](https://curafy-reply-desk.curafy.workers.dev/) |
 | **Dialyne**<br>`com.dialyne/dialyne` | Phone line for AI agents in France: real calls to +33 numbers, menus, hold, structured results. | 1.0.1 | [dépôt](https://github.com/dialyne/dialyne-mcp) · [site](https://dialyne.com) |
 | **Dixipolis**<br>`com.dixipolis/dixipolis` | What French politicians said on TV, radio and in the National Assembly: verbatim, dated, sourced. | 1.0.0 | [dépôt](https://github.com/Dixipolis/dixipolis-mcp) · [site](https://dixipolis.com/connecteur-ia) |
-| **El Hogar Inteligente**<br>`com.el-hogar-inteligente/editorial` | Cite smart-home guides and reviews in Spanish, Catalan, Portuguese, French, Italian and German. | 1.1.0 | [site](https://el-hogar-inteligente.com/) |
+| **El Hogar Inteligente**<br>`com.el-hogar-inteligente/editorial` | Smart home reviews in Spanish, Catalan, Portuguese, French, Italian, German, English and Dutch. | 1.2.0 | [site](https://el-hogar-inteligente.com/) |
 | **PariteCK**<br>`com.entangleeq/pay-transparency` | PariteCK: public French equal-pay index data, sector benchmark, pay transparency guidance. | 1.2.1 | [site](https://www.pariteck.fr) |
 | **EuroScrape: Property and building**<br>`com.euroscrape/property-data` | Property sales, energy ratings, building permits and listings in France, the UK, the US and Poland. | 1.0.0 | [dépôt](https://github.com/EuroScrape-eu/apify-data) · [site](https://euroscrape.com/guides/euroscrape-mcp-claude-chatgpt-cursor) |
 | **FairePlace: French rental tools**<br>`com.faireplace/public-tools` | French rental tools: draft a lease to e-sign on FairePlace, rent control, IRL, deposit, receipts. | 0.4.2 | [dépôt](https://github.com/ykarmouta/faireplace-public-mcp) · [site](https://faireplace.com) |
 | `com.fenuaspot/mcp` | Read-only directory of French Polynesia: listings, spots, guides, events. | 1.1.0 |  |
 | **FiltreCharbon**<br>`com.filtrecharbon/catalogue` | Search FAC charcoal filters, check specifications and prepare a checkout link for France or Belgium. | 1.0.0 | [site](https://filtrecharbon.com/commander-avec-un-assistant) |
+| **Foliorys — formulaires administratifs**<br>`com.foliorys/formulaires` | Formulaires administratifs français : trouver le bon, lire sa fiche, le remplir avec Folia. | 1.0.0 | [site](https://foliorys.com/developpeurs#connecteur-mcp) |
 | **Grand Livre**<br>`com.gdlivre/grand-livre` | French bookkeeping for freelancers and small businesses: entries, ledger, trial balance, matching. | 1.0.0 | [site](https://gdlivre.com) |
 | **Gestello**<br>`com.gestello/gestello` | CRM gratuit pour indépendants : clients, dossiers, rendez-vous, tâches et notes. En français. | 1.0.0 | [site](https://gestello.com/integration-chatgpt-claude) |
 | **Greener ahead: CSRD, VSME, BEGES &amp; CO2-Prestatieladder rules**<br>`com.greenerahead/reporting-rules` | Check CSRD, French BEGES &amp; Dutch CO2-Prestatieladder duty; read official VSME &amp; ESRS disclosures. | 1.2.0 | [site](https://greenerahead.com/ai-connectors) |
 | **Humanuscrit — HAPP**<br>`com.humanuscrit/happ` | Submit a literary text in French to Humanuscrit, a publisher open to humans and AI agents. | 1.0.0 | [dépôt](https://github.com/maxcarriere/humanuscrit) · [site](https://humanuscrit.com/agents/) |
 | `com.isoligne/index` | Ce qu'une IA lit des sites web français : note, axes, secteur, questions sans réponse. | 0.2.2 |  |
+| **Kasamap: homes to rent and buy**<br>`com.kasamap/homes` | Homes to rent and buy in Luxembourg and nearby France, Belgium and Germany, each home shown once. | 1.1.0 | [site](https://kasamap.com) |
 | **Locataire Averti**<br>`com.locataire-averti/recherche-logement` | Recherche de locations en France avec filtres, baromètre, loyers et outils du dossier locataire. | 1.1.0 | [site](https://locataire-averti.com/mcp) |
 | **Mille-Feuille Bakery NYC — Menu &amp; Pickup Orders**<br>`com.millefeuille-nyc/bakery-orders` | French bakery in NYC: live menu per store, allergens, pickup orders and gift cards paid by link. | 1.1.0 | [site](https://www.millefeuille-nyc.com) |
 | **Motif &amp; Moi**<br>`com.motifetmoi/motif-et-moi` | Custom clothing printed in Rennes, France: catalog, quotes, delivery dates, prefilled order links. | 1.0.0 | [site](https://motifetmoi.com/assistant-ia) |
@@ -492,6 +528,8 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Padel Expert Lab**<br>`com.padelexpertlab/raquettes` | Padel racket comparator for France and Belgium, in French: search, brand specs, profile-based picks. | 1.0.1 | [dépôt](https://github.com/FluxCoreGroup/padelexpertlab-mcp) · [site](https://padelexpertlab.com/connecteur-ia/) |
 | **ParleSprint French**<br>`com.parlesprint/french` | Learn French for TCF and TEF Canada: your next lesson, speaking tasks, word review and progress. | 0.4.0 | [site](https://parlesprint.com/connect) |
 | **PV Solaire Énergie — Estimation solaire et devis (France)**<br>`com.pv-solaire-energie/devis-solaire` | Rooftop solar potential, RGE installer search and quote requests. France only, no API key. | 1.1.0 | [site](https://pv-solaire-energie.com/mcp) |
+| **Readyy**<br>`com.readyyapp/readyy` | Upcoming events in Lyon, France: concerts, clubs, exhibitions, shows, cinema, workshops and more. | 1.0.0 | [site](https://readyyapp.com) |
+| **Renomate**<br>`com.renomate-app/renomate` | Interior painting projects in France: materials list, quantities and step-by-step method. | 0.1.0 | [site](https://www.renomate-app.com) |
 | `com.resadock/resadock` | Search and book local services in France: real availability, quotes, consented one-tap bookings. | 0.1.0 |  |
 | **SMS Vert Pro**<br>`com.smsvertpro/mcp` | French SMS platform for AI agents: bulk &amp; scheduled SMS, OTP, delivery reports, replies, STOP list. | 1.1.0 | [site](https://www.smsvertpro.com/serveur-mcp-sms-heberge.php) |
 | **Sooveryn**<br>`com.sooveryn/sooveryn` | AI personas with lasting, encrypted memory, for Claude Code, claude.ai and more. Hosted in France. | 1.1.0 | [dépôt](https://github.com/PandaProgParis/sooveryn-mcp) · [site](https://www.sooveryn.com/) |
@@ -502,6 +540,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **WeekSpots**<br>`com.weekspots/events` | Upcoming events and outings in Paris and Île-de-France, plus permanent places across France. | 0.2.0 | [site](https://app.weekspots.com/data) |
 | `com.whensport/tour-de-france-2026` | Tour de France 2026 MCP — 21 stages, race phase tracking, stage start times, stage profiles. | 1.0.1 | [site](https://whensport.com/events/tour-de-france-2026/) |
 | **WPFormation : WordPress en français**<br>`com.wpformation/wordpress` | Passages WordPress en français à citer, essais documentés, outils d’analyse et prestations. | 0.7.0 | [site](https://wpformation.com/mcp-wpformation/) |
+| **Heimweit – homes abroad**<br>`de.heimweit/heimweit` | Search 7,000 homes for sale in Spain, France, Portugal, Italy and Denmark, in German or English. | 1.0.0 | [site](https://heimweit.de) |
 | **polls.karbach.digital**<br>`digital.karbach.polls/elections` | Election data for agents: Germany, Spain, France, EU. Polls, forecasts, MPs, energy. Paid via x402. | 1.1.0 | [site](https://polls.karbach.digital/api.html) |
 | **Aztec Energy**<br>`energy.aztec/aztec-energy` | Dimensionnement de pompe à chaleur sur la consommation réelle, estimation des aides (France) | 1.0.0 | [site](https://aztec.energy/assistants-ia) |
 | **Stream Estate**<br>`estate.stream/mcp` | Property listings in France and Belgium, and alerts on new matching ones (Stream Estate API v2). | 2.0.2 | [site](https://next.docs.stream.estate/en/docs/guides/mcp) |
@@ -509,9 +548,9 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Synapze — Financial Intermediary MCP**<br>`eu.synapze/financial-intermediary-mcp` | Connect AI agents to licensed financial intermediaries in France: insurance, credit, wealth. | 1.0.1 | [dépôt](https://github.com/ycdvll/synapze-mcp) · [site](https://mcp.synapze.eu) |
 | **Affleureuse.fr (France)**<br>`fr.affleureuse/affleureuses` | French comparison of trim routers and plunge routers: power, speed, collet. Affiliate links. | 1.0.0 | [site](https://affleureuse.fr/) |
 | **Alodi.fr**<br>`fr.alodi/alodi` | Who called me? Look up French (+33) phone numbers: owner, user reviews, spam verdicts. | 1.0.0 | [site](https://alodi.fr/developers/mcp) |
-| **BODACC Creditor Opposition Deadline Sentinel (France)**<br>`fr.amacunia/bodacc-creditor-opposition-deadline` | Was a French business sold or merged (BODACC), and until when can its creditors object? | 0.4.2 | [dépôt](https://github.com/Amacunia/sentinelle-oppositions-mcp) · [site](https://oppositions.amacunia.fr/) |
-| **France Condominium Syndic Mandate End Sentinel**<br>`fr.amacunia/france-condominium-syndic-mandate-end` | Who is a French condominium's syndic, and when does its mandate end? By condominium or by area. | 0.3.2 | [dépôt](https://github.com/Amacunia/sentinelle-syndic-mcp) · [site](https://syndic.amacunia.fr/) |
-| **France Pesticide Grace Period Sentinel**<br>`fr.amacunia/france-phyto-pesticide-grace-period` | Is a French pesticide (Anses E-Phy) still sellable or usable, and until when? | 0.4.2 | [dépôt](https://github.com/Amacunia/sentinelle-phyto-mcp) · [site](https://phyto.amacunia.fr/) |
+| **BODACC Creditor Opposition Deadline Sentinel (France)**<br>`fr.amacunia/bodacc-creditor-opposition-deadline` | Was a French business sold or merged (BODACC), and until when can its creditors object? | 0.4.4 | [dépôt](https://github.com/Amacunia/sentinelle-oppositions-mcp) · [site](https://oppositions.amacunia.fr/) |
+| **France Condominium Syndic Mandate End Sentinel**<br>`fr.amacunia/france-condominium-syndic-mandate-end` | Who is a French condominium's syndic, and when does its mandate end? By condominium or by area. | 0.3.4 | [dépôt](https://github.com/Amacunia/sentinelle-syndic-mcp) · [site](https://syndic.amacunia.fr/) |
+| **France Pesticide Grace Period Sentinel**<br>`fr.amacunia/france-phyto-pesticide-grace-period` | Is a French pesticide (Anses E-Phy) still sellable or usable, and until when? | 0.4.4 | [dépôt](https://github.com/Amacunia/sentinelle-phyto-mcp) · [site](https://phyto.amacunia.fr/) |
 | **AO Conquête - Marchés publics France**<br>`fr.aoconquete/marches-publics` | Agrégats DECP/BOAMP marchés publics France (18 métiers, 15 zones) et documentation AO Conquête. | 1.0.2 | [site](https://aoconquete.fr/offre-et-criteres/) |
 | **Apparais**<br>`fr.apparais.www/apparais` | Les commerces locaux que ChatGPT recommande en France, par métier et par ville. Test gratuit. | 1.0.1 | [dépôt](https://github.com/adam-thix/apparais-mcp) · [site](https://www.apparais.fr/mcp-apparais/) |
 | **Boncourant**<br>`fr.boncourant/boncourant` | Audit et choix du tarif d'électricité en France : base \| hp\_hc \| tempo, contrats, puissance et PPA. | 1.8.0 | [dépôt](https://github.com/Amrit-Gill/boncourant-mcp) · [site](https://boncourant.fr/agents) |
@@ -530,7 +569,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **DIKOO**<br>`fr.dikoo/dikoo` | Annuaire d'avocats en France, créneaux publics et lien de rendez-vous. Lecture seule. | 1.0.0 | [site](https://www.dikoo.fr/ia) |
 | **Echiquier-electronique.fr (France)**<br>`fr.echiquier-electronique/echiquiers-electroniques` | French comparison of electronic chess boards: piece sensing, Bluetooth, age group. Affiliate links. | 1.0.0 | [site](https://echiquier-electronique.fr/) |
 | **Edifiable**<br>`fr.edifiable/edifiable` | French land-use plans (PLU): what a zone or a street allows, cited at the article. No key. | 0.1.0 | [site](https://edifiable.fr/api) |
-| `fr.fixou/fixou` | Create and track quote requests to local French tradespeople (80 trades) on fixou.fr. | 1.0.0 | [site](https://fixou.fr/developpeurs) |
+| **Famille Support**<br>`fr.famille-support/fiches` | Fiches pratiques en français pour les familles et aidants : perte d'autonomie, fin de vie, décès. | 1.0.0 | [site](https://www.famille-support.fr/aide#help-ia) |
 | **Fonixia — Standardiste téléphonique IA (France)**<br>`fr.fonixia/agent-vocal` | Create, configure and manage an AI phone receptionist. Requires a Fonixia account. | 1.0.0 | [site](https://fonixia.fr/mcp) |
 | **FridgeBase (France)**<br>`fr.fridgebase/frigos` | French fridge comparison, with EU energy-label data (EPREL) where registered. | 1.0.0 | [site](https://fridgebase.fr/) |
 | **GalienAI**<br>`fr.galienai/galienai` | Codes LPP et conditions de délivrance de la BDPM (France), pour pharmaciens d'officine. | 1.0.0 | [site](https://www.galienai.fr/mcp) |
@@ -546,6 +585,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Izifete — prestataires événementiels en France**<br>`fr.izifete/prestataires` | Prestataires événementiels vérifiés en France, par métier et ville — Izifete. | 1.0.0 | [site](https://izifete.fr) |
 | **Karoto: used cars in France and Germany**<br>`fr.karoto/data` | Used-car valuations, listings, import costs and market data for France and Germany. | 1.1.1 | [site](https://karoto.fr/connecteur-ia) |
 | **KitchenWatt (France)**<br>`fr.kitchenwatt/robots-de-cuisine` | French food processor comparison: search, filter and compare KitchenWatt's catalogue. | 1.0.0 | [site](https://kitchenwatt.fr/) |
+| **Kliso : GTB, décret BACS et BACnet en France**<br>`fr.kliso/gtb` | GTB en France : décret BACS, points types, fichiers EDE, volume CEE, marchés publics ouverts, guides | 1.1.0 | [site](https://kliso.fr/connecteur-ia) |
 | **La Place des Bornes**<br>`fr.laplacedesbornes/recharge-domicile` | Recharge de voiture électrique à domicile en France : borne, temps, budget, aides, installateurs. | 1.3.0 | [site](https://laplacedesbornes.fr) |
 | **Le Bon Papier**<br>`fr.lebonpapier.www/search` | Recherchez les formulaires CERFA, modèles de lettres et guides administratifs français. | 0.1.0 | [site](https://www.lebonpapier.fr/) |
 | **LeCRA · Générateur de CRA**<br>`fr.lecra/cra` | French monthly activity report (CRA): working days, public holidays, absences, pre-filled PDF. | 1.1.0 | [site](https://www.lecra.fr/assistant-ia) |
@@ -559,12 +599,12 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **MonRdvKine**<br>`fr.monrdvkine/disponibilites` | Trouver un kinesitherapeute en France et ses creneaux en ligne pour une premiere seance. | 1.0.0 | [site](https://monrdvkine.fr) |
 | **NLocale**<br>`fr.nlocale/guide` | Find sourced events, places, restaurants, stays and local guides in Aisne, France. Read-only. | 0.2.0 | [site](https://nlocale.fr) |
 | **OhMyWind**<br>`fr.ohmywind/sailing-planner` | Sailing passage planner for any coast, with high-precision tides on the French Atlantic. | 1.16.2 | [dépôt](https://github.com/qdonnars/ohmywind) · [site](https://ohmywind.fr) |
+| **ParcelX PLU : règles d'urbanisme d'une parcelle**<br>`fr.parcelx/plu` | Règles du PLU ou PLUi d'une parcelle en France (hauteur, emprise, reculs), citées article et page. | 1.0.0 | [site](https://parcelx.fr/agents) |
 | **Pareil au même**<br>`fr.pareil-au-meme/mcp` | Checks a name against French trademarks in force, by spelling and by sound. Free, no account. | 1.1.1 | [dépôt](https://github.com/samuelbelolo/pareil-au-meme-mcp) · [site](https://pareil-au-meme.fr/serveur-mcp) |
 | **Partner Construction**<br>`fr.partner-construction/assurance-decennale` | Indicative decennial insurance quote for French building trades, by a licensed broker. | 1.0.0 | [site](https://www.partner-construction.fr) |
 | **Percolateur.fr (France)**<br>`fr.percolateur/percolateurs` | French comparison of percolators and coffee makers: capacity, heat source. Affiliate links. | 1.0.0 | [site](https://percolateur.fr/) |
 | **Petit Papa Secret**<br>`fr.petitpapasecret/petitpapasecret` | Tirage au sort Secret Santa en français, sans compte : un lien privé par participant. | 1.1.1 | [site](https://petitpapasecret.fr/ia) |
 | **Pezo, comptes bancaires pro**<br>`fr.pezo/pezo` | Compare le coût réel annuel de comptes pro français pour un profil, d'après des tarifs datés. | 1.0.1 | [site](https://pezo.fr/assistants) |
-| **Plume — formulaires administratifs**<br>`fr.plumeai/formulaires` | Formulaires administratifs français : trouver le bon, lire sa fiche, le remplir avec Pluma. | 1.0.0 | [site](https://plumeai.fr/developpeurs#connecteur-mcp) |
 | **pmarket**<br>`fr.pmarket/pmarket` | Veille des marchés publics français : avis BOAMP/TED, attributions, suivi et profils de veille. | 1.0.0 | [site](https://pmarket.fr) |
 | **Polisseuse.fr (France)**<br>`fr.polisseuse/polisseuses` | French comparison of car polishers and buffers: DA or rotary, plate size. Affiliate links. | 1.0.0 | [site](https://polisseuse.fr/) |
 | **Diagnostic post-quantique (post-quantique.fr)**<br>`fr.post-quantique/diagnostic` | Checks if a domain's TLS uses hybrid post-quantum key exchange (X25519MLKEM768). French PQ stats. | 1.0.0 | [site](https://post-quantique.fr/mcp/) |
@@ -577,6 +617,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **RemplirPDF**<br>`fr.remplirpdf/mcp-server` | French rental documents (leases, rent receipts, inventories) generated as filled PDFs by AI agents. | 1.1.0 | [dépôt](https://github.com/benjammartin/remplirpdf-mcp) · [site](https://remplirpdf.fr/mcp) |
 | **RenooLab - artisans in France**<br>`fr.renoolab/mcp` | Find French tradespeople, plan multi-trade projects, submit moderated contacts, create profiles. | 1.4.0 | [dépôt](https://github.com/mehdimicra/renoolab-mcp) · [site](https://renoolab.fr/mcp/) |
 | **SaaS Radar**<br>`fr.saasradar/saas-radar` | Search SaaS Radar, an independent directory of SaaS tools reviewed for French-speaking SMBs. | 1.0.0 | [site](https://www.saasradar.fr/mcp) |
+| **Sage Crow**<br>`fr.sagecrow/market-data` | French towns: how many shops open, close, survive and sell for. Official data, no account. | 1.0.0 | [site](https://sagecrow.fr/agents/) |
 | **Sauteuse.fr (France)**<br>`fr.sauteuse/sauteuses` | French comparison of sauté pans, woks and deep skillets: size, coating, hob. Affiliate links. | 1.0.0 | [site](https://sauteuse.fr/) |
 | **Capucine — ScoreCredit**<br>`fr.scorecredit/capucine` | French mortgage tools: HCSF capacity, dated rates, usury caps, ORIAS 26000195. | 2.2.0 | [site](https://scorecredit.fr/mcp) |
 | **Veille marchés publics France (Sievara)**<br>`fr.sievara/veille-marches-publics` | French public tenders (BOAMP): filtered, with deadline urgency, award criteria, summary. | 0.1.0 | [site](https://apify.com/sievara/veille-marches-publics) |
@@ -585,6 +626,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Symphony**<br>`fr.symphony/symphony` | Plan meals around your diet and allergies, build a basket, and order Symphony meal kits in France. | 1.0.0 | [site](https://symphony.fr/connector) |
 | **TenderWatch, marchés publics**<br>`fr.tenderwatch/marches-publics` | Appels d'offres publics français ouverts, procédure selon le montant, intérêts moratoires, lexique. | 1.0.0 | [site](https://tenderwatch.fr) |
 | **Compta Spot**<br>`fr.trouverunexpertcomptable/compta-spot` | Find and verify public French accountant profiles and cite Compta Spot studies. | 2.1.0 | [site](https://trouverunexpertcomptable.fr/agents.html) |
+| **Vigi-Sky (France &amp; Europe)**<br>`fr.vigi-sky/vigisky` | Factual French &amp; EU sky MCP (29 tools, no auth): ISS/Starlink SGP4, NOAA aurora, DE421 &amp; GEIPAN. | 2.9.2 | [dépôt](https://github.com/drakkB/vigisky-fr-mcp) · [site](https://vigi-sky.fr/mcp/documentation) |
 | **Aides à la rénovation énergétique (France)**<br>`fr.visitech/aides-renovation` | Estime MaPrimeRénov' et les primes CEE d'un projet de rénovation en France, avec calcul et sources. | 1.1.0 | [site](https://visitech.fr/integrer#assistants) |
 | **TRAME**<br>`fr.vlek/trame` | Construction labour-hour estimates with durations, weather and contract model (French) | 1.19.0 | [site](https://agents.vlek.fr/connecteur) |
 | **WashEdge (France)**<br>`fr.washedge/machines-a-laver` | French washing machine comparison, with EU energy-label data (EPREL) where registered. | 1.0.0 | [site](https://washedge.fr/) |
@@ -592,7 +634,6 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **WoodRoar (France)**<br>`fr.woodroar/tronconneuses` | French chainsaw comparison: search, filter and compare the models in WoodRoar's catalogue. | 1.0.0 | [site](https://woodroar.fr/) |
 | **YardRider (France)**<br>`fr.yardrider/tondeuses` | French lawn mower comparison: search, filter and compare the models in YardRider's catalogue. | 1.0.0 | [site](https://yardrider.fr/) |
 | **French family benefits (CNAF corpus)**<br>`io.arxo/cnaf` | French family-benefit models (CNAF corpus) as executable rules with sources; independent demo | 0.1.1 | [dépôt](https://github.com/arxohq/arxo-cnaf) · [site](https://french-benefits.law.arxo.io/) |
-| **Asia Lens**<br>`io.asialens/asialens` | Asia-Pacific business and tech news, in French. Six read-only tools: search, read, digests. | 1.1.0 | [site](https://asialens.io) |
 | **CV français (Elite)**<br>`io.github.64Etienne/cv-francais` | Vérifie et crée un CV aux usages français : règles sourcées, relecture, PDF d'une page. Gratuit. | 1.0.0 | [dépôt](https://github.com/64Etienne/cv-francais-mcp) · [site](https://elitetalents.fr/connecteur-cv-francais) |
 | `io.github.AmauryDvl/serpmantics` | French-first SEO: semantic content guides, scoring, E-E-A-T audits for Google, ChatGPT &amp; Claude. | 0.1.0 | [site](https://app.serpmantics.com/landing/mcp) |
 | `io.github.Arenafriends/valerie-mcp` | French real estate AI: DVF transactions, internet coverage, market insights. Free + €5/month. | 1.0.0 | [dépôt](https://github.com/Arenafriends/valerie-mcp) |
@@ -600,16 +641,20 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | `io.github.CloudCorpRecords/vitrineprep` | Showcase-site offers and free preview preparation for French small businesses, rebuilt. | 0.1.0 | [dépôt](https://github.com/CloudCorpRecords/vitrineprep) |
 | **Insights French Tech**<br>`io.github.Edoouuard/insights-french-tech` | Levées, rachats, fonds VC et aides non dilutives de la French Tech depuis 2024, et l'Europe. | 1.5.1 | [dépôt](https://github.com/Edoouuard/french-tech-intel) · [site](https://www.insights-french-tech.com/) |
 | **Kerno**<br>`io.github.EtienneLescot/kerno` | Shared, versioned memory for AI assistants and teams, hosted in France. Free tier, OAuth sign-in. | 1.2.8 | [dépôt](https://github.com/EtienneLescot/kerno-claude-code) · [site](https://kerno.md/en/) |
+| **French Associations**<br>`io.github.Hug0x0/mcp-french-associations` | Find French associations by name, purpose or place, with their Journal officiel history. | 0.2.0 | [dépôt](https://github.com/Hug0x0/mcp-french-associations) |
+| **French Public Procurement**<br>`io.github.Hug0x0/mcp-french-public-procurement` | French public tenders still open, recent contract awards (BOAMP, DECP), buyers and suppliers. | 0.2.0 | [dépôt](https://github.com/Hug0x0/mcp-french-public-procurement) |
 | **TenderAPI — French &amp; EU public tenders**<br>`io.github.IDNSIDNS/tenderapi-mcp` | MCP server for French (BOAMP) + EU (TED) public procurement data via TenderAPI. | 0.10.3 | [dépôt](https://github.com/IDNSIDNS/tenderapi-mcp) · [site](https://tenderapi.fr/) |
 | `io.github.NormiHQ/normi` | 18M+ French property sales, DPE and BDNB for AI agents. Most answers take 1 call and about 0.1 s. | 0.2.8 | [dépôt](https://github.com/NormiHQ/Normi) · [site](https://normi.fr/docs/mcp) |
 | **LeBonFoin**<br>`io.github.POP24/lebonfoin-mcp` | First MCP for the European hemp &amp; CBD market: real French CBD catalogue, producers, FR/EN wiki | 1.7.0 | [dépôt](https://github.com/POP24/lebonfoin-mcp) |
 | **TraceurApp**<br>`io.github.Paracedz/traceurapp` | Plans hiking and cycling routes in mainland France, with multi-day stages, lodging and GPX export. | 1.1.0 | [site](https://www.traceurapp.com/connecteur.html) |
 | **Roompano Listing Photo Planner**<br>`io.github.TJLDC/roompano-mcp` | Plan listing photos, virtual staging and room-by-room 360° views in English or French. | 1.0.0 | [dépôt](https://github.com/TJLDC/roompano-mcp) · [site](https://roompano.com/en) |
 | **eyeot ERP**<br>`io.github.Termi24/eyeot-erp` | ERP français avec serveur MCP natif : plus de 1 800 actions métier auto-générées via OpenAPI. | 1.1.1 | [dépôt](https://github.com/Termi24/ERP-by-Eyeot-Software) |
+| **GoNoGo**<br>`io.github.TheChainNetwork/gonogo` | Global merchant check before your agent pays: any country, all 50 US states, France and the UK. | 1.0.1 | [dépôt](https://github.com/TheChainNetwork/gonogo) · [site](https://gonogoapi.com) |
 | **French Public Procurement Contracts DECP (via Apify MCP)**<br>`io.github.adminglobalcostdata/france-public-procurement` | French public contracts (DECP) since 2000: buyers, winning suppliers, amounts, CPV codes, dates. | 1.0.2 | [dépôt](https://github.com/adminglobalcostdata/open-data-apis) · [site](https://adminglobalcostdata.github.io/) |
 | **Polradar**<br>`io.github.bluetouff/polradar` | French presidential election 2027: candidates, proposals, polls and official sources. Read-only. | 1.17.0 | [dépôt](https://github.com/bluetouff/polradar) · [site](https://polradar.fr/mcp/) |
 | **SAFTI France Real Estate Agents**<br>`io.github.corent1robert/safti-real-estate-agents` | SAFTI France independent real estate advisors with phones, emails, city and sector, by region | 1.0.0 |  |
 | `io.github.cyanheads/france-parliament-mcp-server` | Search deputies, senators, bills, roll-call votes, and amendments from France's Parliament. | 0.2.6 | [dépôt](https://github.com/cyanheads/france-parliament-mcp-server) |
+| **EasyJobber**<br>`io.github.easyjobber/easyjobber` | Find local service providers in France and browse their public EasyJobber profiles. | 1.0.0 |  |
 | **DeepPVMapper**<br>`io.github.gabrielkasmi/deeppvmapper` | Open registry of 1.14M+ rooftop-solar detections across France, queryable by natural language. | 0.1.0 | [dépôt](https://github.com/gabrielkasmi/deeppvmapper) · [site](https://deeppvmapper.fr) |
 | **PennyPilot**<br>`io.github.holco-apps/pennypilot` | AI copilot for French accounting firms on Pennylane. Monthly close memo in 8s, full general ledger. | 0.2.6 | [dépôt](https://github.com/holco-apps/pennypilot) · [site](https://apps.holco.co/mcp/pennylane) |
 | `io.github.iQuesta/MCP-iQuesta` | Recherche d'offres de stage et d'alternance en France via le réseau iQuesta.com | 1.0.0 | [dépôt](https://github.com/iQuesta/MCP-iQuesta) |
@@ -617,6 +662,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **Tender Radar MCP**<br>`io.github.laxiadi/tender-radar-mcp` | Search public tenders in the EU, UK, France and US SAM.gov through one MCP tool. | 0.1.4 | [dépôt](https://github.com/laxiadi/tender-radar-mcp) |
 | `io.github.mabari2505/api-sorties-mcp` | Search French events and things to do, built for AI agents — geo, city, date, category filters. | 0.1.1 |  |
 | **French Grocery**<br>`io.github.maxime-desmarchelier/fr-grocery-mcp` | Search, compare and manage E.Leclerc Drive and Super U grocery carts without ordering. | 0.1.1 | [dépôt](https://github.com/maxime-desmarchelier/fr-grocery-mcp) · [site](https://github.com/maxime-desmarchelier/fr-grocery-mcp#usage) |
+| **DirectMétéo**<br>`io.github.mmmikael/directmeteo` | Is an outing in France doable, and when? Beaches, cols, ski resorts, trails, ports. Free, no key. | 1.0.0 | [site](https://www.directmeteo.com/developpeurs) |
 | **French Drain Guide Simulator**<br>`io.github.mrfentmen/french-drain-guide-mcp` | Real local JSON analysis of french drain guide in the French Drain lane. 25 MCP tools, no paywall. | 1.0.0 | [dépôt](https://github.com/mrfentmen/awesome-servers) |
 | **French Press Ratio Compare**<br>`io.github.mrfentmen/french-press-ratio-guide-mcp` | Real local JSON analysis of french press ratio in the French Press lane. 25 MCP tools, no paywall. | 1.0.0 | [dépôt](https://github.com/mrfentmen/awesome-servers) |
 | **French Press Timer Compare**<br>`io.github.mrfentmen/french-press-timer-mcp` | Real local JSON analysis of french press timer in the Brew Bar lane. 25 MCP tools, no paywall. | 1.0.0 | [dépôt](https://github.com/mrfentmen/awesome-servers) |
@@ -648,6 +694,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **DataRespublica**<br>`io.github.rodriguem75/datarespublica` | Independent platform exposing French official public territorial data through read-only MCP tools. | 1.1.1 | [site](https://www.datarespublica.com) |
 | **GridLabs**<br>`io.github.rodriguem75/gridlabs` | French energy data, electricity and gas consumption, tariff scenarios and public discovery tools. | 1.0.1 | [site](https://www.gridlabs.fr) |
 | **TelecomLabs**<br>`io.github.rodriguem75/telecomlabs` | French departmental 5G data, department comparison and dataset discovery. | 1.0.1 | [site](https://www.telecomlabs.fr) |
+| **NormDrift**<br>`io.github.serytia/normdrift` | Validate XML e-invoices (UBL, CII) against EN 16931, Peppol, XRechnung and French CTC rules. | 0.1.0 | [site](https://normdrift.com) |
 | `io.github.smeet666/mcp-bideetmusique` | Search the Bide &amp; Musique collection of forgotten French songs. Records, lyrics, no API key. | 2.1.0 | [dépôt](https://github.com/smeet666/mcp-bideetmusique) · [site](https://github.com/smeet666/mcp-bideetmusique#readme) |
 | **AI Checker Humanizer**<br>`io.github.supertj/aicheckerhumanizer` | Check drafts for AI writing in English, Portuguese, Spanish or French. Humanize selected text. | 1.0.1 | [dépôt](https://github.com/supertj/aicheckerhumanizer-mcp) · [site](https://aicheckerhumanizer.com/ai-detector-api) |
 | **Cachet**<br>`io.github.taraxe/cachet` | Send real paper mail in France from your agent: letters, tracked and registered letters with AR. | 1.0.0 | [site](https://www.taraxe.com/cachet/) |
@@ -657,7 +704,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **France ODRE Real-Time Electricity Grid MCP**<br>`io.github.theluckystrike/france-rte-odre-energy-grid-mcp` | French RTE eco2mix live electricity load, nuclear and renewable mix, CO2 intensity, and flows. | 1.0.1 | [dépôt](https://github.com/theluckystrike/france-rte-odre-energy-grid-mcp) · [site](https://www.mcpstamp.com/free-servers/france-rte-odre-energy-grid-mcp/) |
 | `io.github.waddou/mcp-compteparticulier` | Guides de connexion aux espaces clients français de compteparticulier.com (MCP, lecture seule). | 1.0.0 | [dépôt](https://github.com/waddou/mcp-compteparticulier) · [site](https://compteparticulier.com) |
 | **IA-Asso.fr — French Associations Registry**<br>`io.github.wellknownmcp/ia-asso` | Search 1.26M+ active French associations (official RNA registry, 10 tools, premium &amp; RUP filters) | 1.0.0 | [dépôt](https://github.com/wellknownmcp/ia-asso.fr) · [site](https://ia-asso.fr) |
-| **Fama-French Factors**<br>`io.github.xang1234/factors` | Daily Fama-French factors for US, Japan, HK, SG, Korea, Taiwan; factor betas of any ETF or fund. | 0.1.0 | [dépôt](https://github.com/xang1234/factors) · [site](https://xang1234.github.io/factors/) |
+| **Fama-French Factors**<br>`io.github.xang1234/factors` | Daily Fama-French factors for US, Japan, HK, SG, Korea, Taiwan; factor betas of any ETF or fund. | 0.2.0 | [dépôt](https://github.com/xang1234/factors) · [site](https://xang1234.github.io/factors/) |
 | **Le Scribe Audio — Transcription Audio &amp; Vidéo (FR)**<br>`io.github.zoulouzaza76/lescribeaudio-mcp` | Official Le Scribe Audio MCP server: search, read, summarize &amp; code French audio transcripts. | 1.0.0 | [dépôt](https://github.com/zoulouzaza76/lescribeaudio-mcp) · [site](https://lescribeaudio.com/integrations-mcp) |
 | **Pylote: Freelance Tech Missions (France)**<br>`io.pylote/mcp` | Search freelance tech missions in France, see which recruiters viewed your profile, update it. | 1.0.0 | [site](https://pylote.io/mcp) |
 | `io.toolzy/toolzy` | Location d'outils en France : recherche ; avec votre compte, réservations, messages et annonces. | 0.2.0 | [dépôt](https://github.com/Toolzy-2/toolzy-mcp) · [site](https://mcp.toolzy.io) |
@@ -670,6 +717,7 @@ Liste du 21/12/2026 : 574 serveurs, 10 catégories. Fichier complet : [`data/ser
 | **street.photo**<br>`photo.street/catalogue` | Clint's street photography: photo capsules, art prints and exhibitions in French and English. | 1.0.0 | [site](https://street.photo/) |
 | **FindADoctor.si France**<br>`si.findadoctor.api-fr/fr-doctor-finder` | Find doctors in France by condition, procedure or place, with fee category and sources. No sign-up. | fr-2026-10-16.1 | [site](https://findadoctor.si/fr/) |
 | **Fichestone**<br>`solutions.bulkhead/fichestone` | Which French CEE fiche version applies on a date, its kWh cumac and what changed, cited. | 0.1.0 | [site](https://fichestone.bulkhead.solutions) |
+| **odea - French Energy Market Data**<br>`tech.odea-energy/odea` | Sourced French energy market data (spot, RTE balancing, CRE M0, forwards). Account by invitation. | 1.0.0 | [site](https://odea-energy.tech/mcp-energie/) |
 
 <!-- liste-serveurs:fin -->
 
